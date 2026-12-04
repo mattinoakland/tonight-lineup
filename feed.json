@@ -1,6 +1,6 @@
 {
  "updated": "Thu 4:21 PM",
- "generatedAt": "2026-12-04T01:31:19.326Z",
+ "generatedAt": "2026-12-04T01:41:16.306Z",
  "sections": [],
  "views": {
   "upcoming": [],
@@ -10,6 +10,7 @@
     "title": "Worth starting",
     "items": [
      {
+      "id": "hbomax:harry-potter",
       "t": "Harry Potter",
       "appName": "HBO Max",
       "color": "0x7B2CFFFF",
@@ -24,9 +25,12 @@
       "blurb": "The books adapted as a series, one season per book.",
       "rank": "",
       "liked": false,
-      "watching": false
+      "watching": false,
+      "whenKey": 20261125,
+      "whenGroup": "December"
      },
      {
+      "id": "netflix:pride-and-prejudice",
       "t": "Pride and Prejudice",
       "appName": "Netflix",
       "color": "0xE50914FF",
@@ -41,9 +45,12 @@
       "blurb": "A new limited-series take on Austen's classic.",
       "rank": "",
       "liked": false,
-      "watching": false
+      "watching": false,
+      "whenKey": 99999999,
+      "whenGroup": ""
      },
      {
+      "id": "netflix:unaccustomed-earth",
       "t": "Unaccustomed Earth",
       "appName": "Netflix",
       "color": "0xE50914FF",
@@ -58,9 +65,12 @@
       "blurb": "Family, love and identity, drawn from Jhumpa Lahiri's stories.",
       "rank": "",
       "liked": false,
-      "watching": false
+      "watching": false,
+      "whenKey": 20261117,
+      "whenGroup": "December"
      },
      {
+      "id": "paramount:frisco-king",
       "t": "Frisco King",
       "appName": "Paramount+",
       "color": "0x0064FFFF",
@@ -75,9 +85,12 @@
       "blurb": "Samuel L. Jackson's Tulsa King fixer sets up shop in Texas.",
       "rank": "",
       "liked": false,
-      "watching": false
+      "watching": false,
+      "whenKey": 20261118,
+      "whenGroup": "December"
      },
      {
+      "id": "hulu:abbott-elementary",
       "t": "Abbott Elementary",
       "appName": "Hulu",
       "color": "0x1CE783FF",
@@ -92,9 +105,12 @@
       "blurb": "A Philadelphia public school mockumentary.",
       "rank": "",
       "liked": false,
-      "watching": false
+      "watching": false,
+      "whenKey": 99999999,
+      "whenGroup": ""
      },
      {
+      "id": "hulu:only-murders-in-the-building",
       "t": "Only Murders in the Building",
       "appName": "Hulu",
       "color": "0x1CE783FF",
@@ -109,9 +125,12 @@
       "blurb": "Three neighbors, one podcast, too many murders.",
       "rank": "",
       "liked": false,
-      "watching": false
+      "watching": false,
+      "whenKey": 20261108,
+      "whenGroup": "December"
      },
      {
+      "id": "hbomax:c-b-strike",
       "t": "C.B. Strike",
       "appName": "HBO Max",
       "color": "0x7B2CFFFF",
@@ -126,9 +145,12 @@
       "blurb": "A war-veteran private eye and his partner crack London's darkest cases.",
       "rank": "",
       "liked": false,
-      "watching": false
+      "watching": false,
+      "whenKey": 20261107,
+      "whenGroup": "December"
      },
      {
+      "id": "apple:bad-monkey",
       "t": "Bad Monkey",
       "appName": "Apple TV",
       "color": "0x8E8E93FF",
@@ -143,9 +165,12 @@
       "blurb": "A demoted Florida detective and a severed arm.",
       "rank": "",
       "liked": false,
-      "watching": false
+      "watching": false,
+      "whenKey": 99999999,
+      "whenGroup": ""
      },
      {
+      "id": "paramount:tulsa-king",
       "t": "Tulsa King",
       "appName": "Paramount+",
       "color": "0x0064FFFF",
@@ -160,9 +185,12 @@
       "blurb": "Stallone's mafia capo builds an empire in Oklahoma.",
       "rank": "",
       "liked": false,
-      "watching": false
+      "watching": false,
+      "whenKey": 99999999,
+      "whenGroup": ""
      },
      {
+      "id": "prime:fleabag",
       "t": "Fleabag",
       "appName": "Prime Video",
       "color": "0x00A8E1FF",
@@ -177,9 +205,12 @@
       "blurb": "A messy, grieving Londoner talks straight to camera.",
       "rank": "",
       "liked": false,
-      "watching": false
+      "watching": false,
+      "whenKey": 99999999,
+      "whenGroup": ""
      },
      {
+      "id": "disney:andor",
       "t": "Andor",
       "appName": "Disney+",
       "color": "0x1F6FFFFF",
@@ -194,9 +225,12 @@
       "blurb": "How a thief became a rebel, before Rogue One.",
       "rank": "",
       "liked": false,
-      "watching": false
+      "watching": false,
+      "whenKey": 99999999,
+      "whenGroup": ""
      },
      {
+      "id": "hulu:sho-gun",
       "t": "Shōgun",
       "appName": "Hulu",
       "color": "0x1CE783FF",
@@ -211,9 +245,12 @@
       "blurb": "Power, betrayal and survival in feudal Japan.",
       "rank": "",
       "liked": false,
-      "watching": false
+      "watching": false,
+      "whenKey": 99999999,
+      "whenGroup": "No date yet"
      },
      {
+      "id": "hulu:reservation-dogs",
       "t": "Reservation Dogs",
       "appName": "Hulu",
       "color": "0x1CE783FF",
@@ -228,9 +265,12 @@
       "blurb": "Four Native teens in rural Oklahoma.",
       "rank": "",
       "liked": false,
-      "watching": false
+      "watching": false,
+      "whenKey": 99999999,
+      "whenGroup": ""
      },
      {
+      "id": "netflix:arcane",
       "t": "Arcane",
       "appName": "Netflix",
       "color": "0xE50914FF",
@@ -245,9 +285,12 @@
       "blurb": "Two sisters end up on opposite sides of a city at war.",
       "rank": "",
       "liked": false,
-      "watching": false
+      "watching": false,
+      "whenKey": 99999999,
+      "whenGroup": ""
      },
      {
+      "id": "apple:severance",
       "t": "Severance",
       "appName": "Apple TV",
       "color": "0x8E8E93FF",
@@ -262,9 +305,12 @@
       "blurb": "Workers surgically split their office selves from home.",
       "rank": "",
       "liked": false,
-      "watching": false
+      "watching": false,
+      "whenKey": 99999999,
+      "whenGroup": "No date yet"
      },
      {
+      "id": "hbomax:the-pitt",
       "t": "The Pitt",
       "appName": "HBO Max",
       "color": "0x7B2CFFFF",
@@ -279,9 +325,12 @@
       "blurb": "One ER shift per season, an hour per episode.",
       "rank": "",
       "liked": false,
-      "watching": false
+      "watching": false,
+      "whenKey": 20270032,
+      "whenGroup": "January 2027"
      },
      {
+      "id": "apple:slow-horses",
       "t": "Slow Horses",
       "appName": "Apple TV",
       "color": "0x8E8E93FF",
@@ -296,9 +345,12 @@
       "blurb": "MI5's washed-up rejects keep stumbling into real cases.",
       "rank": "",
       "liked": false,
-      "watching": false
+      "watching": false,
+      "whenKey": 99999999,
+      "whenGroup": "No date yet"
      },
      {
+      "id": "disney:x-men-97",
       "t": "X-Men '97",
       "appName": "Disney+",
       "color": "0x1F6FFFFF",
@@ -313,9 +365,12 @@
       "blurb": "The 90s cartoon, continued and grown up.",
       "rank": "",
       "liked": false,
-      "watching": false
+      "watching": false,
+      "whenKey": 99999999,
+      "whenGroup": "No date yet"
      },
      {
+      "id": "hbomax:succession",
       "t": "Succession",
       "appName": "HBO Max",
       "color": "0x7B2CFFFF",
@@ -330,9 +385,12 @@
       "blurb": "A media dynasty's children fight to inherit the throne.",
       "rank": "",
       "liked": false,
-      "watching": false
+      "watching": false,
+      "whenKey": 99999999,
+      "whenGroup": ""
      },
      {
+      "id": "netflix:adolescence",
       "t": "Adolescence",
       "appName": "Netflix",
       "color": "0xE50914FF",
@@ -347,9 +405,12 @@
       "blurb": "Single-take episodes unpack a 13-year-old's arrest.",
       "rank": "",
       "liked": false,
-      "watching": false
+      "watching": false,
+      "whenKey": 99999999,
+      "whenGroup": ""
      },
      {
+      "id": "hbomax:somebody-somewhere",
       "t": "Somebody Somewhere",
       "appName": "HBO Max",
       "color": "0x7B2CFFFF",
@@ -364,9 +425,12 @@
       "blurb": "A woman finds her people back home in Kansas.",
       "rank": "",
       "liked": false,
-      "watching": false
+      "watching": false,
+      "whenKey": 99999999,
+      "whenGroup": ""
      },
      {
+      "id": "prime:the-expanse",
       "t": "The Expanse",
       "appName": "Prime Video",
       "color": "0x00A8E1FF",
@@ -381,9 +445,12 @@
       "blurb": "A solar-system cold war about to go hot.",
       "rank": "",
       "liked": false,
-      "watching": false
+      "watching": false,
+      "whenKey": 99999999,
+      "whenGroup": ""
      },
      {
+      "id": "prime:clarkson-s-farm",
       "t": "Clarkson's Farm",
       "appName": "Prime Video",
       "color": "0x00A8E1FF",
@@ -398,9 +465,12 @@
       "blurb": "Jeremy Clarkson tries to run a farm, mostly fails.",
       "rank": "",
       "liked": false,
-      "watching": false
+      "watching": false,
+      "whenKey": 99999999,
+      "whenGroup": "No date yet"
      },
      {
+      "id": "apple:pluribus",
       "t": "Pluribus",
       "appName": "Apple TV",
       "color": "0x8E8E93FF",
@@ -415,9 +485,12 @@
       "blurb": "Vince Gilligan: the one unhappy person on a blissful Earth.",
       "rank": "",
       "liked": false,
-      "watching": false
+      "watching": false,
+      "whenKey": 99999999,
+      "whenGroup": "No date yet"
      },
      {
+      "id": "hbomax:the-last-of-us",
       "t": "The Last of Us",
       "appName": "HBO Max",
       "color": "0x7B2CFFFF",
@@ -432,9 +505,12 @@
       "blurb": "Survival and grief after a fungal apocalypse.",
       "rank": "",
       "liked": false,
-      "watching": false
+      "watching": false,
+      "whenKey": 99999999,
+      "whenGroup": "No date yet"
      },
      {
+      "id": "hbomax:a-knight-of-the-seven-kingdoms",
       "t": "A Knight of the Seven Kingdoms",
       "appName": "HBO Max",
       "color": "0x7B2CFFFF",
@@ -449,9 +525,12 @@
       "blurb": "A hedge knight and his squire, a century before Thrones.",
       "rank": "",
       "liked": false,
-      "watching": false
+      "watching": false,
+      "whenKey": 20271132,
+      "whenGroup": "Sometime in 2027"
      },
      {
+      "id": "hbomax:hacks",
       "t": "Hacks",
       "appName": "HBO Max",
       "color": "0x7B2CFFFF",
@@ -466,9 +545,12 @@
       "blurb": "A Vegas comedy legend and her Gen Z writer.",
       "rank": "",
       "liked": false,
-      "watching": false
+      "watching": false,
+      "whenKey": 99999999,
+      "whenGroup": ""
      },
      {
+      "id": "hulu:what-we-do-in-the-shadows",
       "t": "What We Do in the Shadows",
       "appName": "Hulu",
       "color": "0x1CE783FF",
@@ -483,9 +565,12 @@
       "blurb": "Vampire roommates on Staten Island.",
       "rank": "",
       "liked": false,
-      "watching": false
+      "watching": false,
+      "whenKey": 99999999,
+      "whenGroup": ""
      },
      {
+      "id": "hulu:fargo",
       "t": "Fargo",
       "appName": "Hulu",
       "color": "0x1CE783FF",
@@ -500,9 +585,12 @@
       "blurb": "Midwestern nice meets very bad people.",
       "rank": "",
       "liked": false,
-      "watching": false
+      "watching": false,
+      "whenKey": 99999999,
+      "whenGroup": "No date yet"
      },
      {
+      "id": "netflix:beef",
       "t": "Beef",
       "appName": "Netflix",
       "color": "0xE50914FF",
@@ -517,9 +605,12 @@
       "blurb": "A road-rage feud that spirals wildly out of control.",
       "rank": "",
       "liked": false,
-      "watching": false
+      "watching": false,
+      "whenKey": 99999999,
+      "whenGroup": "No date yet"
      },
      {
+      "id": "paramount:star-trek-strange-new-worlds",
       "t": "Star Trek: Strange New Worlds",
       "appName": "Paramount+",
       "color": "0x0064FFFF",
@@ -534,9 +625,12 @@
       "blurb": "Captain Pike's Enterprise, one adventure per week.",
       "rank": "",
       "liked": false,
-      "watching": false
+      "watching": false,
+      "whenKey": 99999999,
+      "whenGroup": "No date yet"
      },
      {
+      "id": "peacock:the-office",
       "t": "The Office",
       "appName": "Peacock",
       "color": "0xF5B700FF",
@@ -551,9 +645,12 @@
       "blurb": "Life at Dunder Mifflin Scranton.",
       "rank": "",
       "liked": false,
-      "watching": false
+      "watching": false,
+      "whenKey": 99999999,
+      "whenGroup": ""
      },
      {
+      "id": "prime:fallout",
       "t": "Fallout",
       "appName": "Prime Video",
       "color": "0x00A8E1FF",
@@ -568,9 +665,12 @@
       "blurb": "Vault dwellers meet the nuclear wasteland.",
       "rank": "",
       "liked": false,
-      "watching": false
+      "watching": false,
+      "whenKey": 99999999,
+      "whenGroup": "No date yet"
      },
      {
+      "id": "prime:invincible",
       "t": "Invincible",
       "appName": "Prime Video",
       "color": "0x00A8E1FF",
@@ -585,9 +685,12 @@
       "blurb": "A teen's superhero dad is not what he seems.",
       "rank": "",
       "liked": false,
-      "watching": false
+      "watching": false,
+      "whenKey": 99999999,
+      "whenGroup": "No date yet"
      },
      {
+      "id": "apple:the-studio",
       "t": "The Studio",
       "appName": "Apple TV",
       "color": "0x8E8E93FF",
@@ -602,9 +705,12 @@
       "blurb": "Seth Rogen runs a Hollywood studio, badly.",
       "rank": "",
       "liked": false,
-      "watching": false
+      "watching": false,
+      "whenKey": 99999999,
+      "whenGroup": "No date yet"
      },
      {
+      "id": "hbomax:the-penguin",
       "t": "The Penguin",
       "appName": "HBO Max",
       "color": "0x7B2CFFFF",
@@ -619,9 +725,12 @@
       "blurb": "Oz Cobb's bloody climb through Gotham's underworld.",
       "rank": "",
       "liked": false,
-      "watching": false
+      "watching": false,
+      "whenKey": 99999999,
+      "whenGroup": ""
      },
      {
+      "id": "netflix:baby-reindeer",
       "t": "Baby Reindeer",
       "appName": "Netflix",
       "color": "0xE50914FF",
@@ -636,9 +745,12 @@
       "blurb": "A comic's stalker story, told by the man who lived it.",
       "rank": "",
       "liked": false,
-      "watching": false
+      "watching": false,
+      "whenKey": 99999999,
+      "whenGroup": ""
      },
      {
+      "id": "peacock:parks-and-recreation",
       "t": "Parks and Recreation",
       "appName": "Peacock",
       "color": "0xF5B700FF",
@@ -653,9 +765,12 @@
       "blurb": "Leslie Knope versus small-town government.",
       "rank": "",
       "liked": false,
-      "watching": false
+      "watching": false,
+      "whenKey": 99999999,
+      "whenGroup": ""
      },
      {
+      "id": "apple:ted-lasso",
       "t": "Ted Lasso",
       "appName": "Apple TV",
       "color": "0x8E8E93FF",
@@ -670,9 +785,12 @@
       "blurb": "An American football coach takes over a Premier League club.",
       "rank": "",
       "liked": false,
-      "watching": false
+      "watching": false,
+      "whenKey": 99999999,
+      "whenGroup": "No date yet"
      },
      {
+      "id": "apple:for-all-mankind",
       "t": "For All Mankind",
       "appName": "Apple TV",
       "color": "0x8E8E93FF",
@@ -687,9 +805,12 @@
       "blurb": "What if the Soviets reached the Moon first?",
       "rank": "",
       "liked": false,
-      "watching": false
+      "watching": false,
+      "whenKey": 99999999,
+      "whenGroup": "No date yet"
      },
      {
+      "id": "disney:wandavision",
       "t": "WandaVision",
       "appName": "Disney+",
       "color": "0x1F6FFFFF",
@@ -704,9 +825,12 @@
       "blurb": "A sitcom suburb with something very wrong underneath.",
       "rank": "",
       "liked": false,
-      "watching": false
+      "watching": false,
+      "whenKey": 99999999,
+      "whenGroup": ""
      },
      {
+      "id": "hbomax:industry",
       "t": "Industry",
       "appName": "HBO Max",
       "color": "0x7B2CFFFF",
@@ -721,9 +845,12 @@
       "blurb": "Young bankers burn bright and fast in London finance.",
       "rank": "",
       "liked": false,
-      "watching": false
+      "watching": false,
+      "whenKey": 99999999,
+      "whenGroup": "No date yet"
      },
      {
+      "id": "hulu:dying-for-sex",
       "t": "Dying for Sex",
       "appName": "Hulu",
       "color": "0x1CE783FF",
@@ -738,9 +865,12 @@
       "blurb": "A terminal diagnosis sends a woman looking for pleasure.",
       "rank": "",
       "liked": false,
-      "watching": false
+      "watching": false,
+      "whenKey": 99999999,
+      "whenGroup": ""
      },
      {
+      "id": "paramount:evil",
       "t": "Evil",
       "appName": "Paramount+",
       "color": "0x0064FFFF",
@@ -755,9 +885,12 @@
       "blurb": "A skeptic and a priest investigate possible demons.",
       "rank": "",
       "liked": false,
-      "watching": false
+      "watching": false,
+      "whenKey": 99999999,
+      "whenGroup": ""
      },
      {
+      "id": "peacock:poker-face",
       "t": "Poker Face",
       "appName": "Peacock",
       "color": "0xF5B700FF",
@@ -772,9 +905,12 @@
       "blurb": "A human lie detector solves a case each week.",
       "rank": "",
       "liked": false,
-      "watching": false
+      "watching": false,
+      "whenKey": 99999999,
+      "whenGroup": ""
      },
      {
+      "id": "peacock:downton-abbey",
       "t": "Downton Abbey",
       "appName": "Peacock",
       "color": "0xF5B700FF",
@@ -789,9 +925,12 @@
       "blurb": "An aristocratic family and its servants, 1912 on.",
       "rank": "",
       "liked": false,
-      "watching": false
+      "watching": false,
+      "whenKey": 99999999,
+      "whenGroup": ""
      },
      {
+      "id": "prime:the-boys",
       "t": "The Boys",
       "appName": "Prime Video",
       "color": "0x00A8E1FF",
@@ -806,9 +945,12 @@
       "blurb": "Vigilantes take on corrupt corporate superheroes.",
       "rank": "",
       "liked": false,
-      "watching": false
+      "watching": false,
+      "whenKey": 99999999,
+      "whenGroup": ""
      },
      {
+      "id": "prime:the-marvelous-mrs-maisel",
       "t": "The Marvelous Mrs. Maisel",
       "appName": "Prime Video",
       "color": "0x00A8E1FF",
@@ -823,9 +965,12 @@
       "blurb": "A 1950s housewife becomes a stand-up comic.",
       "rank": "",
       "liked": false,
-      "watching": false
+      "watching": false,
+      "whenKey": 99999999,
+      "whenGroup": ""
      },
      {
+      "id": "apple:shrinking",
       "t": "Shrinking",
       "appName": "Apple TV",
       "color": "0x8E8E93FF",
@@ -840,9 +985,12 @@
       "blurb": "A grieving therapist starts telling clients the truth.",
       "rank": "",
       "liked": false,
-      "watching": false
+      "watching": false,
+      "whenKey": 99999999,
+      "whenGroup": "No date yet"
      },
      {
+      "id": "disney:loki",
       "t": "Loki",
       "appName": "Disney+",
       "color": "0x1F6FFFFF",
@@ -857,9 +1005,12 @@
       "blurb": "The god of mischief, drafted by a time agency.",
       "rank": "",
       "liked": false,
-      "watching": false
+      "watching": false,
+      "whenKey": 99999999,
+      "whenGroup": ""
      },
      {
+      "id": "hbomax:the-white-lotus",
       "t": "The White Lotus",
       "appName": "HBO Max",
       "color": "0x7B2CFFFF",
@@ -874,9 +1025,12 @@
       "blurb": "Rich guests, one luxury resort, and a body.",
       "rank": "",
       "liked": false,
-      "watching": false
+      "watching": false,
+      "whenKey": 99999999,
+      "whenGroup": "No date yet"
      },
      {
+      "id": "hulu:the-bear",
       "t": "The Bear",
       "appName": "Hulu",
       "color": "0x1CE783FF",
@@ -891,9 +1045,12 @@
       "blurb": "A fine-dining chef takes over his family's sandwich shop.",
       "rank": "",
       "liked": false,
-      "watching": false
+      "watching": false,
+      "whenKey": 99999999,
+      "whenGroup": "No date yet"
      },
      {
+      "id": "hulu:the-lowdown",
       "t": "The Lowdown",
       "appName": "Hulu",
       "color": "0x1CE783FF",
@@ -908,9 +1065,12 @@
       "blurb": "A Tulsa truth-seeking journalist digs into the town's buried crimes.",
       "rank": "",
       "liked": false,
-      "watching": false
+      "watching": false,
+      "whenKey": 99999999,
+      "whenGroup": "No date yet"
      },
      {
+      "id": "netflix:stranger-things",
       "t": "Stranger Things",
       "appName": "Netflix",
       "color": "0xE50914FF",
@@ -925,9 +1085,12 @@
       "blurb": "The Hawkins kids' last fight with the Upside Down.",
       "rank": "",
       "liked": false,
-      "watching": false
+      "watching": false,
+      "whenKey": 99999999,
+      "whenGroup": ""
      },
      {
+      "id": "netflix:the-diplomat",
       "t": "The Diplomat",
       "appName": "Netflix",
       "color": "0xE50914FF",
@@ -942,9 +1105,12 @@
       "blurb": "A blunt career diplomat lands the ambassadorship from hell.",
       "rank": "",
       "liked": false,
-      "watching": false
+      "watching": false,
+      "whenKey": 99999999,
+      "whenGroup": "No date yet"
      },
      {
+      "id": "paramount:yellowjackets",
       "t": "Yellowjackets",
       "appName": "Paramount+",
       "color": "0x0064FFFF",
@@ -959,9 +1125,12 @@
       "blurb": "A girls' soccer team, a plane crash, and what came after.",
       "rank": "",
       "liked": false,
-      "watching": false
+      "watching": false,
+      "whenKey": 99999999,
+      "whenGroup": "No date yet"
      },
      {
+      "id": "paramount:1923",
       "t": "1923",
       "appName": "Paramount+",
       "color": "0x0064FFFF",
@@ -976,9 +1145,12 @@
       "blurb": "The Duttons survive drought and the Depression.",
       "rank": "",
       "liked": false,
-      "watching": false
+      "watching": false,
+      "whenKey": 99999999,
+      "whenGroup": ""
      },
      {
+      "id": "paramount:dexter-resurrection",
       "t": "Dexter: Resurrection",
       "appName": "Paramount+",
       "color": "0x0064FFFF",
@@ -993,9 +1165,12 @@
       "blurb": "Dexter Morgan, alive and hunting in New York.",
       "rank": "",
       "liked": false,
-      "watching": false
+      "watching": false,
+      "whenKey": 99999999,
+      "whenGroup": "No date yet"
      },
      {
+      "id": "paramount:south-park",
       "t": "South Park",
       "appName": "Paramount+",
       "color": "0x0064FFFF",
@@ -1010,9 +1185,12 @@
       "blurb": "Still the sharpest satire on TV.",
       "rank": "",
       "liked": false,
-      "watching": false
+      "watching": false,
+      "whenKey": 99999999,
+      "whenGroup": "No date yet"
      },
      {
+      "id": "apple:silo",
       "t": "Silo",
       "appName": "Apple TV",
       "color": "0x8E8E93FF",
@@ -1027,9 +1205,12 @@
       "blurb": "The last humans live in a buried silo, and it's lying to them.",
       "rank": "",
       "liked": false,
-      "watching": false
+      "watching": false,
+      "whenKey": 99999999,
+      "whenGroup": "No date yet"
      },
      {
+      "id": "hbomax:task",
       "t": "Task",
       "appName": "HBO Max",
       "color": "0x7B2CFFFF",
@@ -1044,9 +1225,12 @@
       "blurb": "An FBI agent hunts a crew robbing drug houses.",
       "rank": "",
       "liked": false,
-      "watching": false
+      "watching": false,
+      "whenKey": 99999999,
+      "whenGroup": "No date yet"
      },
      {
+      "id": "netflix:the-crown",
       "t": "The Crown",
       "appName": "Netflix",
       "color": "0xE50914FF",
@@ -1061,9 +1245,12 @@
       "blurb": "The reign of Elizabeth II, decade by decade.",
       "rank": "",
       "liked": false,
-      "watching": false
+      "watching": false,
+      "whenKey": 99999999,
+      "whenGroup": ""
      },
      {
+      "id": "disney:wonder-man",
       "t": "Wonder Man",
       "appName": "Disney+",
       "color": "0x1F6FFFFF",
@@ -1078,9 +1265,12 @@
       "blurb": "A struggling actor auditions for a superhero remake.",
       "rank": "",
       "liked": false,
-      "watching": false
+      "watching": false,
+      "whenKey": 99999999,
+      "whenGroup": "No date yet"
      },
      {
+      "id": "disney:the-mandalorian",
       "t": "The Mandalorian",
       "appName": "Disney+",
       "color": "0x1F6FFFFF",
@@ -1095,9 +1285,12 @@
       "blurb": "A bounty hunter and a very small Jedi.",
       "rank": "",
       "liked": false,
-      "watching": false
+      "watching": false,
+      "whenKey": 99999999,
+      "whenGroup": ""
      },
      {
+      "id": "hbomax:peacemaker",
       "t": "Peacemaker",
       "appName": "HBO Max",
       "color": "0x7B2CFFFF",
@@ -1112,9 +1305,12 @@
       "blurb": "DC's most obnoxious hero, with a heart under the swagger.",
       "rank": "",
       "liked": false,
-      "watching": false
+      "watching": false,
+      "whenKey": 99999999,
+      "whenGroup": ""
      },
      {
+      "id": "hbomax:the-chair-company",
       "t": "The Chair Company",
       "appName": "HBO Max",
       "color": "0x7B2CFFFF",
@@ -1129,9 +1325,12 @@
       "blurb": "Tim Robinson spirals into a conspiracy over a broken chair.",
       "rank": "",
       "liked": false,
-      "watching": false
+      "watching": false,
+      "whenKey": 99999999,
+      "whenGroup": "No date yet"
      },
      {
+      "id": "hulu:alien-earth",
       "t": "Alien: Earth",
       "appName": "Hulu",
       "color": "0x1CE783FF",
@@ -1146,9 +1345,12 @@
       "blurb": "The Xenomorph finally reaches Earth.",
       "rank": "",
       "liked": false,
-      "watching": false
+      "watching": false,
+      "whenKey": 99999999,
+      "whenGroup": "No date yet"
      },
      {
+      "id": "netflix:ozark",
       "t": "Ozark",
       "appName": "Netflix",
       "color": "0xE50914FF",
@@ -1163,9 +1365,12 @@
       "blurb": "A money launderer drags his family into the Ozarks.",
       "rank": "",
       "liked": false,
-      "watching": false
+      "watching": false,
+      "whenKey": 99999999,
+      "whenGroup": ""
      },
      {
+      "id": "peacock:the-traitors",
       "t": "The Traitors",
       "appName": "Peacock",
       "color": "0xF5B700FF",
@@ -1180,9 +1385,12 @@
       "blurb": "Celebrities, a Scottish castle, and secret murderers.",
       "rank": "",
       "liked": false,
-      "watching": false
+      "watching": false,
+      "whenKey": 20270014,
+      "whenGroup": "January 2027"
      },
      {
+      "id": "prime:reacher",
       "t": "Reacher",
       "appName": "Prime Video",
       "color": "0x00A8E1FF",
@@ -1197,9 +1405,12 @@
       "blurb": "A giant ex-MP walks into towns and fixes them by force.",
       "rank": "",
       "liked": false,
-      "watching": false
+      "watching": false,
+      "whenKey": 99999999,
+      "whenGroup": "No date yet"
      },
      {
+      "id": "prime:bosch",
       "t": "Bosch",
       "appName": "Prime Video",
       "color": "0x00A8E1FF",
@@ -1214,9 +1425,12 @@
       "blurb": "An LAPD homicide detective who never lets go.",
       "rank": "",
       "liked": false,
-      "watching": false
+      "watching": false,
+      "whenKey": 99999999,
+      "whenGroup": ""
      },
      {
+      "id": "apple:widow-s-bay",
       "t": "Widow's Bay",
       "appName": "Apple TV",
       "color": "0x8E8E93FF",
@@ -1231,9 +1445,12 @@
       "blurb": "A small-town mayor and a very haunted island.",
       "rank": "",
       "liked": false,
-      "watching": false
+      "watching": false,
+      "whenKey": 99999999,
+      "whenGroup": "No date yet"
      },
      {
+      "id": "disney:daredevil-born-again",
       "t": "Daredevil: Born Again",
       "appName": "Disney+",
       "color": "0x1F6FFFFF",
@@ -1248,9 +1465,12 @@
       "blurb": "Matt Murdock vs. Mayor Wilson Fisk.",
       "rank": "",
       "liked": false,
-      "watching": false
+      "watching": false,
+      "whenKey": 99999999,
+      "whenGroup": "No date yet"
      },
      {
+      "id": "hulu:love-story",
       "t": "Love Story",
       "appName": "Hulu",
       "color": "0x1CE783FF",
@@ -1265,9 +1485,12 @@
       "blurb": "The romance of JFK Jr. and Carolyn Bessette.",
       "rank": "",
       "liked": false,
-      "watching": false
+      "watching": false,
+      "whenKey": 99999999,
+      "whenGroup": ""
      },
      {
+      "id": "netflix:black-mirror",
       "t": "Black Mirror",
       "appName": "Netflix",
       "color": "0xE50914FF",
@@ -1282,9 +1505,12 @@
       "blurb": "Tech-gone-wrong stories; start anywhere.",
       "rank": "",
       "liked": false,
-      "watching": false
+      "watching": false,
+      "whenKey": 99999999,
+      "whenGroup": "No date yet"
      },
      {
+      "id": "netflix:squid-game",
       "t": "Squid Game",
       "appName": "Netflix",
       "color": "0xE50914FF",
@@ -1299,9 +1525,12 @@
       "blurb": "Debtors play deadly children's games for a fortune.",
       "rank": "",
       "liked": false,
-      "watching": false
+      "watching": false,
+      "whenKey": 99999999,
+      "whenGroup": ""
      },
      {
+      "id": "peacock:yellowstone",
       "t": "Yellowstone",
       "appName": "Peacock",
       "color": "0xF5B700FF",
@@ -1316,9 +1545,12 @@
       "blurb": "The Dutton family fights to keep their ranch.",
       "rank": "",
       "liked": false,
-      "watching": false
+      "watching": false,
+      "whenKey": 99999999,
+      "whenGroup": ""
      },
      {
+      "id": "peacock:mrs-davis",
       "t": "Mrs. Davis",
       "appName": "Peacock",
       "color": "0xF5B700FF",
@@ -1333,9 +1565,12 @@
       "blurb": "A nun takes on an all-powerful AI.",
       "rank": "",
       "liked": false,
-      "watching": false
+      "watching": false,
+      "whenKey": 99999999,
+      "whenGroup": ""
      },
      {
+      "id": "prime:spider-noir",
       "t": "Spider-Noir",
       "appName": "Prime Video",
       "color": "0x00A8E1FF",
@@ -1350,9 +1585,12 @@
       "blurb": "Nicolas Cage as a 1930s Spider-Man.",
       "rank": "",
       "liked": false,
-      "watching": false
+      "watching": false,
+      "whenKey": 99999999,
+      "whenGroup": "No date yet"
      },
      {
+      "id": "disney:agatha-all-along",
       "t": "Agatha All Along",
       "appName": "Disney+",
       "color": "0x1F6FFFFF",
@@ -1367,9 +1605,12 @@
       "blurb": "A witch's road trip, with musical numbers.",
       "rank": "",
       "liked": false,
-      "watching": false
+      "watching": false,
+      "whenKey": 99999999,
+      "whenGroup": ""
      },
      {
+      "id": "hbomax:house-of-the-dragon",
       "t": "House of the Dragon",
       "appName": "HBO Max",
       "color": "0x7B2CFFFF",
@@ -1384,9 +1625,12 @@
       "blurb": "The Targaryen civil war, 200 years before Thrones.",
       "rank": "",
       "liked": false,
-      "watching": false
+      "watching": false,
+      "whenKey": 99999999,
+      "whenGroup": "No date yet"
      },
      {
+      "id": "hulu:rivals",
       "t": "Rivals",
       "appName": "Hulu",
       "color": "0x1CE783FF",
@@ -1401,9 +1645,12 @@
       "blurb": "Bed-hopping TV executives in 1980s England.",
       "rank": "",
       "liked": false,
-      "watching": false
+      "watching": false,
+      "whenKey": 99999999,
+      "whenGroup": "No date yet"
      },
      {
+      "id": "netflix:nobody-wants-this",
       "t": "Nobody Wants This",
       "appName": "Netflix",
       "color": "0xE50914FF",
@@ -1418,9 +1665,12 @@
       "blurb": "An agnostic podcast host falls for a rabbi.",
       "rank": "",
       "liked": false,
-      "watching": false
+      "watching": false,
+      "whenKey": 99999999,
+      "whenGroup": "No date yet"
      },
      {
+      "id": "prime:mr-mrs-smith",
       "t": "Mr. & Mrs. Smith",
       "appName": "Prime Video",
       "color": "0x00A8E1FF",
@@ -1435,9 +1685,12 @@
       "blurb": "Two strangers paired as married spies.",
       "rank": "",
       "liked": false,
-      "watching": false
+      "watching": false,
+      "whenKey": 99999999,
+      "whenGroup": "No date yet"
      },
      {
+      "id": "apple:foundation",
       "t": "Foundation",
       "appName": "Apple TV",
       "color": "0x8E8E93FF",
@@ -1452,9 +1705,12 @@
       "blurb": "Asimov's galactic empire in slow collapse.",
       "rank": "",
       "liked": false,
-      "watching": false
+      "watching": false,
+      "whenKey": 99999999,
+      "whenGroup": "No date yet"
      },
      {
+      "id": "apple:dope-thief",
       "t": "Dope Thief",
       "appName": "Apple TV",
       "color": "0x8E8E93FF",
@@ -1469,9 +1725,12 @@
       "blurb": "Two friends pose as DEA agents to rob a drug house.",
       "rank": "",
       "liked": false,
-      "watching": false
+      "watching": false,
+      "whenKey": 99999999,
+      "whenGroup": ""
      },
      {
+      "id": "hulu:paradise",
       "t": "Paradise",
       "appName": "Hulu",
       "color": "0x1CE783FF",
@@ -1486,9 +1745,12 @@
       "blurb": "A president is murdered inside a very strange town.",
       "rank": "",
       "liked": false,
-      "watching": false
+      "watching": false,
+      "whenKey": 99999999,
+      "whenGroup": "No date yet"
      },
      {
+      "id": "hulu:the-handmaid-s-tale",
       "t": "The Handmaid's Tale",
       "appName": "Hulu",
       "color": "0x1CE783FF",
@@ -1503,9 +1765,12 @@
       "blurb": "Life and resistance in theocratic Gilead.",
       "rank": "",
       "liked": false,
-      "watching": false
+      "watching": false,
+      "whenKey": 99999999,
+      "whenGroup": ""
      },
      {
+      "id": "netflix:something-very-bad-is-going-to-happen",
       "t": "Something Very Bad Is Going to Happen",
       "appName": "Netflix",
       "color": "0xE50914FF",
@@ -1520,9 +1785,12 @@
       "blurb": "A bride's wedding week curdles into creeping dread.",
       "rank": "",
       "liked": false,
-      "watching": false
+      "watching": false,
+      "whenKey": 99999999,
+      "whenGroup": "No date yet"
      },
      {
+      "id": "paramount:lioness",
       "t": "Lioness",
       "appName": "Paramount+",
       "color": "0x0064FFFF",
@@ -1537,9 +1805,12 @@
       "blurb": "A Marine goes undercover inside a terror family.",
       "rank": "",
       "liked": false,
-      "watching": false
+      "watching": false,
+      "whenKey": 99999999,
+      "whenGroup": "No date yet"
      },
      {
+      "id": "prime:gen-v",
       "t": "Gen V",
       "appName": "Prime Video",
       "color": "0x00A8E1FF",
@@ -1554,9 +1825,12 @@
       "blurb": "College for Supes, from The Boys universe.",
       "rank": "",
       "liked": false,
-      "watching": false
+      "watching": false,
+      "whenKey": 99999999,
+      "whenGroup": "No date yet"
      },
      {
+      "id": "paramount:mobland",
       "t": "MobLand",
       "appName": "Paramount+",
       "color": "0x0064FFFF",
@@ -1571,9 +1845,12 @@
       "blurb": "A fixer keeps a London crime family together.",
       "rank": "",
       "liked": false,
-      "watching": false
+      "watching": false,
+      "whenKey": 99999999,
+      "whenGroup": "No date yet"
      },
      {
+      "id": "hbomax:euphoria",
       "t": "Euphoria",
       "appName": "HBO Max",
       "color": "0x7B2CFFFF",
@@ -1588,9 +1865,12 @@
       "blurb": "Teens in freefall, shot like a fever dream.",
       "rank": "",
       "liked": false,
-      "watching": false
+      "watching": false,
+      "whenKey": 99999999,
+      "whenGroup": "No date yet"
      },
      {
+      "id": "netflix:wednesday",
       "t": "Wednesday",
       "appName": "Netflix",
       "color": "0xE50914FF",
@@ -1605,9 +1885,12 @@
       "blurb": "Wednesday Addams investigates murders at Nevermore.",
       "rank": "",
       "liked": false,
-      "watching": false
+      "watching": false,
+      "whenKey": 99999999,
+      "whenGroup": "No date yet"
      },
      {
+      "id": "netflix:bridgerton",
       "t": "Bridgerton",
       "appName": "Netflix",
       "color": "0xE50914FF",
@@ -1622,9 +1905,12 @@
       "blurb": "Regency romances, one sibling per season.",
       "rank": "",
       "liked": false,
-      "watching": false
+      "watching": false,
+      "whenKey": 99999999,
+      "whenGroup": "No date yet"
      },
      {
+      "id": "paramount:landman",
       "t": "Landman",
       "appName": "Paramount+",
       "color": "0x0064FFFF",
@@ -1639,9 +1925,12 @@
       "blurb": "Billy Bob Thornton runs crisis control in the Texas oil fields.",
       "rank": "",
       "liked": false,
-      "watching": false
+      "watching": false,
+      "whenKey": 99999999,
+      "whenGroup": "No date yet"
      },
      {
+      "id": "paramount:the-agency",
       "t": "The Agency",
       "appName": "Paramount+",
       "color": "0x0064FFFF",
@@ -1656,9 +1945,12 @@
       "blurb": "A CIA officer called home from deep cover.",
       "rank": "",
       "liked": false,
-      "watching": false
+      "watching": false,
+      "whenKey": 99999999,
+      "whenGroup": "No date yet"
      },
      {
+      "id": "peacock:the-paper",
       "t": "The Paper",
       "appName": "Peacock",
       "color": "0xF5B700FF",
@@ -1673,9 +1965,12 @@
       "blurb": "The Office crew's mockumentary, now at a dying newspaper.",
       "rank": "",
       "liked": false,
-      "watching": false
+      "watching": false,
+      "whenKey": 99999999,
+      "whenGroup": "No date yet"
      },
      {
+      "id": "peacock:twisted-metal",
       "t": "Twisted Metal",
       "appName": "Peacock",
       "color": "0xF5B700FF",
@@ -1690,9 +1985,12 @@
       "blurb": "A milkman delivers a package across a lawless wasteland.",
       "rank": "",
       "liked": false,
-      "watching": false
+      "watching": false,
+      "whenKey": 99999999,
+      "whenGroup": "No date yet"
      },
      {
+      "id": "prime:jack-ryan",
       "t": "Jack Ryan",
       "appName": "Prime Video",
       "color": "0x00A8E1FF",
@@ -1707,7 +2005,9 @@
       "blurb": "Tom Clancy's CIA analyst in the field.",
       "rank": "",
       "liked": false,
-      "watching": false
+      "watching": false,
+      "whenKey": 99999999,
+      "whenGroup": ""
      }
     ]
    }
@@ -1718,6 +2018,7 @@
     "title": "Apple TV",
     "items": [
      {
+      "id": "apple:severance",
       "t": "Severance",
       "appName": "Apple TV",
       "color": "0x8E8E93FF",
@@ -1732,9 +2033,12 @@
       "blurb": "Workers surgically split their office selves from home.",
       "rank": "1",
       "liked": false,
-      "watching": false
+      "watching": false,
+      "whenKey": 99999999,
+      "whenGroup": "No date yet"
      },
      {
+      "id": "apple:slow-horses",
       "t": "Slow Horses",
       "appName": "Apple TV",
       "color": "0x8E8E93FF",
@@ -1749,9 +2053,12 @@
       "blurb": "MI5's washed-up rejects keep stumbling into real cases.",
       "rank": "2",
       "liked": false,
-      "watching": false
+      "watching": false,
+      "whenKey": 99999999,
+      "whenGroup": "No date yet"
      },
      {
+      "id": "apple:pluribus",
       "t": "Pluribus",
       "appName": "Apple TV",
       "color": "0x8E8E93FF",
@@ -1766,9 +2073,12 @@
       "blurb": "Vince Gilligan: the one unhappy person on a blissful Earth.",
       "rank": "3",
       "liked": false,
-      "watching": false
+      "watching": false,
+      "whenKey": 99999999,
+      "whenGroup": "No date yet"
      },
      {
+      "id": "apple:the-studio",
       "t": "The Studio",
       "appName": "Apple TV",
       "color": "0x8E8E93FF",
@@ -1783,9 +2093,12 @@
       "blurb": "Seth Rogen runs a Hollywood studio, badly.",
       "rank": "4",
       "liked": false,
-      "watching": false
+      "watching": false,
+      "whenKey": 99999999,
+      "whenGroup": "No date yet"
      },
      {
+      "id": "apple:ted-lasso",
       "t": "Ted Lasso",
       "appName": "Apple TV",
       "color": "0x8E8E93FF",
@@ -1800,9 +2113,12 @@
       "blurb": "An American football coach takes over a Premier League club.",
       "rank": "5",
       "liked": false,
-      "watching": false
+      "watching": false,
+      "whenKey": 99999999,
+      "whenGroup": "No date yet"
      },
      {
+      "id": "apple:for-all-mankind",
       "t": "For All Mankind",
       "appName": "Apple TV",
       "color": "0x8E8E93FF",
@@ -1817,9 +2133,12 @@
       "blurb": "What if the Soviets reached the Moon first?",
       "rank": "6",
       "liked": false,
-      "watching": false
+      "watching": false,
+      "whenKey": 99999999,
+      "whenGroup": "No date yet"
      },
      {
+      "id": "apple:shrinking",
       "t": "Shrinking",
       "appName": "Apple TV",
       "color": "0x8E8E93FF",
@@ -1834,9 +2153,12 @@
       "blurb": "A grieving therapist starts telling clients the truth.",
       "rank": "7",
       "liked": false,
-      "watching": false
+      "watching": false,
+      "whenKey": 99999999,
+      "whenGroup": "No date yet"
      },
      {
+      "id": "apple:silo",
       "t": "Silo",
       "appName": "Apple TV",
       "color": "0x8E8E93FF",
@@ -1851,9 +2173,12 @@
       "blurb": "The last humans live in a buried silo, and it's lying to them.",
       "rank": "8",
       "liked": false,
-      "watching": false
+      "watching": false,
+      "whenKey": 99999999,
+      "whenGroup": "No date yet"
      },
      {
+      "id": "apple:widow-s-bay",
       "t": "Widow's Bay",
       "appName": "Apple TV",
       "color": "0x8E8E93FF",
@@ -1868,9 +2193,12 @@
       "blurb": "A small-town mayor and a very haunted island.",
       "rank": "9",
       "liked": false,
-      "watching": false
+      "watching": false,
+      "whenKey": 99999999,
+      "whenGroup": "No date yet"
      },
      {
+      "id": "apple:bad-monkey",
       "t": "Bad Monkey",
       "appName": "Apple TV",
       "color": "0x8E8E93FF",
@@ -1885,9 +2213,12 @@
       "blurb": "A demoted Florida detective and a severed arm.",
       "rank": "10",
       "liked": false,
-      "watching": false
+      "watching": false,
+      "whenKey": 99999999,
+      "whenGroup": ""
      },
      {
+      "id": "apple:foundation",
       "t": "Foundation",
       "appName": "Apple TV",
       "color": "0x8E8E93FF",
@@ -1902,9 +2233,12 @@
       "blurb": "Asimov's galactic empire in slow collapse.",
       "rank": "11",
       "liked": false,
-      "watching": false
+      "watching": false,
+      "whenKey": 99999999,
+      "whenGroup": "No date yet"
      },
      {
+      "id": "apple:dope-thief",
       "t": "Dope Thief",
       "appName": "Apple TV",
       "color": "0x8E8E93FF",
@@ -1919,7 +2253,9 @@
       "blurb": "Two friends pose as DEA agents to rob a drug house.",
       "rank": "12",
       "liked": false,
-      "watching": false
+      "watching": false,
+      "whenKey": 99999999,
+      "whenGroup": ""
      }
     ]
    },
@@ -1928,6 +2264,7 @@
     "title": "Disney+",
     "items": [
      {
+      "id": "disney:andor",
       "t": "Andor",
       "appName": "Disney+",
       "color": "0x1F6FFFFF",
@@ -1942,9 +2279,12 @@
       "blurb": "How a thief became a rebel, before Rogue One.",
       "rank": "1",
       "liked": false,
-      "watching": false
+      "watching": false,
+      "whenKey": 99999999,
+      "whenGroup": ""
      },
      {
+      "id": "disney:x-men-97",
       "t": "X-Men '97",
       "appName": "Disney+",
       "color": "0x1F6FFFFF",
@@ -1959,9 +2299,12 @@
       "blurb": "The 90s cartoon, continued and grown up.",
       "rank": "2",
       "liked": false,
-      "watching": false
+      "watching": false,
+      "whenKey": 99999999,
+      "whenGroup": "No date yet"
      },
      {
+      "id": "disney:wandavision",
       "t": "WandaVision",
       "appName": "Disney+",
       "color": "0x1F6FFFFF",
@@ -1976,9 +2319,12 @@
       "blurb": "A sitcom suburb with something very wrong underneath.",
       "rank": "3",
       "liked": false,
-      "watching": false
+      "watching": false,
+      "whenKey": 99999999,
+      "whenGroup": ""
      },
      {
+      "id": "disney:loki",
       "t": "Loki",
       "appName": "Disney+",
       "color": "0x1F6FFFFF",
@@ -1993,9 +2339,12 @@
       "blurb": "The god of mischief, drafted by a time agency.",
       "rank": "4",
       "liked": false,
-      "watching": false
+      "watching": false,
+      "whenKey": 99999999,
+      "whenGroup": ""
      },
      {
+      "id": "disney:wonder-man",
       "t": "Wonder Man",
       "appName": "Disney+",
       "color": "0x1F6FFFFF",
@@ -2010,9 +2359,12 @@
       "blurb": "A struggling actor auditions for a superhero remake.",
       "rank": "5",
       "liked": false,
-      "watching": false
+      "watching": false,
+      "whenKey": 99999999,
+      "whenGroup": "No date yet"
      },
      {
+      "id": "disney:the-mandalorian",
       "t": "The Mandalorian",
       "appName": "Disney+",
       "color": "0x1F6FFFFF",
@@ -2027,9 +2379,12 @@
       "blurb": "A bounty hunter and a very small Jedi.",
       "rank": "6",
       "liked": false,
-      "watching": false
+      "watching": false,
+      "whenKey": 99999999,
+      "whenGroup": ""
      },
      {
+      "id": "disney:daredevil-born-again",
       "t": "Daredevil: Born Again",
       "appName": "Disney+",
       "color": "0x1F6FFFFF",
@@ -2044,9 +2399,12 @@
       "blurb": "Matt Murdock vs. Mayor Wilson Fisk.",
       "rank": "7",
       "liked": false,
-      "watching": false
+      "watching": false,
+      "whenKey": 99999999,
+      "whenGroup": "No date yet"
      },
      {
+      "id": "disney:agatha-all-along",
       "t": "Agatha All Along",
       "appName": "Disney+",
       "color": "0x1F6FFFFF",
@@ -2061,7 +2419,9 @@
       "blurb": "A witch's road trip, with musical numbers.",
       "rank": "8",
       "liked": false,
-      "watching": false
+      "watching": false,
+      "whenKey": 99999999,
+      "whenGroup": ""
      }
     ]
    },
@@ -2070,6 +2430,7 @@
     "title": "HBO Max",
     "items": [
      {
+      "id": "hbomax:harry-potter",
       "t": "Harry Potter",
       "appName": "HBO Max",
       "color": "0x7B2CFFFF",
@@ -2084,9 +2445,12 @@
       "blurb": "The books adapted as a series, one season per book.",
       "rank": "",
       "liked": false,
-      "watching": false
+      "watching": false,
+      "whenKey": 20261125,
+      "whenGroup": "December"
      },
      {
+      "id": "hbomax:the-pitt",
       "t": "The Pitt",
       "appName": "HBO Max",
       "color": "0x7B2CFFFF",
@@ -2101,9 +2465,12 @@
       "blurb": "One ER shift per season, an hour per episode.",
       "rank": "1",
       "liked": false,
-      "watching": false
+      "watching": false,
+      "whenKey": 20270032,
+      "whenGroup": "January 2027"
      },
      {
+      "id": "hbomax:succession",
       "t": "Succession",
       "appName": "HBO Max",
       "color": "0x7B2CFFFF",
@@ -2118,9 +2485,12 @@
       "blurb": "A media dynasty's children fight to inherit the throne.",
       "rank": "2",
       "liked": false,
-      "watching": false
+      "watching": false,
+      "whenKey": 99999999,
+      "whenGroup": ""
      },
      {
+      "id": "hbomax:somebody-somewhere",
       "t": "Somebody Somewhere",
       "appName": "HBO Max",
       "color": "0x7B2CFFFF",
@@ -2135,9 +2505,12 @@
       "blurb": "A woman finds her people back home in Kansas.",
       "rank": "3",
       "liked": false,
-      "watching": false
+      "watching": false,
+      "whenKey": 99999999,
+      "whenGroup": ""
      },
      {
+      "id": "hbomax:the-last-of-us",
       "t": "The Last of Us",
       "appName": "HBO Max",
       "color": "0x7B2CFFFF",
@@ -2152,9 +2525,12 @@
       "blurb": "Survival and grief after a fungal apocalypse.",
       "rank": "4",
       "liked": false,
-      "watching": false
+      "watching": false,
+      "whenKey": 99999999,
+      "whenGroup": "No date yet"
      },
      {
+      "id": "hbomax:a-knight-of-the-seven-kingdoms",
       "t": "A Knight of the Seven Kingdoms",
       "appName": "HBO Max",
       "color": "0x7B2CFFFF",
@@ -2169,9 +2545,12 @@
       "blurb": "A hedge knight and his squire, a century before Thrones.",
       "rank": "5",
       "liked": false,
-      "watching": false
+      "watching": false,
+      "whenKey": 20271132,
+      "whenGroup": "Sometime in 2027"
      },
      {
+      "id": "hbomax:hacks",
       "t": "Hacks",
       "appName": "HBO Max",
       "color": "0x7B2CFFFF",
@@ -2186,9 +2565,12 @@
       "blurb": "A Vegas comedy legend and her Gen Z writer.",
       "rank": "6",
       "liked": false,
-      "watching": false
+      "watching": false,
+      "whenKey": 99999999,
+      "whenGroup": ""
      },
      {
+      "id": "hbomax:the-penguin",
       "t": "The Penguin",
       "appName": "HBO Max",
       "color": "0x7B2CFFFF",
@@ -2203,9 +2585,12 @@
       "blurb": "Oz Cobb's bloody climb through Gotham's underworld.",
       "rank": "7",
       "liked": false,
-      "watching": false
+      "watching": false,
+      "whenKey": 99999999,
+      "whenGroup": ""
      },
      {
+      "id": "hbomax:industry",
       "t": "Industry",
       "appName": "HBO Max",
       "color": "0x7B2CFFFF",
@@ -2220,9 +2605,12 @@
       "blurb": "Young bankers burn bright and fast in London finance.",
       "rank": "8",
       "liked": false,
-      "watching": false
+      "watching": false,
+      "whenKey": 99999999,
+      "whenGroup": "No date yet"
      },
      {
+      "id": "hbomax:the-white-lotus",
       "t": "The White Lotus",
       "appName": "HBO Max",
       "color": "0x7B2CFFFF",
@@ -2237,9 +2625,12 @@
       "blurb": "Rich guests, one luxury resort, and a body.",
       "rank": "9",
       "liked": false,
-      "watching": false
+      "watching": false,
+      "whenKey": 99999999,
+      "whenGroup": "No date yet"
      },
      {
+      "id": "hbomax:task",
       "t": "Task",
       "appName": "HBO Max",
       "color": "0x7B2CFFFF",
@@ -2254,9 +2645,12 @@
       "blurb": "An FBI agent hunts a crew robbing drug houses.",
       "rank": "10",
       "liked": false,
-      "watching": false
+      "watching": false,
+      "whenKey": 99999999,
+      "whenGroup": "No date yet"
      },
      {
+      "id": "hbomax:c-b-strike",
       "t": "C.B. Strike",
       "appName": "HBO Max",
       "color": "0x7B2CFFFF",
@@ -2271,9 +2665,12 @@
       "blurb": "A war-veteran private eye and his partner crack London's darkest cases.",
       "rank": "11",
       "liked": false,
-      "watching": false
+      "watching": false,
+      "whenKey": 20261107,
+      "whenGroup": "December"
      },
      {
+      "id": "hbomax:peacemaker",
       "t": "Peacemaker",
       "appName": "HBO Max",
       "color": "0x7B2CFFFF",
@@ -2288,9 +2685,12 @@
       "blurb": "DC's most obnoxious hero, with a heart under the swagger.",
       "rank": "12",
       "liked": false,
-      "watching": false
+      "watching": false,
+      "whenKey": 99999999,
+      "whenGroup": ""
      },
      {
+      "id": "hbomax:the-chair-company",
       "t": "The Chair Company",
       "appName": "HBO Max",
       "color": "0x7B2CFFFF",
@@ -2305,9 +2705,12 @@
       "blurb": "Tim Robinson spirals into a conspiracy over a broken chair.",
       "rank": "13",
       "liked": false,
-      "watching": false
+      "watching": false,
+      "whenKey": 99999999,
+      "whenGroup": "No date yet"
      },
      {
+      "id": "hbomax:house-of-the-dragon",
       "t": "House of the Dragon",
       "appName": "HBO Max",
       "color": "0x7B2CFFFF",
@@ -2322,9 +2725,12 @@
       "blurb": "The Targaryen civil war, 200 years before Thrones.",
       "rank": "14",
       "liked": false,
-      "watching": false
+      "watching": false,
+      "whenKey": 99999999,
+      "whenGroup": "No date yet"
      },
      {
+      "id": "hbomax:euphoria",
       "t": "Euphoria",
       "appName": "HBO Max",
       "color": "0x7B2CFFFF",
@@ -2339,7 +2745,9 @@
       "blurb": "Teens in freefall, shot like a fever dream.",
       "rank": "15",
       "liked": false,
-      "watching": false
+      "watching": false,
+      "whenKey": 99999999,
+      "whenGroup": "No date yet"
      }
     ]
    },
@@ -2348,6 +2756,7 @@
     "title": "Hulu",
     "items": [
      {
+      "id": "hulu:sho-gun",
       "t": "Shōgun",
       "appName": "Hulu",
       "color": "0x1CE783FF",
@@ -2362,9 +2771,12 @@
       "blurb": "Power, betrayal and survival in feudal Japan.",
       "rank": "1",
       "liked": false,
-      "watching": false
+      "watching": false,
+      "whenKey": 99999999,
+      "whenGroup": "No date yet"
      },
      {
+      "id": "hulu:reservation-dogs",
       "t": "Reservation Dogs",
       "appName": "Hulu",
       "color": "0x1CE783FF",
@@ -2379,9 +2791,12 @@
       "blurb": "Four Native teens in rural Oklahoma.",
       "rank": "2",
       "liked": false,
-      "watching": false
+      "watching": false,
+      "whenKey": 99999999,
+      "whenGroup": ""
      },
      {
+      "id": "hulu:abbott-elementary",
       "t": "Abbott Elementary",
       "appName": "Hulu",
       "color": "0x1CE783FF",
@@ -2396,9 +2811,12 @@
       "blurb": "A Philadelphia public school mockumentary.",
       "rank": "3",
       "liked": false,
-      "watching": false
+      "watching": false,
+      "whenKey": 99999999,
+      "whenGroup": ""
      },
      {
+      "id": "hulu:what-we-do-in-the-shadows",
       "t": "What We Do in the Shadows",
       "appName": "Hulu",
       "color": "0x1CE783FF",
@@ -2413,9 +2831,12 @@
       "blurb": "Vampire roommates on Staten Island.",
       "rank": "4",
       "liked": false,
-      "watching": false
+      "watching": false,
+      "whenKey": 99999999,
+      "whenGroup": ""
      },
      {
+      "id": "hulu:fargo",
       "t": "Fargo",
       "appName": "Hulu",
       "color": "0x1CE783FF",
@@ -2430,9 +2851,12 @@
       "blurb": "Midwestern nice meets very bad people.",
       "rank": "5",
       "liked": false,
-      "watching": false
+      "watching": false,
+      "whenKey": 99999999,
+      "whenGroup": "No date yet"
      },
      {
+      "id": "hulu:dying-for-sex",
       "t": "Dying for Sex",
       "appName": "Hulu",
       "color": "0x1CE783FF",
@@ -2447,9 +2871,12 @@
       "blurb": "A terminal diagnosis sends a woman looking for pleasure.",
       "rank": "6",
       "liked": false,
-      "watching": false
+      "watching": false,
+      "whenKey": 99999999,
+      "whenGroup": ""
      },
      {
+      "id": "hulu:the-bear",
       "t": "The Bear",
       "appName": "Hulu",
       "color": "0x1CE783FF",
@@ -2464,9 +2891,12 @@
       "blurb": "A fine-dining chef takes over his family's sandwich shop.",
       "rank": "7",
       "liked": false,
-      "watching": false
+      "watching": false,
+      "whenKey": 99999999,
+      "whenGroup": "No date yet"
      },
      {
+      "id": "hulu:the-lowdown",
       "t": "The Lowdown",
       "appName": "Hulu",
       "color": "0x1CE783FF",
@@ -2481,9 +2911,12 @@
       "blurb": "A Tulsa truth-seeking journalist digs into the town's buried crimes.",
       "rank": "8",
       "liked": false,
-      "watching": false
+      "watching": false,
+      "whenKey": 99999999,
+      "whenGroup": "No date yet"
      },
      {
+      "id": "hulu:only-murders-in-the-building",
       "t": "Only Murders in the Building",
       "appName": "Hulu",
       "color": "0x1CE783FF",
@@ -2498,9 +2931,12 @@
       "blurb": "Three neighbors, one podcast, too many murders.",
       "rank": "9",
       "liked": false,
-      "watching": false
+      "watching": false,
+      "whenKey": 20261108,
+      "whenGroup": "December"
      },
      {
+      "id": "hulu:alien-earth",
       "t": "Alien: Earth",
       "appName": "Hulu",
       "color": "0x1CE783FF",
@@ -2515,9 +2951,12 @@
       "blurb": "The Xenomorph finally reaches Earth.",
       "rank": "10",
       "liked": false,
-      "watching": false
+      "watching": false,
+      "whenKey": 99999999,
+      "whenGroup": "No date yet"
      },
      {
+      "id": "hulu:love-story",
       "t": "Love Story",
       "appName": "Hulu",
       "color": "0x1CE783FF",
@@ -2532,9 +2971,12 @@
       "blurb": "The romance of JFK Jr. and Carolyn Bessette.",
       "rank": "11",
       "liked": false,
-      "watching": false
+      "watching": false,
+      "whenKey": 99999999,
+      "whenGroup": ""
      },
      {
+      "id": "hulu:rivals",
       "t": "Rivals",
       "appName": "Hulu",
       "color": "0x1CE783FF",
@@ -2549,9 +2991,12 @@
       "blurb": "Bed-hopping TV executives in 1980s England.",
       "rank": "12",
       "liked": false,
-      "watching": false
+      "watching": false,
+      "whenKey": 99999999,
+      "whenGroup": "No date yet"
      },
      {
+      "id": "hulu:paradise",
       "t": "Paradise",
       "appName": "Hulu",
       "color": "0x1CE783FF",
@@ -2566,9 +3011,12 @@
       "blurb": "A president is murdered inside a very strange town.",
       "rank": "13",
       "liked": false,
-      "watching": false
+      "watching": false,
+      "whenKey": 99999999,
+      "whenGroup": "No date yet"
      },
      {
+      "id": "hulu:the-handmaid-s-tale",
       "t": "The Handmaid's Tale",
       "appName": "Hulu",
       "color": "0x1CE783FF",
@@ -2583,7 +3031,9 @@
       "blurb": "Life and resistance in theocratic Gilead.",
       "rank": "14",
       "liked": false,
-      "watching": false
+      "watching": false,
+      "whenKey": 99999999,
+      "whenGroup": ""
      }
     ]
    },
@@ -2592,6 +3042,7 @@
     "title": "Netflix",
     "items": [
      {
+      "id": "netflix:pride-and-prejudice",
       "t": "Pride and Prejudice",
       "appName": "Netflix",
       "color": "0xE50914FF",
@@ -2606,9 +3057,12 @@
       "blurb": "A new limited-series take on Austen's classic.",
       "rank": "",
       "liked": false,
-      "watching": false
+      "watching": false,
+      "whenKey": 99999999,
+      "whenGroup": ""
      },
      {
+      "id": "netflix:unaccustomed-earth",
       "t": "Unaccustomed Earth",
       "appName": "Netflix",
       "color": "0xE50914FF",
@@ -2623,9 +3077,12 @@
       "blurb": "Family, love and identity, drawn from Jhumpa Lahiri's stories.",
       "rank": "",
       "liked": false,
-      "watching": false
+      "watching": false,
+      "whenKey": 20261117,
+      "whenGroup": "December"
      },
      {
+      "id": "netflix:arcane",
       "t": "Arcane",
       "appName": "Netflix",
       "color": "0xE50914FF",
@@ -2640,9 +3097,12 @@
       "blurb": "Two sisters end up on opposite sides of a city at war.",
       "rank": "1",
       "liked": false,
-      "watching": false
+      "watching": false,
+      "whenKey": 99999999,
+      "whenGroup": ""
      },
      {
+      "id": "netflix:adolescence",
       "t": "Adolescence",
       "appName": "Netflix",
       "color": "0xE50914FF",
@@ -2657,9 +3117,12 @@
       "blurb": "Single-take episodes unpack a 13-year-old's arrest.",
       "rank": "2",
       "liked": false,
-      "watching": false
+      "watching": false,
+      "whenKey": 99999999,
+      "whenGroup": ""
      },
      {
+      "id": "netflix:beef",
       "t": "Beef",
       "appName": "Netflix",
       "color": "0xE50914FF",
@@ -2674,9 +3137,12 @@
       "blurb": "A road-rage feud that spirals wildly out of control.",
       "rank": "3",
       "liked": false,
-      "watching": false
+      "watching": false,
+      "whenKey": 99999999,
+      "whenGroup": "No date yet"
      },
      {
+      "id": "netflix:baby-reindeer",
       "t": "Baby Reindeer",
       "appName": "Netflix",
       "color": "0xE50914FF",
@@ -2691,9 +3157,12 @@
       "blurb": "A comic's stalker story, told by the man who lived it.",
       "rank": "4",
       "liked": false,
-      "watching": false
+      "watching": false,
+      "whenKey": 99999999,
+      "whenGroup": ""
      },
      {
+      "id": "netflix:stranger-things",
       "t": "Stranger Things",
       "appName": "Netflix",
       "color": "0xE50914FF",
@@ -2708,9 +3177,12 @@
       "blurb": "The Hawkins kids' last fight with the Upside Down.",
       "rank": "5",
       "liked": false,
-      "watching": false
+      "watching": false,
+      "whenKey": 99999999,
+      "whenGroup": ""
      },
      {
+      "id": "netflix:the-diplomat",
       "t": "The Diplomat",
       "appName": "Netflix",
       "color": "0xE50914FF",
@@ -2725,9 +3197,12 @@
       "blurb": "A blunt career diplomat lands the ambassadorship from hell.",
       "rank": "6",
       "liked": false,
-      "watching": false
+      "watching": false,
+      "whenKey": 99999999,
+      "whenGroup": "No date yet"
      },
      {
+      "id": "netflix:the-crown",
       "t": "The Crown",
       "appName": "Netflix",
       "color": "0xE50914FF",
@@ -2742,9 +3217,12 @@
       "blurb": "The reign of Elizabeth II, decade by decade.",
       "rank": "7",
       "liked": false,
-      "watching": false
+      "watching": false,
+      "whenKey": 99999999,
+      "whenGroup": ""
      },
      {
+      "id": "netflix:ozark",
       "t": "Ozark",
       "appName": "Netflix",
       "color": "0xE50914FF",
@@ -2759,9 +3237,12 @@
       "blurb": "A money launderer drags his family into the Ozarks.",
       "rank": "8",
       "liked": false,
-      "watching": false
+      "watching": false,
+      "whenKey": 99999999,
+      "whenGroup": ""
      },
      {
+      "id": "netflix:black-mirror",
       "t": "Black Mirror",
       "appName": "Netflix",
       "color": "0xE50914FF",
@@ -2776,9 +3257,12 @@
       "blurb": "Tech-gone-wrong stories; start anywhere.",
       "rank": "9",
       "liked": false,
-      "watching": false
+      "watching": false,
+      "whenKey": 99999999,
+      "whenGroup": "No date yet"
      },
      {
+      "id": "netflix:squid-game",
       "t": "Squid Game",
       "appName": "Netflix",
       "color": "0xE50914FF",
@@ -2793,9 +3277,12 @@
       "blurb": "Debtors play deadly children's games for a fortune.",
       "rank": "10",
       "liked": false,
-      "watching": false
+      "watching": false,
+      "whenKey": 99999999,
+      "whenGroup": ""
      },
      {
+      "id": "netflix:nobody-wants-this",
       "t": "Nobody Wants This",
       "appName": "Netflix",
       "color": "0xE50914FF",
@@ -2810,9 +3297,12 @@
       "blurb": "An agnostic podcast host falls for a rabbi.",
       "rank": "11",
       "liked": false,
-      "watching": false
+      "watching": false,
+      "whenKey": 99999999,
+      "whenGroup": "No date yet"
      },
      {
+      "id": "netflix:something-very-bad-is-going-to-happen",
       "t": "Something Very Bad Is Going to Happen",
       "appName": "Netflix",
       "color": "0xE50914FF",
@@ -2827,9 +3317,12 @@
       "blurb": "A bride's wedding week curdles into creeping dread.",
       "rank": "12",
       "liked": false,
-      "watching": false
+      "watching": false,
+      "whenKey": 99999999,
+      "whenGroup": "No date yet"
      },
      {
+      "id": "netflix:wednesday",
       "t": "Wednesday",
       "appName": "Netflix",
       "color": "0xE50914FF",
@@ -2844,9 +3337,12 @@
       "blurb": "Wednesday Addams investigates murders at Nevermore.",
       "rank": "13",
       "liked": false,
-      "watching": false
+      "watching": false,
+      "whenKey": 99999999,
+      "whenGroup": "No date yet"
      },
      {
+      "id": "netflix:bridgerton",
       "t": "Bridgerton",
       "appName": "Netflix",
       "color": "0xE50914FF",
@@ -2861,7 +3357,9 @@
       "blurb": "Regency romances, one sibling per season.",
       "rank": "14",
       "liked": false,
-      "watching": false
+      "watching": false,
+      "whenKey": 99999999,
+      "whenGroup": "No date yet"
      }
     ]
    },
@@ -2870,6 +3368,7 @@
     "title": "Paramount+",
     "items": [
      {
+      "id": "paramount:frisco-king",
       "t": "Frisco King",
       "appName": "Paramount+",
       "color": "0x0064FFFF",
@@ -2884,9 +3383,12 @@
       "blurb": "Samuel L. Jackson's Tulsa King fixer sets up shop in Texas.",
       "rank": "",
       "liked": false,
-      "watching": false
+      "watching": false,
+      "whenKey": 20261118,
+      "whenGroup": "December"
      },
      {
+      "id": "paramount:star-trek-strange-new-worlds",
       "t": "Star Trek: Strange New Worlds",
       "appName": "Paramount+",
       "color": "0x0064FFFF",
@@ -2901,9 +3403,12 @@
       "blurb": "Captain Pike's Enterprise, one adventure per week.",
       "rank": "1",
       "liked": false,
-      "watching": false
+      "watching": false,
+      "whenKey": 99999999,
+      "whenGroup": "No date yet"
      },
      {
+      "id": "paramount:evil",
       "t": "Evil",
       "appName": "Paramount+",
       "color": "0x0064FFFF",
@@ -2918,9 +3423,12 @@
       "blurb": "A skeptic and a priest investigate possible demons.",
       "rank": "2",
       "liked": false,
-      "watching": false
+      "watching": false,
+      "whenKey": 99999999,
+      "whenGroup": ""
      },
      {
+      "id": "paramount:yellowjackets",
       "t": "Yellowjackets",
       "appName": "Paramount+",
       "color": "0x0064FFFF",
@@ -2935,9 +3443,12 @@
       "blurb": "A girls' soccer team, a plane crash, and what came after.",
       "rank": "3",
       "liked": false,
-      "watching": false
+      "watching": false,
+      "whenKey": 99999999,
+      "whenGroup": "No date yet"
      },
      {
+      "id": "paramount:1923",
       "t": "1923",
       "appName": "Paramount+",
       "color": "0x0064FFFF",
@@ -2952,9 +3463,12 @@
       "blurb": "The Duttons survive drought and the Depression.",
       "rank": "4",
       "liked": false,
-      "watching": false
+      "watching": false,
+      "whenKey": 99999999,
+      "whenGroup": ""
      },
      {
+      "id": "paramount:dexter-resurrection",
       "t": "Dexter: Resurrection",
       "appName": "Paramount+",
       "color": "0x0064FFFF",
@@ -2969,9 +3483,12 @@
       "blurb": "Dexter Morgan, alive and hunting in New York.",
       "rank": "5",
       "liked": false,
-      "watching": false
+      "watching": false,
+      "whenKey": 99999999,
+      "whenGroup": "No date yet"
      },
      {
+      "id": "paramount:south-park",
       "t": "South Park",
       "appName": "Paramount+",
       "color": "0x0064FFFF",
@@ -2986,9 +3503,12 @@
       "blurb": "Still the sharpest satire on TV.",
       "rank": "6",
       "liked": false,
-      "watching": false
+      "watching": false,
+      "whenKey": 99999999,
+      "whenGroup": "No date yet"
      },
      {
+      "id": "paramount:lioness",
       "t": "Lioness",
       "appName": "Paramount+",
       "color": "0x0064FFFF",
@@ -3003,9 +3523,12 @@
       "blurb": "A Marine goes undercover inside a terror family.",
       "rank": "7",
       "liked": false,
-      "watching": false
+      "watching": false,
+      "whenKey": 99999999,
+      "whenGroup": "No date yet"
      },
      {
+      "id": "paramount:mobland",
       "t": "MobLand",
       "appName": "Paramount+",
       "color": "0x0064FFFF",
@@ -3020,9 +3543,12 @@
       "blurb": "A fixer keeps a London crime family together.",
       "rank": "8",
       "liked": false,
-      "watching": false
+      "watching": false,
+      "whenKey": 99999999,
+      "whenGroup": "No date yet"
      },
      {
+      "id": "paramount:landman",
       "t": "Landman",
       "appName": "Paramount+",
       "color": "0x0064FFFF",
@@ -3037,9 +3563,12 @@
       "blurb": "Billy Bob Thornton runs crisis control in the Texas oil fields.",
       "rank": "9",
       "liked": false,
-      "watching": false
+      "watching": false,
+      "whenKey": 99999999,
+      "whenGroup": "No date yet"
      },
      {
+      "id": "paramount:tulsa-king",
       "t": "Tulsa King",
       "appName": "Paramount+",
       "color": "0x0064FFFF",
@@ -3054,9 +3583,12 @@
       "blurb": "Stallone's mafia capo builds an empire in Oklahoma.",
       "rank": "10",
       "liked": false,
-      "watching": false
+      "watching": false,
+      "whenKey": 99999999,
+      "whenGroup": ""
      },
      {
+      "id": "paramount:the-agency",
       "t": "The Agency",
       "appName": "Paramount+",
       "color": "0x0064FFFF",
@@ -3071,7 +3603,9 @@
       "blurb": "A CIA officer called home from deep cover.",
       "rank": "11",
       "liked": false,
-      "watching": false
+      "watching": false,
+      "whenKey": 99999999,
+      "whenGroup": "No date yet"
      }
     ]
    },
@@ -3080,6 +3614,7 @@
     "title": "Peacock",
     "items": [
      {
+      "id": "peacock:the-office",
       "t": "The Office",
       "appName": "Peacock",
       "color": "0xF5B700FF",
@@ -3094,9 +3629,12 @@
       "blurb": "Life at Dunder Mifflin Scranton.",
       "rank": "1",
       "liked": false,
-      "watching": false
+      "watching": false,
+      "whenKey": 99999999,
+      "whenGroup": ""
      },
      {
+      "id": "peacock:parks-and-recreation",
       "t": "Parks and Recreation",
       "appName": "Peacock",
       "color": "0xF5B700FF",
@@ -3111,9 +3649,12 @@
       "blurb": "Leslie Knope versus small-town government.",
       "rank": "2",
       "liked": false,
-      "watching": false
+      "watching": false,
+      "whenKey": 99999999,
+      "whenGroup": ""
      },
      {
+      "id": "peacock:poker-face",
       "t": "Poker Face",
       "appName": "Peacock",
       "color": "0xF5B700FF",
@@ -3128,9 +3669,12 @@
       "blurb": "A human lie detector solves a case each week.",
       "rank": "3",
       "liked": false,
-      "watching": false
+      "watching": false,
+      "whenKey": 99999999,
+      "whenGroup": ""
      },
      {
+      "id": "peacock:downton-abbey",
       "t": "Downton Abbey",
       "appName": "Peacock",
       "color": "0xF5B700FF",
@@ -3145,9 +3689,12 @@
       "blurb": "An aristocratic family and its servants, 1912 on.",
       "rank": "4",
       "liked": false,
-      "watching": false
+      "watching": false,
+      "whenKey": 99999999,
+      "whenGroup": ""
      },
      {
+      "id": "peacock:the-traitors",
       "t": "The Traitors",
       "appName": "Peacock",
       "color": "0xF5B700FF",
@@ -3162,9 +3709,12 @@
       "blurb": "Celebrities, a Scottish castle, and secret murderers.",
       "rank": "5",
       "liked": false,
-      "watching": false
+      "watching": false,
+      "whenKey": 20270014,
+      "whenGroup": "January 2027"
      },
      {
+      "id": "peacock:yellowstone",
       "t": "Yellowstone",
       "appName": "Peacock",
       "color": "0xF5B700FF",
@@ -3179,9 +3729,12 @@
       "blurb": "The Dutton family fights to keep their ranch.",
       "rank": "6",
       "liked": false,
-      "watching": false
+      "watching": false,
+      "whenKey": 99999999,
+      "whenGroup": ""
      },
      {
+      "id": "peacock:mrs-davis",
       "t": "Mrs. Davis",
       "appName": "Peacock",
       "color": "0xF5B700FF",
@@ -3196,9 +3749,12 @@
       "blurb": "A nun takes on an all-powerful AI.",
       "rank": "7",
       "liked": false,
-      "watching": false
+      "watching": false,
+      "whenKey": 99999999,
+      "whenGroup": ""
      },
      {
+      "id": "peacock:the-paper",
       "t": "The Paper",
       "appName": "Peacock",
       "color": "0xF5B700FF",
@@ -3213,9 +3769,12 @@
       "blurb": "The Office crew's mockumentary, now at a dying newspaper.",
       "rank": "8",
       "liked": false,
-      "watching": false
+      "watching": false,
+      "whenKey": 99999999,
+      "whenGroup": "No date yet"
      },
      {
+      "id": "peacock:twisted-metal",
       "t": "Twisted Metal",
       "appName": "Peacock",
       "color": "0xF5B700FF",
@@ -3230,7 +3789,9 @@
       "blurb": "A milkman delivers a package across a lawless wasteland.",
       "rank": "9",
       "liked": false,
-      "watching": false
+      "watching": false,
+      "whenKey": 99999999,
+      "whenGroup": "No date yet"
      }
     ]
    },
@@ -3239,6 +3800,7 @@
     "title": "Prime Video",
     "items": [
      {
+      "id": "prime:fleabag",
       "t": "Fleabag",
       "appName": "Prime Video",
       "color": "0x00A8E1FF",
@@ -3253,9 +3815,12 @@
       "blurb": "A messy, grieving Londoner talks straight to camera.",
       "rank": "1",
       "liked": false,
-      "watching": false
+      "watching": false,
+      "whenKey": 99999999,
+      "whenGroup": ""
      },
      {
+      "id": "prime:the-expanse",
       "t": "The Expanse",
       "appName": "Prime Video",
       "color": "0x00A8E1FF",
@@ -3270,9 +3835,12 @@
       "blurb": "A solar-system cold war about to go hot.",
       "rank": "2",
       "liked": false,
-      "watching": false
+      "watching": false,
+      "whenKey": 99999999,
+      "whenGroup": ""
      },
      {
+      "id": "prime:clarkson-s-farm",
       "t": "Clarkson's Farm",
       "appName": "Prime Video",
       "color": "0x00A8E1FF",
@@ -3287,9 +3855,12 @@
       "blurb": "Jeremy Clarkson tries to run a farm, mostly fails.",
       "rank": "3",
       "liked": false,
-      "watching": false
+      "watching": false,
+      "whenKey": 99999999,
+      "whenGroup": "No date yet"
      },
      {
+      "id": "prime:fallout",
       "t": "Fallout",
       "appName": "Prime Video",
       "color": "0x00A8E1FF",
@@ -3304,9 +3875,12 @@
       "blurb": "Vault dwellers meet the nuclear wasteland.",
       "rank": "4",
       "liked": false,
-      "watching": false
+      "watching": false,
+      "whenKey": 99999999,
+      "whenGroup": "No date yet"
      },
      {
+      "id": "prime:invincible",
       "t": "Invincible",
       "appName": "Prime Video",
       "color": "0x00A8E1FF",
@@ -3321,9 +3895,12 @@
       "blurb": "A teen's superhero dad is not what he seems.",
       "rank": "5",
       "liked": false,
-      "watching": false
+      "watching": false,
+      "whenKey": 99999999,
+      "whenGroup": "No date yet"
      },
      {
+      "id": "prime:the-boys",
       "t": "The Boys",
       "appName": "Prime Video",
       "color": "0x00A8E1FF",
@@ -3338,9 +3915,12 @@
       "blurb": "Vigilantes take on corrupt corporate superheroes.",
       "rank": "6",
       "liked": false,
-      "watching": false
+      "watching": false,
+      "whenKey": 99999999,
+      "whenGroup": ""
      },
      {
+      "id": "prime:the-marvelous-mrs-maisel",
       "t": "The Marvelous Mrs. Maisel",
       "appName": "Prime Video",
       "color": "0x00A8E1FF",
@@ -3355,9 +3935,12 @@
       "blurb": "A 1950s housewife becomes a stand-up comic.",
       "rank": "7",
       "liked": false,
-      "watching": false
+      "watching": false,
+      "whenKey": 99999999,
+      "whenGroup": ""
      },
      {
+      "id": "prime:reacher",
       "t": "Reacher",
       "appName": "Prime Video",
       "color": "0x00A8E1FF",
@@ -3372,9 +3955,12 @@
       "blurb": "A giant ex-MP walks into towns and fixes them by force.",
       "rank": "8",
       "liked": false,
-      "watching": false
+      "watching": false,
+      "whenKey": 99999999,
+      "whenGroup": "No date yet"
      },
      {
+      "id": "prime:bosch",
       "t": "Bosch",
       "appName": "Prime Video",
       "color": "0x00A8E1FF",
@@ -3389,9 +3975,12 @@
       "blurb": "An LAPD homicide detective who never lets go.",
       "rank": "9",
       "liked": false,
-      "watching": false
+      "watching": false,
+      "whenKey": 99999999,
+      "whenGroup": ""
      },
      {
+      "id": "prime:spider-noir",
       "t": "Spider-Noir",
       "appName": "Prime Video",
       "color": "0x00A8E1FF",
@@ -3406,9 +3995,12 @@
       "blurb": "Nicolas Cage as a 1930s Spider-Man.",
       "rank": "10",
       "liked": false,
-      "watching": false
+      "watching": false,
+      "whenKey": 99999999,
+      "whenGroup": "No date yet"
      },
      {
+      "id": "prime:mr-mrs-smith",
       "t": "Mr. & Mrs. Smith",
       "appName": "Prime Video",
       "color": "0x00A8E1FF",
@@ -3423,9 +4015,12 @@
       "blurb": "Two strangers paired as married spies.",
       "rank": "11",
       "liked": false,
-      "watching": false
+      "watching": false,
+      "whenKey": 99999999,
+      "whenGroup": "No date yet"
      },
      {
+      "id": "prime:gen-v",
       "t": "Gen V",
       "appName": "Prime Video",
       "color": "0x00A8E1FF",
@@ -3440,9 +4035,12 @@
       "blurb": "College for Supes, from The Boys universe.",
       "rank": "12",
       "liked": false,
-      "watching": false
+      "watching": false,
+      "whenKey": 99999999,
+      "whenGroup": "No date yet"
      },
      {
+      "id": "prime:jack-ryan",
       "t": "Jack Ryan",
       "appName": "Prime Video",
       "color": "0x00A8E1FF",
@@ -3457,7 +4055,9 @@
       "blurb": "Tom Clancy's CIA analyst in the field.",
       "rank": "13",
       "liked": false,
-      "watching": false
+      "watching": false,
+      "whenKey": 99999999,
+      "whenGroup": ""
      }
     ]
    }

@@ -1,3 +1,5 @@
+' Views, in tab order.
+' 0 Tonight: shows you're watching that are out   1 Discover   2 Upcoming   3 By app
 sub init()
     m.list = m.top.findNode("list")
     m.subLabel = m.top.findNode("sub")
@@ -24,16 +26,31 @@ sub init()
     m.data = invalid
     m.flat = []
     m.lastFocus = 0
+    m.keepIndex = -1
+    m.col = 0              ' 0 = the show (OK opens it), 1 = the row's button
+    m.btnNode = invalid
+    m.inTabs = true
+    m.settling = false
+    m.sending = false
+    m.sendAgain = false
+    m.warnedNoToken = false
+    m.reg = CreateObject("roRegistrySection", "lineup")
+    m.marks = loadMarks()  ' id -> { id, act: "watch"|"unwatch", at, sent }
+
     m.list.observeField("itemFocused", "onItemFocused")
     m.list.observeField("itemSelected", "onSelect")
     m.toastTimer = CreateObject("roSGNode", "Timer")
     m.toastTimer.duration = 3
     m.toastTimer.observeField("fire", "hideToast")
+    m.settleTimer = CreateObject("roSGNode", "Timer")
+    m.settleTimer.duration = 0.3
+    m.settleTimer.observeField("fire", "onSettled")
     m.refreshTimer = CreateObject("roSGNode", "Timer")
     m.refreshTimer.duration = 900
     m.refreshTimer.repeat = true
     m.refreshTimer.observeField("fire", "loadFeed")
     m.refreshTimer.control = "start"
+    m.top.setFocus(true)
     updateTabs()
     loadFeed()
 end sub
@@ -44,6 +61,8 @@ function mkFont(uri as string, size as integer) as object
     f.size = size
     return f
 end function
+
+' ---------- feed ----------
 
 sub loadFeed()
     m.feedTask = CreateObject("roSGNode", "FeedTask")
@@ -60,43 +79,256 @@ sub onFeedError()
     else
         showToast("Couldn't refresh. Showing the last list.")
     end if
+    sendPending()
 end sub
 
 sub onFeed()
+    first = (m.data = invalid)
     m.data = m.feedTask.result
+    pruneMarks()
     render()
+    ' First load: start in Tonight's list if it has shows, otherwise on the tabs.
+    if first and m.flat.Count() > 0 then exitTabs()
+    sendPending()
 end sub
 
-' The sections for the current view. Older feeds (no "views") carry Discover inside "sections".
+' ---------- marks made on this TV ----------
+
+function loadMarks() as object
+    t = m.reg.Read("marks")
+    if t <> "" then
+        d = ParseJson(t)
+        if d <> invalid then return d
+    end if
+    return {}
+end function
+
+sub saveMarks()
+    m.reg.Write("marks", FormatJson(m.marks))
+    m.reg.Flush()
+end sub
+
+' Every show in the feed by id (each view repeats the same show data).
+function allItems() as object
+    idx = {}
+    d = m.data
+    if d = invalid then return idx
+    lists = [d.sections]
+    if d.views <> invalid then
+        for each k in ["upcoming", "discover", "apps"]
+            if d.views[k] <> invalid then lists.Push(d.views[k])
+        end for
+    end if
+    for each secs in lists
+        for each sec in secs
+            if sec.items <> invalid then
+                for each it in sec.items
+                    if it.id <> invalid then
+                        if not idx.DoesExist(it.id) then idx[it.id] = it
+                    end if
+                end for
+            end if
+        end for
+    end for
+    return idx
+end function
+
+' Drop marks the feed already shows (the hourly sync applied them), or that are over 3 days old.
+sub pruneMarks()
+    idx = allItems()
+    nowS = CreateObject("roDateTime").AsSeconds()
+    changed = false
+    for each id in m.marks.Keys()
+        mk = m.marks[id]
+        it = idx[id]
+        want = (mk.act = "watch")
+        applied = false
+        if mk.sent = true and it <> invalid then applied = (bool0(it.watching) = want)
+        if applied or (nowS - mk.at > 259200) then
+            m.marks.Delete(id)
+            changed = true
+        end if
+    end for
+    if changed then saveMarks()
+end sub
+
+' Is this show on your list, counting marks made here that the feed doesn't show yet?
+function isWatching(it as object) as boolean
+    if it.id <> invalid then
+        if m.marks.DoesExist(it.id) then return (m.marks[it.id].act = "watch")
+    end if
+    return bool0(it.watching)
+end function
+
+sub addMark(id as string, act as string)
+    m.marks[id] = { id: id, act: act, at: CreateObject("roDateTime").AsSeconds(), sent: false }
+    saveMarks()
+    sendPending()
+end sub
+
+sub sendPending()
+    if m.sending then
+        m.sendAgain = true
+        return
+    end if
+    out = []
+    for each id in m.marks
+        mk = m.marks[id]
+        if mk.sent <> true then out.Push({ id: mk.id, act: mk.act, at: mk.at })
+    end for
+    if out.Count() = 0 then return
+    m.sending = true
+    m.inbox = CreateObject("roSGNode", "InboxTask")
+    m.inbox.marks = out
+    m.inbox.observeField("done", "onSent")
+    m.inbox.control = "run"
+end sub
+
+sub onSent()
+    m.sending = false
+    for each key in m.inbox.sent
+        parts = key.Split("|")
+        id = parts[0]
+        if m.marks.DoesExist(id) then
+            if m.marks[id].at.ToStr() = parts[1] then m.marks[id].sent = true
+        end if
+    end for
+    saveMarks()
+    if m.inbox.error = "notoken" and not m.warnedNoToken then
+        m.warnedNoToken = true
+        showToast("Saved on this TV. Phone sync isn't set up yet.")
+    end if
+    if m.sendAgain then
+        m.sendAgain = false
+        sendPending()
+    end if
+end sub
+
+' ---------- building each view (feed + marks made here) ----------
+
+sub pushByStatus(it as object, nowL as object, doneL as object)
+    if it.status = "now" then
+        nowL.Push(it)
+    else if it.status = "done" then
+        doneL.Push(it)
+    end if
+end sub
+
 function viewSections() as object
     d = m.data
-    secs = []
-    if d = invalid then return secs
+    if d = invalid then return []
     hasViews = (d.views <> invalid)
+    idx = allItems()
     if m.view = 0 then
+        ' Tonight: on your list and out now.
+        nowL = []
+        doneL = []
+        have = {}
         for each s in d.sections
-            if hasViews or (s.key <> "discover" and s.key <> "picks") then secs.Push(s)
+            if hasViews or s.key = "now" or s.key = "done" then
+                for each it in s.items
+                    if it.id <> invalid then have[it.id] = true
+                    if isWatching(it) then pushByStatus(it, nowL, doneL)
+                end for
+            end if
         end for
+        for each id in m.marks
+            it = idx[id]
+            if it <> invalid and not have.DoesExist(id) then
+                if m.marks[id].act = "watch" then pushByStatus(it, nowL, doneL)
+            end if
+        end for
+        secs = []
+        if nowL.Count() > 0 then secs.Push({ key: "now", title: "New episodes", items: nowL })
+        if doneL.Count() > 0 then secs.Push({ key: "done", title: "Ready to binge", items: doneL })
+        return secs
     else if m.view = 1 then
-        if hasViews and d.views.upcoming <> invalid then secs = d.views.upcoming
-    else if m.view = 2 then
+        ' Discover: hide anything you've added here.
+        src = []
         if hasViews then
-            if d.views.discover <> invalid then secs = d.views.discover
-        else
-            for each s in d.sections
-                if s.key = "discover" then secs.Push(s)
-            end for
+            if d.views.discover <> invalid then src = d.views.discover
         end if
+        secs = []
+        for each s in src
+            items = []
+            for each it in s.items
+                if not isWatching(it) then items.Push(it)
+            end for
+            if items.Count() > 0 then secs.Push({ key: s.key, title: s.title, items: items })
+        end for
+        return secs
+    else if m.view = 2 then
+        ' Upcoming: on your list and not out yet, by release date, grouped by month.
+        all = []
+        have = {}
+        if hasViews then
+            if d.views.upcoming <> invalid then
+                for each s in d.views.upcoming
+                    for each it in s.items
+                        have[it.id] = true
+                        if isWatching(it) then all.Push(it)
+                    end for
+                end for
+            end if
+        end if
+        for each id in m.marks
+            it = idx[id]
+            if it <> invalid and not have.DoesExist(id) then
+                if m.marks[id].act = "watch" and (it.status = "soon" or it.status = "wait") then all.Push(it)
+            end if
+        end for
+        all = sortByWhen(all)
+        secs = []
+        for each it in all
+            g = "No date yet"
+            if it.whenGroup <> invalid then
+                if it.whenGroup <> "" then g = it.whenGroup
+            end if
+            if secs.Count() = 0 then
+                secs.Push({ key: "up", title: g, items: [] })
+            else if secs[secs.Count() - 1].title <> g then
+                secs.Push({ key: "up", title: g, items: [] })
+            end if
+            secs[secs.Count() - 1].items.Push(it)
+        end for
+        return secs
     else
-        if hasViews and d.views.apps <> invalid then secs = d.views.apps
+        if hasViews then
+            if d.views.apps <> invalid then return d.views.apps
+        end if
     end if
-    return secs
+    return []
+end function
+
+' Stable insertion sort on whenKey (shows with no date sort last).
+function sortByWhen(a as object) as object
+    out = []
+    for each it in a
+        k = 99999999
+        if it.whenKey <> invalid then k = it.whenKey
+        insertAt = out.Count()
+        for j = 0 to out.Count() - 1
+            kj = 99999999
+            if out[j].whenKey <> invalid then kj = out[j].whenKey
+            if k < kj then
+                insertAt = j
+                exit for
+            end if
+        end for
+        out.Push(invalid)
+        for j = out.Count() - 1 to insertAt + 1 step -1
+            out[j] = out[j - 1]
+        end for
+        out[insertAt] = it
+    end for
+    return out
 end function
 
 sub render()
     if m.data = invalid then return
     root = CreateObject("roSGNode", "ContentNode")
     m.flat = []
+    clearBtn()
     newCount = 0
     showCount = 0
     for each sec in viewSections()
@@ -106,13 +338,17 @@ sub render()
             h.title = str0(sec.title)
             m.flat.Push(h)
             for each it in sec.items
+                w = isWatching(it)
+                btn = "Remove"
+                if m.view = 1 or (m.view = 3 and not w) then btn = "+ Tonight"
                 n = root.CreateChild("ContentNode")
                 n.addFields({
-                    isHeader: false,
+                    isHeader: false, id: str0(it.id),
                     appName: str0(it.appName), appColor: str0(it.color), channelId: str0(it.channelId),
                     contentId: str0(it.contentId), mediaType: str0(it.mediaType), note: str0(it.note),
                     genre: str0(it.genre), status: str0(it.status), statusText: str0(it.statusText), score: str0(it.score),
-                    blurb: str0(it.blurb), rank: str0(it.rank), liked: bool0(it.liked), watching: bool0(it.watching)
+                    blurb: str0(it.blurb), rank: str0(it.rank), liked: bool0(it.liked), watching: w,
+                    btnText: btn, btnFocus: false
                 })
                 n.title = str0(it.t)
                 m.flat.Push(n)
@@ -121,26 +357,43 @@ sub render()
             if sec.key = "now" then newCount = sec.items.Count()
         end if
     end for
+
+    ' Where focus lands: the same spot after an add/remove, else the first show.
+    target = 1
+    if m.keepIndex >= 0 then target = m.keepIndex
+    m.keepIndex = -1
+    if target > m.flat.Count() - 1 then target = m.flat.Count() - 1
+    if target >= 0 then
+        if m.flat[target].isHeader then
+            if target + 1 < m.flat.Count() then target = target + 1 else target = target - 1
+        end if
+    end if
+    ' Replacing the content fires a burst of focus changes; ignore them briefly.
+    m.settling = true
+    m.lastFocus = target
     m.list.content = root
-    m.lastFocus = 0
-    if m.flat.Count() > 1 then m.list.jumpToItem = 1
+    if target > 0 then m.list.jumpToItem = target
+    m.settleTimer.control = "stop"
+    m.settleTimer.control = "start"
 
     updated = ""
-    if m.data.updated <> invalid and m.data.updated <> "" then updated = "   ·   Updated " + m.data.updated
+    if m.data.updated <> invalid then
+        if m.data.updated <> "" then updated = "   ·   Updated " + m.data.updated
+    end if
     if m.view = 0 then
         if newCount = 1 then
             m.subLabel.text = "1 of your shows has new episodes" + updated
         else if newCount > 1 then
             m.subLabel.text = newCount.ToStr() + " of your shows have new episodes" + updated
         else if showCount > 0 then
-            m.subLabel.text = "Your shows that are ready to watch" + updated
+            m.subLabel.text = "Your shows, ready to watch" + updated
         else
-            m.subLabel.text = "Nothing to watch yet" + updated
+            m.subLabel.text = "Nothing on Tonight yet" + updated
         end if
     else if m.view = 1 then
-        m.subLabel.text = "Your shows that aren't out yet, by release date. They move to Tonight when they arrive." + updated
+        m.subLabel.text = "Shows that clear the bar and aren't on your list. New and airing first." + updated
     else if m.view = 2 then
-        m.subLabel.text = "Every show that clears the bar and isn't on your list. New and airing first." + updated
+        m.subLabel.text = "Your shows that aren't out yet, by release date. They move to Tonight when they arrive." + updated
     else
         m.subLabel.text = "Each app's shows that clear the bar, best first." + updated
     end if
@@ -148,30 +401,67 @@ sub render()
     if showCount = 0 then
         m.details.visible = false
         if m.view = 0 then
-            m.empty.text = "Shows you mark as Watching on your phone show up here once they're out. Changes reach the TV within the hour."
+            m.empty.text = "Press Right to go to Discover. Find a show you're watching, press Right to highlight + Tonight, then OK."
         else if m.view = 1 then
-            m.empty.text = "None of your Watching shows are waiting on new episodes."
-        else if m.view = 2 then
             m.empty.text = "You've been through everything here. New picks show up as the list refreshes."
+        else if m.view = 2 then
+            m.empty.text = "None of your shows are waiting on new episodes. Shows you add that aren't out yet land here."
         else
             m.empty.text = "Nothing to show yet. Press * to refresh."
         end if
         m.empty.visible = true
+        enterTabs()
     else
         m.empty.visible = false
-        m.list.setFocus(true)
-        if m.flat.Count() > 1 then showDetails(m.flat[1])
+        if target >= 0 then showDetails(m.flat[target])
+        if not m.inTabs then m.list.setFocus(true)
     end if
 end sub
 
+sub onSettled()
+    m.settling = false
+    i = m.list.itemFocused
+    if i < 0 or i >= m.flat.Count() then return
+    if m.flat[i].isHeader then
+        if i + 1 < m.flat.Count() then
+            m.lastFocus = i + 1
+            m.list.jumpToItem = i + 1
+        end if
+        return
+    end if
+    m.lastFocus = i
+    showDetails(m.flat[i])
+end sub
+
+' ---------- tabs and focus ----------
+
 sub updateTabs()
     for i = 0 to m.tabs.Count() - 1
-        if i = m.view then m.tabs[i].color = "0xF2F2F2FF" else m.tabs[i].color = "0x777777FF"
+        if i = m.view then
+            if m.inTabs then m.tabs[i].color = "0xFF5A1FFF" else m.tabs[i].color = "0xF2F2F2FF"
+        else
+            m.tabs[i].color = "0x777777FF"
+        end if
     end for
     t = m.tabs[m.view]
     r = t.boundingRect()
     m.tabLine.translation = [t.translation[0], 54]
     if r.width > 0 then m.tabLine.width = r.width
+    if m.inTabs then m.tabLine.height = 8 else m.tabLine.height = 4
+end sub
+
+sub enterTabs()
+    clearBtn()
+    m.inTabs = true
+    m.top.setFocus(true)
+    updateTabs()
+end sub
+
+sub exitTabs()
+    if m.flat.Count() = 0 then return
+    m.inTabs = false
+    m.list.setFocus(true)
+    updateTabs()
 end sub
 
 sub switchView(delta as integer)
@@ -181,8 +471,29 @@ sub switchView(delta as integer)
     render()
 end sub
 
+sub clearBtn()
+    if m.btnNode <> invalid then m.btnNode.btnFocus = false
+    m.btnNode = invalid
+    m.col = 0
+end sub
+
+sub setCol(c as integer)
+    i = m.list.itemFocused
+    if i < 0 or i >= m.flat.Count() then return
+    n = m.flat[i]
+    if n.isHeader then return
+    if c = 1 and n.btnText = "" then return
+    clearBtn()
+    if c = 1 then
+        n.btnFocus = true
+        m.btnNode = n
+        m.col = 1
+    end if
+end sub
+
 sub showDetails(n as object)
-    if n = invalid or n.isHeader then return
+    if n = invalid then return
+    if n.isHeader then return
     t = n.title + "   ·   " + n.appName
     if n.score <> "" then t = t + "   ·   Worth It " + n.score
     m.dTitle.text = t
@@ -190,45 +501,19 @@ sub showDetails(n as object)
     m.details.visible = true
 end sub
 
-function bool0(v) as boolean
-    t = type(v)
-    if t = "roBoolean" or t = "Boolean" then return v
-    return false
-end function
-
-function str0(v) as string
-    if v = invalid then return ""
-    t = type(v)
-    if t = "roString" or t = "String" then return v
-    if t = "roInt" or t = "Integer" or t = "roFloat" or t = "Float" or t = "Double" or t = "roDouble" or t = "LongInteger" then
-        return Int(v).ToStr()
-    end if
-    return ""
-end function
-
-sub onSelect()
-    i = m.list.itemSelected
-    if i < 0 or i >= m.flat.Count() then return
-    n = m.flat[i]
-    if n.isHeader then return
-    if n.channelId = "" then
-        showToast("Open " + n.appName + " to watch " + n.title)
-        return
-    end if
-    showToast("Opening " + n.title + " in " + n.appName + "…")
-    m.launchTask = CreateObject("roSGNode", "LaunchTask")
-    m.launchTask.target = { channelId: n.channelId, contentId: n.contentId, mediaType: n.mediaType }
-    m.launchTask.observeField("done", "onLaunched")
-    m.launchName = n.appName
-    m.launchTask.control = "run"
-end sub
-
-' Keep focus off section headers: step past them in the direction of travel.
+' Keep focus off section headers. Moving up onto the very first one goes to the tabs.
 sub onItemFocused()
+    if m.settling then return
     i = m.list.itemFocused
     if i < 0 or i >= m.flat.Count() then return
+    clearBtn()
     if m.flat[i].isHeader then
-        if i >= m.lastFocus and i + 1 < m.flat.Count() then
+        if i = 0 and m.lastFocus > 0 and not m.inTabs then
+            m.lastFocus = 1
+            if m.flat.Count() > 1 then m.list.jumpToItem = 1
+            enterTabs()
+            return
+        else if i >= m.lastFocus and i + 1 < m.flat.Count() then
             m.list.jumpToItem = i + 1
             return
         else if i > 0 then
@@ -241,6 +526,46 @@ sub onItemFocused()
     end if
     m.lastFocus = i
     showDetails(m.flat[i])
+end sub
+
+' ---------- actions ----------
+
+sub onSelect()
+    i = m.list.itemSelected
+    if i < 0 or i >= m.flat.Count() then return
+    n = m.flat[i]
+    if n.isHeader then return
+    if m.col = 1 then
+        doButton(n, i)
+        return
+    end if
+    if n.channelId = "" then
+        showToast("Open " + n.appName + " to watch " + n.title)
+        return
+    end if
+    showToast("Opening " + n.title + " in " + n.appName + "…")
+    m.launchTask = CreateObject("roSGNode", "LaunchTask")
+    m.launchTask.target = { channelId: n.channelId, contentId: n.contentId, mediaType: n.mediaType }
+    m.launchTask.observeField("done", "onLaunched")
+    m.launchName = n.appName
+    m.launchTask.control = "run"
+end sub
+
+sub doButton(n as object, i as integer)
+    if n.id = "" then return
+    if n.btnText = "+ Tonight" then
+        addMark(n.id, "watch")
+        if n.status = "soon" or n.status = "wait" then
+            showToast("Added " + n.title + ". It's in Upcoming until it's out.")
+        else
+            showToast("Added " + n.title + " to Tonight")
+        end if
+    else
+        addMark(n.id, "unwatch")
+        showToast("Removed " + n.title)
+    end if
+    m.keepIndex = i
+    render()
 end sub
 
 sub onLaunched()
@@ -262,17 +587,51 @@ sub hideToast()
     m.toastBg.visible = false
 end sub
 
+function bool0(v) as boolean
+    t = type(v)
+    if t = "roBoolean" or t = "Boolean" then return v
+    return false
+end function
+
+function str0(v) as string
+    if v = invalid then return ""
+    t = type(v)
+    if t = "roString" or t = "String" then return v
+    if t = "roInt" or t = "Integer" or t = "roFloat" or t = "Float" or t = "Double" or t = "roDouble" or t = "LongInteger" then
+        return Int(v).ToStr()
+    end if
+    return ""
+end function
+
 function onKeyEvent(key as string, press as boolean) as boolean
     if not press then return false
     if key = "options" then
         showToast("Refreshing…")
         loadFeed()
         return true
-    else if key = "right" then
-        switchView(1)
+    end if
+    if m.inTabs then
+        if key = "right" then
+            switchView(1)
+            return true
+        else if key = "left" then
+            switchView(-1)
+            return true
+        else if key = "down" or key = "OK" then
+            exitTabs()
+            return true
+        end if
+        return false
+    end if
+    ' In the list.
+    if key = "right" then
+        setCol(1)
         return true
     else if key = "left" then
-        switchView(-1)
+        setCol(0)
+        return true
+    else if key = "up" or key = "back" then
+        enterTabs()
         return true
     end if
     return false

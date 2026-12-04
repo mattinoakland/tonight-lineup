@@ -8,37 +8,33 @@ sub init()
     m.pill = m.top.findNode("pill")
     m.status = m.top.findNode("status")
     m.rank = m.top.findNode("rank")
-    rf = CreateObject("roSGNode", "Font")
-    rf.uri = "font:BoldSystemFontFile"
-    rf.size = 20
-    m.rank.font = rf
+    m.btn = m.top.findNode("btn")
+    m.btnBg = m.top.findNode("btnBg")
     m.row = m.top.findNode("row")
     m.header = m.top.findNode("header")
     m.isHeader = false
-    hf = CreateObject("roSGNode", "Font")
-    hf.uri = "font:BoldSystemFontFile"
-    hf.size = 36
-    m.header.font = hf
-    f = CreateObject("roSGNode", "Font")
-    f.uri = "font:BoldSystemFontFile"
-    f.size = 40
-    m.title.font = f
-    s = CreateObject("roSGNode", "Font")
-    s.uri = "font:BoldSystemFontFile"
-    s.size = 34
-    m.score.font = s
-    mf = CreateObject("roSGNode", "Font")
-    mf.uri = "font:SystemFontFile"
-    mf.size = 28
-    m.meta.font = mf
-    sf = CreateObject("roSGNode", "Font")
-    sf.uri = "font:BoldSystemFontFile"
-    sf.size = 24
-    m.status.font = sf
+    m.c = invalid
+    m.rank.font = mkFont("font:BoldSystemFontFile", 20)
+    m.header.font = mkFont("font:BoldSystemFontFile", 36)
+    m.title.font = mkFont("font:BoldSystemFontFile", 40)
+    m.score.font = mkFont("font:BoldSystemFontFile", 34)
+    m.meta.font = mkFont("font:SystemFontFile", 28)
+    m.status.font = mkFont("font:BoldSystemFontFile", 24)
+    m.btn.font = mkFont("font:BoldSystemFontFile", 28)
 end sub
 
+function mkFont(uri as string, size as integer) as object
+    f = CreateObject("roSGNode", "Font")
+    f.uri = uri
+    f.size = size
+    return f
+end function
+
 sub onContent()
+    ' Rows are recycled: stop listening to the previous show's button state.
+    if m.c <> invalid then m.c.unobserveField("btnFocus")
     c = m.top.itemContent
+    m.c = c
     if c = invalid then return
     m.isHeader = (c.isHeader = true)
     m.header.visible = m.isHeader
@@ -47,17 +43,17 @@ sub onContent()
         m.header.text = c.title
         return
     end if
+    c.observeField("btnFocus", "onBtn")
     m.title.text = c.title
     m.bar.color = c.appColor
     parts = [c.appName]
-    if c.note <> invalid and c.note <> "" then parts.Push(c.note)
-    if c.genre <> invalid and c.genre <> "" then parts.Push(c.genre)
-    if c.watching = true then parts.Push("On your list")
+    if c.note <> "" then parts.Push(c.note)
+    if c.genre <> "" then parts.Push(c.genre)
     if c.liked = true then parts.Push("Liked")
-    if c.rank <> invalid and c.rank <> "" then m.rank.text = "#" + c.rank else m.rank.text = ""
+    if c.rank <> "" then m.rank.text = "#" + c.rank else m.rank.text = ""
     m.meta.text = parts.Join("   ·   ")
     lightBox = false
-    if c.score = invalid or c.score = "" then
+    if c.score = "" then
         m.score.text = "New"
         m.scoreBox.color = "0xFF5A1FFF"
     else
@@ -80,11 +76,28 @@ sub onContent()
         m.pill.color = "0x262626FF"
         m.status.color = "0xA8A8A8FF"
     end if
+    m.btn.text = c.btnText
+    m.btn.visible = (c.btnText <> "")
+    m.btnBg.visible = m.btn.visible
+    onBtn()
+    onFocus()
+end sub
+
+' The row's button: grey normally, filled orange when it's what OK will press.
+sub onBtn()
+    if m.c = invalid or m.isHeader then return
+    if m.c.btnFocus = true then
+        m.btnBg.color = "0xFF5A1FFF"
+        m.btn.color = "0xFFFFFFFF"
+    else
+        m.btnBg.color = "0x2A2A2AFF"
+        m.btn.color = "0xC8C8C8FF"
+    end if
 end sub
 
 sub onFocus()
     if m.isHeader then return
-    if m.top.focusPercent > 0.5 then
+    if m.top.focusPercent > 0.5 and m.top.listHasFocus then
         m.bg.color = "0x3A3A3AFF"
     else
         m.bg.color = "0x1E1E1EFF"

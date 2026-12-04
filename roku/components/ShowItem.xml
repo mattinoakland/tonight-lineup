@@ -3,6 +3,7 @@
   <interface>
     <field id="itemContent" type="node" onChange="onContent" />
     <field id="focusPercent" type="float" onChange="onFocus" />
+    <field id="listHasFocus" type="boolean" value="true" onChange="onFocus" />
     <field id="width" type="float" />
     <field id="height" type="float" />
   </interface>
@@ -13,10 +14,12 @@
       <Rectangle id="scoreBox" translation="[40,22]" width="72" height="72" color="0x2C2C2CFF" />
       <Label id="score" translation="[40,22]" width="72" height="72" horizAlign="center" vertAlign="center" color="0xF2F2F2FF" />
       <Label id="rank" translation="[40,94]" width="72" height="22" horizAlign="center" color="0xA8A8A8FF" />
-      <Label id="title" translation="[140,16]" width="1250" height="50" color="0xF2F2F2FF" />
-      <Label id="meta" translation="[140,66]" width="1250" height="36" color="0xA8A8A8FF" />
-      <Rectangle id="pill" translation="[1420,38]" width="270" height="40" color="0x00000000" />
-      <Label id="status" translation="[1420,38]" width="270" height="40" horizAlign="center" vertAlign="center" color="0xA8A8A8FF" />
+      <Label id="title" translation="[140,16]" width="1060" height="50" color="0xF2F2F2FF" />
+      <Label id="meta" translation="[140,66]" width="1060" height="36" color="0xA8A8A8FF" />
+      <Rectangle id="pill" translation="[1220,38]" width="240" height="40" color="0x00000000" />
+      <Label id="status" translation="[1220,38]" width="240" height="40" horizAlign="center" vertAlign="center" color="0xA8A8A8FF" />
+      <Rectangle id="btnBg" translation="[1484,28]" width="220" height="60" color="0x2A2A2AFF" />
+      <Label id="btn" translation="[1484,28]" width="220" height="60" horizAlign="center" vertAlign="center" color="0xC8C8C8FF" />
     </Group>
     <Label id="header" translation="[0,40]" width="1728" height="70" vertAlign="bottom" color="0xF2F2F2FF" visible="false" />
   </children>

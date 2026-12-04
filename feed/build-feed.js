@@ -67,9 +67,10 @@ for (const sh of shows) {
 const hex = c => { let h = String(c || '#888888').replace('#', ''); if (h.length === 3) h = h.split('').map(x => x + x).join(''); return /^[0-9a-fA-F]{6}$/.test(h) ? '0x' + h.toUpperCase() + 'FF' : '0x888888FF'; };
 const okKid = s => showKids || !s.kid;
 const item = (s, rank) => ({
-  t: s.t, appName: s.appName, color: hex(s.color), channelId: CH[s.app] || '', contentId: links[s.id] || '', mediaType: 'series',
+  id: s.id, t: s.t, appName: s.appName, color: hex(s.color), channelId: CH[s.app] || '', contentId: links[s.id] || '', mediaType: 'series',
   note: s.note || '', genre: s.g || '', status: s.status, statusText: (s.status === 'soon' || s.status === 'wait') && s.when ? whenLabel(s.when) : ST[s.status], score: s.s == null ? '' : String(s.s),
-  blurb: s.blurb || '', rank: rank ? String(rank) : '', liked: r[s.id] === 1, watching: !!w[s.id]
+  blurb: s.blurb || '', rank: rank ? String(rank) : '', liked: r[s.id] === 1, watching: !!w[s.id],
+  whenKey: s.when ? s.when.key : 99999999, whenGroup: (s.status === 'soon' || s.status === 'wait') ? whenGroup(s.when) : ''
 });
 const byScore = (a, b) => (b.s ?? 101) - (a.s ?? 101);
 

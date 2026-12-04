@@ -3,12 +3,12 @@
   <children>
     <Rectangle width="1920" height="1080" color="0x121212FF" />
     <Label id="heading" translation="[96,40]" text="Tonight's Lineup" color="0xF2F2F2FF" />
-    <Label id="hint" translation="[1000,62]" width="824" horizAlign="right" color="0x777777FF" text="Left/Right  switch view      OK  open in its app      *  refresh" />
+    <Label id="hint" translation="[700,62]" width="1124" horizAlign="right" color="0x777777FF" text="Up  views      OK  open      Right  + Tonight / Remove      *  refresh" />
 
     <Group id="tabs" translation="[96,122]">
       <Label id="tab0" translation="[0,0]" text="Tonight" color="0xF2F2F2FF" />
-      <Label id="tab1" translation="[230,0]" text="Upcoming" color="0x777777FF" />
-      <Label id="tab2" translation="[490,0]" text="Discover" color="0x777777FF" />
+      <Label id="tab1" translation="[230,0]" text="Discover" color="0x777777FF" />
+      <Label id="tab2" translation="[480,0]" text="Upcoming" color="0x777777FF" />
       <Label id="tab3" translation="[740,0]" text="By app" color="0x777777FF" />
       <Rectangle id="tabLine" translation="[0,54]" width="150" height="5" color="0xFF5A1FFF" />
     </Group>
