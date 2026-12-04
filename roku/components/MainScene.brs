@@ -8,10 +8,10 @@ sub init()
     h.uri = "font:BoldSystemFontFile"
     h.size = 60
     m.top.findNode("heading").font = h
-    sd = CreateObject("roSGNode", "Font")
-    sd.uri = "font:BoldSystemFontFile"
-    sd.size = 34
-    m.list.sectionDividerFont = sd
+    m.top.backgroundURI = ""
+    m.top.backgroundColor = "0x121212FF"
+    m.lastFocus = 0
+    m.list.observeField("itemFocused", "onItemFocused")
     m.flat = []
     m.list.observeField("itemSelected", "onSelect")
     m.toastTimer = CreateObject("roSGNode", "Timer")
@@ -47,27 +47,34 @@ sub onFeed()
     root = CreateObject("roSGNode", "ContentNode")
     m.flat = []
     newCount = 0
+    showCount = 0
     for each sec in data.sections
         if sec.items <> invalid and sec.items.Count() > 0 then
-            sNode = root.CreateChild("ContentNode")
-            sNode.title = sec.title
+            h = root.CreateChild("ContentNode")
+            h.addFields({ isHeader: true })
+            h.title = str0(sec.title)
+            m.flat.Push(h)
             for each it in sec.items
-                n = sNode.CreateChild("ContentNode")
+                n = root.CreateChild("ContentNode")
                 n.addFields({
+                    isHeader: false,
                     appName: str0(it.appName), appColor: str0(it.color), channelId: str0(it.channelId),
                     contentId: str0(it.contentId), mediaType: str0(it.mediaType), note: str0(it.note),
                     genre: str0(it.genre), status: str0(it.status), statusText: str0(it.statusText), score: str0(it.score)
                 })
                 n.title = str0(it.t)
                 m.flat.Push(n)
+                showCount = showCount + 1
             end for
             if sec.key = "now" then newCount = sec.items.Count()
         end if
     end for
     m.list.content = root
+    m.lastFocus = 0
+    if m.flat.Count() > 1 then m.list.jumpToItem = 1
     updated = ""
     if data.updated <> invalid then updated = "   ·   Updated " + data.updated
-    if m.flat.Count() = 0 then
+    if showCount = 0 then
         m.subLabel.text = "Nothing here yet" + updated
         m.empty.text = "Mark shows as Watching on your phone and they'll show up here."
         m.empty.visible = true
@@ -98,6 +105,7 @@ sub onSelect()
     i = m.list.itemSelected
     if i < 0 or i >= m.flat.Count() then return
     n = m.flat[i]
+    if n.isHeader then return
     if n.channelId = "" then
         showToast("Open " + n.appName + " to watch " + n.title)
         return
@@ -108,6 +116,25 @@ sub onSelect()
     m.launchTask.observeField("done", "onLaunched")
     m.launchName = n.appName
     m.launchTask.control = "run"
+end sub
+
+' Keep focus off section headers: step past them in the direction of travel.
+sub onItemFocused()
+    i = m.list.itemFocused
+    if i < 0 or i >= m.flat.Count() then return
+    if m.flat[i].isHeader then
+        if i >= m.lastFocus and i + 1 < m.flat.Count() then
+            m.list.jumpToItem = i + 1
+            return
+        else if i > 0 then
+            m.list.jumpToItem = i - 1
+            return
+        else if m.flat.Count() > 1 then
+            m.list.jumpToItem = 1
+            return
+        end if
+    end if
+    m.lastFocus = i
 end sub
 
 sub onLaunched()

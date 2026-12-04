@@ -7,6 +7,13 @@ sub init()
     m.meta = m.top.findNode("meta")
     m.pill = m.top.findNode("pill")
     m.status = m.top.findNode("status")
+    m.row = m.top.findNode("row")
+    m.header = m.top.findNode("header")
+    m.isHeader = false
+    hf = CreateObject("roSGNode", "Font")
+    hf.uri = "font:BoldSystemFontFile"
+    hf.size = 36
+    m.header.font = hf
     f = CreateObject("roSGNode", "Font")
     f.uri = "font:BoldSystemFontFile"
     f.size = 40
@@ -28,6 +35,13 @@ end sub
 sub onContent()
     c = m.top.itemContent
     if c = invalid then return
+    m.isHeader = (c.isHeader = true)
+    m.header.visible = m.isHeader
+    m.row.visible = not m.isHeader
+    if m.isHeader then
+        m.header.text = c.title
+        return
+    end if
     m.title.text = c.title
     m.bar.color = c.appColor
     parts = [c.appName]
@@ -37,33 +51,34 @@ sub onContent()
     lightBox = false
     if c.score = invalid or c.score = "" then
         m.score.text = "New"
-        m.scoreBox.color = "#FF5A1F"
+        m.scoreBox.color = "0xFF5A1FFF"
     else
         m.score.text = c.score
         lightBox = (Val(c.score) >= 90)
-        if lightBox then m.scoreBox.color = "#F2F2F2" else m.scoreBox.color = "#2C2C2C"
+        if lightBox then m.scoreBox.color = "0xF2F2F2FF" else m.scoreBox.color = "0x2C2C2CFF"
     end if
-    if lightBox then m.score.color = "#121212" else m.score.color = "#F2F2F2"
+    if lightBox then m.score.color = "0x121212FF" else m.score.color = "0xF2F2F2FF"
     m.status.text = c.statusText
     if c.status = "now" then
-        m.pill.color = "#FF5A1F"
-        m.status.color = "#FFFFFF"
+        m.pill.color = "0xFF5A1FFF"
+        m.status.color = "0xFFFFFFFF"
     else if c.status = "soon" then
-        m.pill.color = "#3A2E10"
-        m.status.color = "#F2B740"
+        m.pill.color = "0x3A2E10FF"
+        m.status.color = "0xF2B740FF"
     else if c.status = "done" then
-        m.pill.color = "#123323"
-        m.status.color = "#3FD18A"
+        m.pill.color = "0x123323FF"
+        m.status.color = "0x3FD18AFF"
     else
-        m.pill.color = "#262626"
-        m.status.color = "#A8A8A8"
+        m.pill.color = "0x262626FF"
+        m.status.color = "0xA8A8A8FF"
     end if
 end sub
 
 sub onFocus()
+    if m.isHeader then return
     if m.top.focusPercent > 0.5 then
-        m.bg.color = "#3A3A3A"
+        m.bg.color = "0x3A3A3AFF"
     else
-        m.bg.color = "#1E1E1E"
+        m.bg.color = "0x1E1E1EFF"
     end if
 end sub

@@ -7,14 +7,17 @@
     <field id="height" type="float" />
   </interface>
   <children>
-    <Rectangle id="bg" width="1728" height="116" color="#1E1E1E" />
-    <Rectangle id="bar" width="14" height="116" color="#888888" />
-    <Rectangle id="scoreBox" translation="[40,22]" width="72" height="72" color="#2C2C2C" />
-    <Label id="score" translation="[40,22]" width="72" height="72" horizAlign="center" vertAlign="center" color="#F2F2F2" />
-    <Label id="title" translation="[140,16]" width="1250" height="50" color="#F2F2F2" />
-    <Label id="meta" translation="[140,66]" width="1250" height="36" color="#A8A8A8" />
-    <Rectangle id="pill" translation="[1420,38]" width="270" height="40" color="#00000000" />
-    <Label id="status" translation="[1420,38]" width="270" height="40" horizAlign="center" vertAlign="center" color="#A8A8A8" />
+    <Group id="row">
+      <Rectangle id="bg" width="1728" height="116" color="0x1E1E1EFF" />
+      <Rectangle id="bar" width="14" height="116" color="0x888888FF" />
+      <Rectangle id="scoreBox" translation="[40,22]" width="72" height="72" color="0x2C2C2CFF" />
+      <Label id="score" translation="[40,22]" width="72" height="72" horizAlign="center" vertAlign="center" color="0xF2F2F2FF" />
+      <Label id="title" translation="[140,16]" width="1250" height="50" color="0xF2F2F2FF" />
+      <Label id="meta" translation="[140,66]" width="1250" height="36" color="0xA8A8A8FF" />
+      <Rectangle id="pill" translation="[1420,38]" width="270" height="40" color="0x00000000" />
+      <Label id="status" translation="[1420,38]" width="270" height="40" horizAlign="center" vertAlign="center" color="0xA8A8A8FF" />
+    </Group>
+    <Label id="header" translation="[0,40]" width="1728" height="70" vertAlign="bottom" color="0xF2F2F2FF" visible="false" />
   </children>
   <script type="text/brightscript" uri="pkg:/components/ShowItem.brs" />
 </component>
