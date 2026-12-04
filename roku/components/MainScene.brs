@@ -10,6 +10,7 @@ sub init()
     m.dTitle = m.top.findNode("dTitle")
     m.dBlurb = m.top.findNode("dBlurb")
     m.tabLine = m.top.findNode("tabLine")
+    m.tabsGroup = m.top.findNode("tabs")
     m.tabs = [m.top.findNode("tab0"), m.top.findNode("tab1"), m.top.findNode("tab2"), m.top.findNode("tab3")]
     m.top.findNode("heading").font = mkFont("font:BoldSystemFontFile", 60)
     m.clock = m.top.findNode("clock")
@@ -559,7 +560,8 @@ end sub
 sub enterTabs()
     clearBtn()
     m.inTabs = true
-    m.top.setFocus(true)
+    ' Give focus to the tab row itself so the list can't keep it (and keep scrolling) behind our back.
+    m.tabsGroup.setFocus(true)
     updateTabs()
 end sub
 
@@ -715,6 +717,24 @@ function onKeyEvent(key as string, press as boolean) as boolean
         showToast("Refreshing…")
         loadFeed()
         return true
+    end if
+    ' Rewind / fast-forward change views from anywhere, even far down a list.
+    if key = "rewind" or key = "fastforward" then
+        d = 1
+        if key = "rewind" then d = -1
+        m.keepIndex = -1
+        switchView(d)
+        return true
+    end if
+    ' Trust where focus really is, not just our flag: Left/Right only change views on the tab row.
+    if m.list.hasFocus() then
+        if m.inTabs then
+            m.inTabs = false
+            updateTabs()
+        end if
+    else if not m.inTabs then
+        m.inTabs = true
+        updateTabs()
     end if
     if m.inTabs then
         if key = "right" then
