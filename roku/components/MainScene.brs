@@ -85,6 +85,7 @@ end sub
 sub onFeed()
     first = (m.data = invalid)
     m.data = m.feedTask.result
+    print "[feed] loaded, generated "; str0(m.data.generatedAt); " via "; str0(m.data.feedVia)
     pruneMarks()
     render()
     ' First load: start in Tonight's list if it has shows, otherwise on the tabs.
@@ -347,7 +348,7 @@ sub render()
                 if not w then btn = "+ Tonight"
                 n = root.CreateChild("ContentNode")
                 n.addFields({
-                    isHeader: false, id: str0(it.id),
+                    isHeader: false, showId: str0(it.id),
                     appName: str0(it.appName), appColor: str0(it.color), channelId: str0(it.channelId),
                     contentId: str0(it.contentId), mediaType: str0(it.mediaType), note: str0(it.note),
                     genre: str0(it.genre), status: str0(it.status), statusText: str0(it.statusText), score: str0(it.score),
@@ -556,16 +557,16 @@ sub onSelect()
 end sub
 
 sub doButton(n as object, i as integer)
-    if n.id = "" then return
+    if n.showId = "" then return
     if n.btnText = "+ Tonight" then
-        addMark(n.id, "watch")
+        addMark(n.showId, "watch")
         if n.status = "soon" or n.status = "wait" then
             showToast("Added " + n.title + ". It's in Upcoming until it's out.")
         else
             showToast("Added " + n.title + " to Tonight")
         end if
     else
-        addMark(n.id, "unwatch")
+        addMark(n.showId, "unwatch")
         showToast("Removed " + n.title)
     end if
     m.keepIndex = i
