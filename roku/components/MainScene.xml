@@ -2,6 +2,30 @@
 <component name="MainScene" extends="Scene">
   <children>
     <Rectangle width="1920" height="1080" color="0x121212FF" />
+
+    <!-- Browse: rows of posters under a big picture of the highlighted show. Drawn first so the heading sits on top. -->
+    <Group id="browse" visible="false">
+      <Poster id="heroArt" translation="[760,0]" width="1160" height="653" loadWidth="1280" loadHeight="720" loadDisplayMode="scaleToZoom" />
+      <Poster id="heroFade" translation="[760,0]" width="1160" height="653" uri="pkg:/images/hero_fade.png" />
+      <Label id="hTitle" translation="[96,206]" width="1100" height="80" color="0xF2F2F2FF" />
+      <Label id="hStatus" translation="[96,292]" width="1000" height="40" color="0xFF5A1FFF" />
+      <Label id="hMeta" translation="[96,338]" width="1000" height="40" color="0xC8C8C8FF" />
+      <Label id="hBlurb" translation="[96,390]" width="820" height="120" wrap="true" maxLines="3" color="0xC8C8C8FF" />
+      <RowList id="rows"
+        translation="[96,548]"
+        itemComponentName="PosterItem"
+        numRows="2"
+        itemSize="[1824,334]"
+        itemSpacing="[0,26]"
+        rowItemSize="[[180,270]]"
+        rowItemSpacing="[[26,0]]"
+        showRowLabel="[true]"
+        rowLabelOffset="[[0,14]]"
+        rowLabelColor="0xF2F2F2FF"
+        rowFocusAnimationStyle="floatingFocus"
+        vertFocusAnimationStyle="fixedFocus"
+        drawFocusFeedback="false" />
+    </Group>
     <Label id="heading" translation="[96,40]" text="Tonight's Lineup" color="0xF2F2F2FF" />
     <Label id="clock" translation="[924,52]" width="900" horizAlign="right" color="0xC8C8C8FF" />
 
@@ -10,6 +34,7 @@
       <Label id="tab1" translation="[230,0]" text="Discover" color="0x777777FF" />
       <Label id="tab2" translation="[480,0]" text="Upcoming" color="0x777777FF" />
       <Label id="tab3" translation="[740,0]" text="By app" color="0x777777FF" />
+      <Label id="tab4" translation="[960,0]" text="Browse" color="0x777777FF" />
       <Rectangle id="tabLine" translation="[0,54]" width="150" height="5" color="0xFF5A1FFF" />
     </Group>
     <Label id="sub" translation="[96,196]" width="1728" color="0xA8A8A8FF" text="Loading your shows…" />

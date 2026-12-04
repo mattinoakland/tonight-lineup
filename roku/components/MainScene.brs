@@ -1,5 +1,6 @@
 ' Views, in tab order.
 ' 0 Tonight: shows you're watching that are out   1 Discover   2 Upcoming   3 By app
+' 4 Browse: the same shows as rows of posters (Right/Left scroll a row, OK opens, Play adds or removes from Tonight)
 sub init()
     m.list = m.top.findNode("list")
     m.subLabel = m.top.findNode("sub")
@@ -11,7 +12,25 @@ sub init()
     m.dBlurb = m.top.findNode("dBlurb")
     m.tabLine = m.top.findNode("tabLine")
     m.tabsGroup = m.top.findNode("tabs")
-    m.tabs = [m.top.findNode("tab0"), m.top.findNode("tab1"), m.top.findNode("tab2"), m.top.findNode("tab3")]
+    m.tabs = [m.top.findNode("tab0"), m.top.findNode("tab1"), m.top.findNode("tab2"), m.top.findNode("tab3"), m.top.findNode("tab4")]
+    m.browse = m.top.findNode("browse")
+    m.rows = m.top.findNode("rows")
+    m.heroArt = m.top.findNode("heroArt")
+    m.hTitle = m.top.findNode("hTitle")
+    m.hStatus = m.top.findNode("hStatus")
+    m.hMeta = m.top.findNode("hMeta")
+    m.hBlurb = m.top.findNode("hBlurb")
+    m.hTitle.font = mkFont("font:BoldSystemFontFile", 64)
+    m.hStatus.font = mkFont("font:BoldSystemFontFile", 32)
+    m.hMeta.font = mkFont("font:SystemFontFile", 30)
+    m.hBlurb.font = mkFont("font:SystemFontFile", 30)
+    m.rows.rowLabelFont = mkFont("font:BoldSystemFontFile", 32)
+    m.rowNodes = []        ' Browse: rowNodes[row][col] = the poster's content node
+    m.browsePos = [0, 0]
+    m.rowTitles = []
+    m.keepShow = invalid   ' after Play: { row, id } so focus stays on that poster even if rows shift
+    m.rows.observeField("rowItemFocused", "onPosterFocused")
+    m.rows.observeField("rowItemSelected", "onPosterSelected")
     m.top.findNode("heading").font = mkFont("font:BoldSystemFontFile", 60)
     m.clock = m.top.findNode("clock")
     m.clock.font = mkFont("font:SystemFontFile", 36)
@@ -433,6 +452,13 @@ end function
 
 sub render()
     if m.data = invalid then return
+    if m.view = 4 then
+        renderBrowse()
+        return
+    end if
+    m.browse.visible = false
+    m.list.visible = true
+    m.subLabel.visible = true
     root = CreateObject("roSGNode", "ContentNode")
     m.flat = []
     clearBtn()
@@ -566,6 +592,13 @@ sub enterTabs()
 end sub
 
 sub exitTabs()
+    if m.view = 4 then
+        if m.rowNodes.Count() = 0 then return
+        m.inTabs = false
+        m.rows.setFocus(true)
+        updateTabs()
+        return
+    end if
     if m.flat.Count() = 0 then return
     m.inTabs = false
     m.list.setFocus(true)
@@ -575,6 +608,7 @@ end sub
 sub switchView(delta as integer)
     n = m.tabs.Count()
     m.view = (m.view + delta + n) mod n
+    m.browsePos = [0, 0]
     updateTabs()
     render()
 end sub
@@ -727,7 +761,7 @@ function onKeyEvent(key as string, press as boolean) as boolean
         return true
     end if
     ' Trust where focus really is, not just our flag: Left/Right only change views on the tab row.
-    if m.list.hasFocus() then
+    if m.list.hasFocus() or m.rows.hasFocus() then
         if m.inTabs then
             m.inTabs = false
             updateTabs()
@@ -749,6 +783,15 @@ function onKeyEvent(key as string, press as boolean) as boolean
         end if
         return false
     end if
+    ' In Browse's rows: the rows scroll themselves; keys that reach here are at a row's end.
+    if m.view = 4 then
+        if key = "play" then
+            togglePoster()
+        else if key = "up" or key = "back" then
+            enterTabs()
+        end if
+        return true
+    end if
     ' In the list.
     if key = "right" then
         setCol(1)
@@ -762,3 +805,174 @@ function onKeyEvent(key as string, press as boolean) as boolean
     end if
     return false
 end function
+
+' ---------- Browse: poster rows ----------
+
+' Rows built from the other views: your shows, new and airing, the rest of Discover, coming up, then each app.
+function browseRows() as object
+    saved = m.view
+    rows = []
+    m.view = 0
+    mine = []
+    for each sec in viewSections()
+        for each it in sec.items
+            mine.Push(it)
+        end for
+    end for
+    if mine.Count() > 0 then rows.Push({ title: "Tonight", items: mine })
+    m.view = 1
+    airing = []
+    rest = []
+    for each sec in viewSections()
+        for each it in sec.items
+            if it.status = "now" then airing.Push(it) else rest.Push(it)
+        end for
+    end for
+    if airing.Count() > 0 then rows.Push({ title: "New episodes out now", items: airing })
+    if rest.Count() > 0 then rows.Push({ title: "Worth starting", items: rest })
+    m.view = 2
+    coming = []
+    for each sec in viewSections()
+        for each it in sec.items
+            if coming.Count() < 40 then coming.Push(it)
+        end for
+    end for
+    if coming.Count() > 0 then rows.Push({ title: "Coming up", items: coming })
+    m.view = 3
+    for each sec in viewSections()
+        if sec.items.Count() > 0 then rows.Push({ title: "Top on " + str0(sec.title), items: sec.items })
+    end for
+    m.view = saved
+    return rows
+end function
+
+sub renderBrowse()
+    m.list.visible = false
+    m.subLabel.visible = false
+    m.details.visible = false
+    m.empty.visible = false
+    m.browse.visible = true
+    root = CreateObject("roSGNode", "ContentNode")
+    m.rowNodes = []
+    m.rowTitles = []
+    for each r in browseRows()
+        row = root.CreateChild("ContentNode")
+        row.title = r.title
+        m.rowTitles.Push(r.title)
+        nodes = []
+        for each it in r.items
+            n = row.CreateChild("ContentNode")
+            n.addFields({
+                showId: str0(it.id), poster: str0(it.poster), backdrop: str0(it.backdrop),
+                appName: str0(it.appName), channelId: str0(it.channelId), contentId: str0(it.contentId),
+                mediaType: str0(it.mediaType), status: str0(it.status), statusText: statusOf(it), note: noteOf(it),
+                genre: str0(it.genre), score: str0(it.score), blurb: str0(it.blurb), watching: isWatching(it)
+            })
+            n.title = str0(it.t)
+            nodes.Push(n)
+        end for
+        m.rowNodes.Push(nodes)
+    end for
+    m.rows.content = root
+    if m.rowNodes.Count() = 0 then
+        m.empty.text = "Nothing to show yet. Press * to refresh."
+        m.empty.visible = true
+        enterTabs()
+        return
+    end if
+    ' Stay on the same poster after a refresh or an add/remove.
+    r = m.browsePos[0]
+    c = m.browsePos[1]
+    if m.keepShow <> invalid then
+        found = findPoster(m.keepShow.id, m.keepShow.row)
+        if found = invalid then found = findPoster(m.keepShow.id, "")
+        if found <> invalid then
+            r = found[0]
+            c = found[1]
+        end if
+        m.keepShow = invalid
+    end if
+    if r >= m.rowNodes.Count() then r = m.rowNodes.Count() - 1
+    if c >= m.rowNodes[r].Count() then c = m.rowNodes[r].Count() - 1
+    m.browsePos = [r, c]
+    if r > 0 or c > 0 then m.rows.jumpToRowItem = [r, c]
+    showHero(m.rowNodes[r][c])
+    if not m.inTabs then m.rows.setFocus(true)
+end sub
+
+' Where a show is in the rows: in the row with that title, or (title "") the first row that has it.
+function findPoster(id as string, rowTitle as string) as object
+    for r = 0 to m.rowNodes.Count() - 1
+        if rowTitle = "" or m.rowTitles[r] = rowTitle then
+            for c = 0 to m.rowNodes[r].Count() - 1
+                if m.rowNodes[r][c].showId = id then return [r, c]
+            end for
+        end if
+    end for
+    return invalid
+end function
+
+function posterAt(pos as object) as object
+    if pos = invalid or pos.Count() < 2 then return invalid
+    r = pos[0]
+    c = pos[1]
+    if r < 0 or r >= m.rowNodes.Count() then return invalid
+    if c < 0 or c >= m.rowNodes[r].Count() then return invalid
+    return m.rowNodes[r][c]
+end function
+
+sub onPosterFocused()
+    n = posterAt(m.rows.rowItemFocused)
+    if n = invalid then return
+    m.browsePos = [m.rows.rowItemFocused[0], m.rows.rowItemFocused[1]]
+    showHero(n)
+end sub
+
+sub showHero(n as object)
+    if n = invalid then return
+    m.hTitle.text = n.title
+    st = n.statusText
+    if n.note <> "" then st = n.note
+    m.hStatus.text = st
+    parts = [n.appName]
+    if n.score <> "" then parts.Push("Worth It " + n.score)
+    if n.genre <> "" then parts.Push(n.genre)
+    if n.watching then parts.Push("On Tonight")
+    m.hMeta.text = parts.Join("   ·   ")
+    m.hBlurb.text = n.blurb
+    if n.backdrop <> "" then m.heroArt.uri = n.backdrop else m.heroArt.uri = n.poster
+end sub
+
+sub onPosterSelected()
+    n = posterAt(m.rows.rowItemSelected)
+    if n = invalid then return
+    if n.channelId = "" then
+        showToast("Open " + n.appName + " to watch " + n.title)
+        return
+    end if
+    showToast("Opening " + n.title + " in " + n.appName + "…")
+    m.launchTask = CreateObject("roSGNode", "LaunchTask")
+    m.launchTask.target = { channelId: n.channelId, contentId: n.contentId, mediaType: n.mediaType }
+    m.launchTask.observeField("done", "onLaunched")
+    m.launchName = n.appName
+    m.launchTask.control = "run"
+end sub
+
+' Play on a poster adds it to Tonight, or takes it off.
+sub togglePoster()
+    n = posterAt(m.browsePos)
+    if n = invalid or n.showId = "" then return
+    m.keepShow = { id: n.showId, row: m.rowTitles[m.browsePos[0]] }
+    if n.watching then
+        addMark(n.showId, "unwatch")
+        showToast("Removed " + n.title + " from Tonight")
+    else
+        addMark(n.showId, "watch")
+        if n.status = "soon" or n.status = "wait" then
+            showToast("Added " + n.title + ". It's in Upcoming until it's out.")
+        else
+            showToast("Added " + n.title + " to Tonight")
+        end if
+    end if
+    render()
+end sub

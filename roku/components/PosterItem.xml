@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- One poster in the Browse view's rows. -->
+<component name="PosterItem" extends="Group">
+  <interface>
+    <field id="itemContent" type="node" onChange="onContent" />
+    <field id="focusPercent" type="float" onChange="onFocus" />
+    <field id="rowHasFocus" type="boolean" onChange="onFocus" />
+    <field id="rowListHasFocus" type="boolean" value="true" onChange="onFocus" />
+    <field id="width" type="float" />
+    <field id="height" type="float" />
+  </interface>
+  <children>
+    <Rectangle id="ring" translation="[-7,-7]" width="194" height="284" color="0xFF5A1FFF" visible="false" />
+    <Rectangle id="ph" width="180" height="270" color="0x2A2A2AFF" />
+    <Label id="phTitle" translation="[12,12]" width="156" height="246" wrap="true" horizAlign="center" vertAlign="center" color="0xC8C8C8FF" />
+    <Poster id="art" width="180" height="270" loadWidth="180" loadHeight="270" loadDisplayMode="scaleToFill" />
+    <Rectangle id="dim" width="180" height="270" color="0x00000066" />
+    <Rectangle id="newBg" translation="[0,14]" width="72" height="30" color="0xFF5A1FFF" visible="false" />
+    <Label id="newTag" translation="[0,14]" width="72" height="30" horizAlign="center" vertAlign="center" text="NEW" color="0xFFFFFFFF" visible="false" />
+    <Rectangle id="onBg" translation="[0,234]" width="180" height="36" color="0xF2F2F2E6" visible="false" />
+    <Label id="onTag" translation="[0,234]" width="180" height="36" horizAlign="center" vertAlign="center" text="On Tonight" color="0x121212FF" visible="false" />
+  </children>
+  <script type="text/brightscript" uri="pkg:/components/PosterItem.brs" />
+</component>

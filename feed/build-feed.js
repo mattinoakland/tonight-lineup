@@ -6,6 +6,11 @@ const cat = JSON.parse(fs.readFileSync(catPath, 'utf8'));
 const st = JSON.parse(fs.readFileSync(statePath, 'utf8') || '{}');
 let links = {};
 try { if (linkPath) links = JSON.parse(fs.readFileSync(linkPath, 'utf8')); } catch (e) {}
+// Poster and backdrop art from TMDB, kept by fetch-art.js next to this script.
+let art = {};
+try { art = JSON.parse(fs.readFileSync(require('path').join(__dirname, 'art.json'), 'utf8')); } catch (e) {}
+const IMG = 'https://image.tmdb.org/t/p/';
+const artOf = (id, i, size) => { const a = art[id]; return a && a[i] ? IMG + size + a[i] : ''; };
 
 const CH = { netflix: '12', hulu: '2285', disney: '291097', prime: '13', hbomax: '61322', peacock: '593099', paramount: '31440', apple: '551012' };
 const ST = { now: 'New episodes', soon: 'Coming soon', wait: 'Waiting', done: 'Ready to binge' };
@@ -90,6 +95,7 @@ const item = (s, rank) => ({
   id: s.id, t: s.t, appName: s.appName, color: hex(s.color), channelId: CH[s.app] || '', contentId: links[s.id] || '', mediaType: 'series',
   note: s.note || '', genre: s.g || '', status: s.status, statusText: (s.status === 'soon' || s.status === 'wait') && s.when ? whenLabel(s.when) : ST[s.status], score: s.s == null ? '' : String(s.s),
   noteT: tokenize(s.note), statusT: (s.status === 'soon' || s.status === 'wait') && s.when && s.when.prec === 'day' ? tokOf(s.when.y, s.when.m, s.when.d) : '',
+  poster: artOf(s.id, 0, 'w342'), backdrop: artOf(s.id, 1, 'w1280'),
   blurb: s.blurb || '', rank: rank ? String(rank) : '', liked: r[s.id] === 1, watching: !!w[s.id],
   coming: isComing(s), whenKey: s.when ? s.when.key : 99999999, whenGroup: (s.status === 'soon' || s.status === 'wait') ? whenGroup(s.when) : ''
 });
