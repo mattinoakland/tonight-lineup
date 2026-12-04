@@ -8,7 +8,7 @@ sub init()
     m.dTitle = m.top.findNode("dTitle")
     m.dBlurb = m.top.findNode("dBlurb")
     m.tabLine = m.top.findNode("tabLine")
-    m.tabs = [m.top.findNode("tab0"), m.top.findNode("tab1"), m.top.findNode("tab2")]
+    m.tabs = [m.top.findNode("tab0"), m.top.findNode("tab1"), m.top.findNode("tab2"), m.top.findNode("tab3")]
     m.top.findNode("heading").font = mkFont("font:BoldSystemFontFile", 60)
     m.top.findNode("hint").font = mkFont("font:SystemFontFile", 26)
     for each t in m.tabs
@@ -75,9 +75,11 @@ function viewSections() as object
     hasViews = (d.views <> invalid)
     if m.view = 0 then
         for each s in d.sections
-            if hasViews or s.key <> "discover" then secs.Push(s)
+            if hasViews or (s.key <> "discover" and s.key <> "picks") then secs.Push(s)
         end for
     else if m.view = 1 then
+        if hasViews and d.views.upcoming <> invalid then secs = d.views.upcoming
+    else if m.view = 2 then
         if hasViews then
             if d.views.discover <> invalid then secs = d.views.discover
         else
@@ -97,7 +99,6 @@ sub render()
     m.flat = []
     newCount = 0
     showCount = 0
-    isPicks = false
     for each sec in viewSections()
         if sec.items <> invalid and sec.items.Count() > 0 then
             h = root.CreateChild("ContentNode")
@@ -118,7 +119,6 @@ sub render()
                 showCount = showCount + 1
             end for
             if sec.key = "now" then newCount = sec.items.Count()
-            if sec.key = "picks" then isPicks = true
         end if
     end for
     m.list.content = root
@@ -128,16 +128,18 @@ sub render()
     updated = ""
     if m.data.updated <> invalid and m.data.updated <> "" then updated = "   ·   Updated " + m.data.updated
     if m.view = 0 then
-        if isPicks then
-            m.subLabel.text = "Nothing on your list yet: mark shows as Watching on your phone" + updated
-        else if newCount = 1 then
-            m.subLabel.text = "1 show has new episodes" + updated
+        if newCount = 1 then
+            m.subLabel.text = "1 of your shows has new episodes" + updated
         else if newCount > 1 then
-            m.subLabel.text = newCount.ToStr() + " shows have new episodes" + updated
+            m.subLabel.text = newCount.ToStr() + " of your shows have new episodes" + updated
+        else if showCount > 0 then
+            m.subLabel.text = "Your shows that are ready to watch" + updated
         else
-            m.subLabel.text = "Nothing new tonight on your shows" + updated
+            m.subLabel.text = "Nothing to watch yet" + updated
         end if
     else if m.view = 1 then
+        m.subLabel.text = "Your shows that aren't out yet, by release date. They move to Tonight when they arrive." + updated
+    else if m.view = 2 then
         m.subLabel.text = "Every show that clears the bar and isn't on your list. New and airing first." + updated
     else
         m.subLabel.text = "Each app's shows that clear the bar, best first." + updated
@@ -146,8 +148,10 @@ sub render()
     if showCount = 0 then
         m.details.visible = false
         if m.view = 0 then
-            m.empty.text = "Mark shows as Watching on your phone and they'll show up here."
+            m.empty.text = "Shows you mark as Watching on your phone show up here once they're out. Changes reach the TV within the hour."
         else if m.view = 1 then
+            m.empty.text = "None of your Watching shows are waiting on new episodes."
+        else if m.view = 2 then
             m.empty.text = "You've been through everything here. New picks show up as the list refreshes."
         else
             m.empty.text = "Nothing to show yet. Press * to refresh."
@@ -161,7 +165,7 @@ sub render()
 end sub
 
 sub updateTabs()
-    for i = 0 to 2
+    for i = 0 to m.tabs.Count() - 1
         if i = m.view then m.tabs[i].color = "0xF2F2F2FF" else m.tabs[i].color = "0x777777FF"
     end for
     t = m.tabs[m.view]
@@ -171,7 +175,8 @@ sub updateTabs()
 end sub
 
 sub switchView(delta as integer)
-    m.view = (m.view + delta + 3) mod 3
+    n = m.tabs.Count()
+    m.view = (m.view + delta + n) mod n
     updateTabs()
     render()
 end sub

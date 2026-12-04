@@ -7,8 +7,9 @@
 
     <Group id="tabs" translation="[96,122]">
       <Label id="tab0" translation="[0,0]" text="Tonight" color="0xF2F2F2FF" />
-      <Label id="tab1" translation="[250,0]" text="Discover" color="0x777777FF" />
-      <Label id="tab2" translation="[530,0]" text="By app" color="0x777777FF" />
+      <Label id="tab1" translation="[230,0]" text="Upcoming" color="0x777777FF" />
+      <Label id="tab2" translation="[490,0]" text="Discover" color="0x777777FF" />
+      <Label id="tab3" translation="[740,0]" text="By app" color="0x777777FF" />
       <Rectangle id="tabLine" translation="[0,54]" width="150" height="5" color="0xFF5A1FFF" />
     </Group>
     <Label id="sub" translation="[96,196]" width="1728" color="0xA8A8A8FF" text="Loading your shows…" />

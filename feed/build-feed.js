@@ -24,11 +24,51 @@ for (const c of st.c || []) {
   const a = (cat.apps || {})[c.a]; if (!a) continue;
   shows.push({ id: c.id, app: c.a, t: c.t, s: null, g: '', status: ST[c.st] ? c.st : 'wait', note: '', custom: true, appName: a.name, color: a.c });
 }
+// Release dates live only in the free-text notes ("premieres Dec 8, then Tuesdays", "expected Jan 2027").
+// whenOf() pulls out the first future date it can find: exact day, month, or just a year.
+const nowPT = new Date(new Date().toLocaleString('en-US', { timeZone: 'America/Los_Angeles' }));
+const TODAY = { y: nowPT.getFullYear(), m: nowPT.getMonth(), d: nowPT.getDate() };
+const todayKey = TODAY.y * 10000 + TODAY.m * 100 + TODAY.d;
+const MONTHS = ['january', 'february', 'march', 'april', 'may', 'june', 'july', 'august', 'september', 'october', 'november', 'december'];
+const MSHORT = MONTHS.map(x => x[0].toUpperCase() + x.slice(1, 3));
+const mIndex = t => MONTHS.findIndex(x => x.startsWith(t.toLowerCase().slice(0, 3)));
+const inferYear = m => (m < TODAY.m - 2 ? TODAY.y + 1 : TODAY.y);
+const PAST = /\b(aired|ended|released|debuted|finale aired|came out)\b/i;
+function whenOf(note) {
+  const n = String(note || '');
+  const mon = '(jan|feb|mar|apr|may|jun|jul|aug|sep|sept|oct|nov|dec)[a-z]*\\.?';
+  let x = n.match(new RegExp('\\b' + mon + '\\s+(\\d{1,2})(?:st|nd|rd|th)?\\b(?:,?\\s+(\\d{4}))?', 'i'));
+  if (x) { const m = mIndex(x[1]); const y = x[3] ? +x[3] : inferYear(m); return { prec: 'day', y, m, d: +x[2], key: y * 10000 + m * 100 + +x[2] }; }
+  x = n.match(new RegExp('\\b' + mon + '\\s+(\\d{4})\\b', 'i'));
+  if (x) { const m = mIndex(x[1]); return { prec: 'month', y: +x[2], m, key: +x[2] * 10000 + m * 100 + 32 }; }
+  x = n.match(/\b(early|mid|late)?[\s-]*(january|february|march|april|june|july|august|september|october|november|december)\b/i);
+  if (x) { const m = mIndex(x[2]); const y = inferYear(m); return { prec: 'month', y, m, key: y * 10000 + m * 100 + 32 }; }
+  x = n.match(/\b(20\d\d)\b/);
+  if (x) return { prec: 'year', y: +x[1], key: +x[1] * 10000 + 1132 };
+  return null;
+}
+const whenLabel = w => !w ? 'Date TBA' : w.prec === 'day' ? MSHORT[w.m] + ' ' + w.d + (w.y !== TODAY.y ? ', ' + w.y : '')
+  : w.prec === 'month' ? MSHORT[w.m] + (w.y !== TODAY.y ? ' ' + w.y : '') : String(w.y);
+const whenGroup = w => !w ? 'No date yet' : w.prec === 'year' ? 'Sometime in ' + w.y
+  : MONTHS[w.m][0].toUpperCase() + MONTHS[w.m].slice(1) + (w.y !== TODAY.y ? ' ' + w.y : '');
+for (const sh of shows) {
+  if (sh.status !== 'soon' && sh.status !== 'wait') continue;
+  let wn = PAST.test(sh.note || '') ? null : whenOf(sh.note);
+  // A premiere day that has arrived means it's watchable now, even before the nightly refresh says so.
+  if (wn && wn.prec === 'day' && wn.key <= todayKey) {
+    if (sh.status === 'soon' && todayKey - wn.key < 200) { sh.status = 'now'; sh.promoted = true; }
+    wn = null;
+  }
+  if (wn && wn.prec !== 'day' && wn.key < todayKey) wn = null;
+  if (wn && wn.prec === 'year' && wn.y <= TODAY.y) wn = null;
+  sh.when = wn;
+}
+
 const hex = c => { let h = String(c || '#888888').replace('#', ''); if (h.length === 3) h = h.split('').map(x => x + x).join(''); return /^[0-9a-fA-F]{6}$/.test(h) ? '0x' + h.toUpperCase() + 'FF' : '0x888888FF'; };
 const okKid = s => showKids || !s.kid;
 const item = (s, rank) => ({
   t: s.t, appName: s.appName, color: hex(s.color), channelId: CH[s.app] || '', contentId: links[s.id] || '', mediaType: 'series',
-  note: s.note || '', genre: s.g || '', status: s.status, statusText: ST[s.status], score: s.s == null ? '' : String(s.s),
+  note: s.note || '', genre: s.g || '', status: s.status, statusText: (s.status === 'soon' || s.status === 'wait') && s.when ? whenLabel(s.when) : ST[s.status], score: s.s == null ? '' : String(s.s),
   blurb: s.blurb || '', rank: rank ? String(rank) : '', liked: r[s.id] === 1, watching: !!w[s.id]
 });
 const byScore = (a, b) => (b.s ?? 101) - (a.s ?? 101);
@@ -38,18 +78,22 @@ const qualifies = s => s.s == null || s.s >= BAR;
 const vis = s => okKid(s) && r[s.id] !== -1 && !seen[s.id];
 const fresh = s => (s.status === 'now' || s.status === 'soon') ? 0 : 1;
 
-// Tonight: your shows, plus seen shows that are back. Empty list -> top-rated picks, like the page.
+// Tonight: only shows you've marked Watching that you can watch now.
 const mine = shows.filter(s => w[s.id] && (s.custom || (okKid(s) && r[s.id] !== -1)));
 const sections = [];
 const add = (key, title, list) => { if (list.length) sections.push({ key, title, items: list.map(s => item(s)) }); };
-const back = shows.filter(s => !s.custom && seen[s.id] && !w[s.id] && r[s.id] !== -1 && okKid(s) && (s.status === 'now' || s.status === 'soon')).sort(byScore);
 add('now', 'New episodes', mine.filter(s => s.status === 'now').sort(byScore));
-add('back', 'Back with new episodes', back);
-add('soon', 'Coming soon', mine.filter(s => s.status === 'soon').sort(byScore));
 add('done', 'Ready to binge', mine.filter(s => s.status === 'done').sort(byScore));
-add('wait', 'Waiting on next season', mine.filter(s => s.status === 'wait').sort(byScore));
-if (!mine.length && !back.length)
-  add('picks', 'Highest rated across your apps', shows.filter(s => s.s != null && vis(s)).sort((a, b) => b.s - a.s).slice(0, 5));
+
+// Upcoming: your Watching shows that aren't out yet, by release date, grouped by month.
+const byWhen = (a, b) => (a.when ? a.when.key : 1e9) - (b.when ? b.when.key : 1e9) || (a.status === 'soon' ? 0 : 1) - (b.status === 'soon' ? 0 : 1) || byScore(a, b);
+const upcoming = [];
+for (const s of mine.filter(s => s.status === 'soon' || s.status === 'wait').sort(byWhen)) {
+  const g = whenGroup(s.when);
+  let sec = upcoming[upcoming.length - 1];
+  if (!sec || sec.title !== g) { sec = { key: 'up-' + slug(g), title: g, items: [] }; upcoming.push(sec); }
+  sec.items.push(item(s));
+}
 
 // Discover: everything that clears the bar and isn't on your list. New and airing first, then highest rated.
 const discover = shows.filter(s => !s.custom && qualifies(s) && !w[s.id] && vis(s))
@@ -64,6 +108,7 @@ for (const [k, a] of Object.entries(cat.apps || {})) {
   if (list.length) appSections.push({ key: 'app-' + k, title: a.name, items: list.map(s => item(s, s.s == null ? 0 : ++rk)) });
 }
 const views = {
+  upcoming,
   discover: discover.length ? [{ key: 'discover', title: 'Worth starting', items: discover.map(s => item(s)) }] : [],
   apps: appSections
 };
