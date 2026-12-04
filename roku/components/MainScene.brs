@@ -266,7 +266,8 @@ function viewSections() as object
                 for each s in d.views.upcoming
                     for each it in s.items
                         have[it.id] = true
-                        if isWatching(it) then all.Push(it)
+                        ' Coming-up shows stay whether or not they're on your list; undated ones only while on it.
+                        if isWatching(it) or bool0(it.coming) then all.Push(it)
                     end for
                 end for
             end if
@@ -340,7 +341,7 @@ sub render()
             for each it in sec.items
                 w = isWatching(it)
                 btn = "Remove"
-                if m.view = 1 or (m.view = 3 and not w) then btn = "+ Tonight"
+                if not w then btn = "+ Tonight"
                 n = root.CreateChild("ContentNode")
                 n.addFields({
                     isHeader: false, id: str0(it.id),
@@ -348,7 +349,7 @@ sub render()
                     contentId: str0(it.contentId), mediaType: str0(it.mediaType), note: str0(it.note),
                     genre: str0(it.genre), status: str0(it.status), statusText: str0(it.statusText), score: str0(it.score),
                     blurb: str0(it.blurb), rank: str0(it.rank), liked: bool0(it.liked), watching: w,
-                    btnText: btn, btnFocus: false
+                    btnText: btn, btnFocus: false, onList: (w and (m.view = 2 or m.view = 3))
                 })
                 n.title = str0(it.t)
                 m.flat.Push(n)
@@ -391,9 +392,9 @@ sub render()
             m.subLabel.text = "Nothing on Tonight yet" + updated
         end if
     else if m.view = 1 then
-        m.subLabel.text = "Shows that clear the bar and aren't on your list. New and airing first." + updated
+        m.subLabel.text = "Shows you can start right now that clear the bar. New and airing first." + updated
     else if m.view = 2 then
-        m.subLabel.text = "Your shows that aren't out yet, by release date. They move to Tonight when they arrive." + updated
+        m.subLabel.text = "Premieres and returns coming up, plus your shows that aren't out yet. Yours move to Tonight when they arrive." + updated
     else
         m.subLabel.text = "Each app's shows that clear the bar, best first." + updated
     end if
@@ -405,7 +406,7 @@ sub render()
         else if m.view = 1 then
             m.empty.text = "You've been through everything here. New picks show up as the list refreshes."
         else if m.view = 2 then
-            m.empty.text = "None of your shows are waiting on new episodes. Shows you add that aren't out yet land here."
+            m.empty.text = "Nothing with a release date coming up right now."
         else
             m.empty.text = "Nothing to show yet. Press * to refresh."
         end if

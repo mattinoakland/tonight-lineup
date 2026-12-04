@@ -1,53 +1,54 @@
 {
  "updated": "Thu 4:21 PM",
- "generatedAt": "2026-12-04T01:41:16.306Z",
+ "generatedAt": "2026-12-04T01:53:42.927Z",
  "sections": [],
  "views": {
-  "upcoming": [],
-  "discover": [
+  "upcoming": [
    {
-    "key": "discover",
-    "title": "Worth starting",
+    "key": "up-december",
+    "title": "December",
     "items": [
      {
-      "id": "hbomax:harry-potter",
-      "t": "Harry Potter",
+      "id": "hbomax:c-b-strike",
+      "t": "C.B. Strike",
       "appName": "HBO Max",
       "color": "0x7B2CFFFF",
       "channelId": "61322",
       "contentId": "",
       "mediaType": "series",
-      "note": "2-ep premiere Dec 25, then Sundays",
-      "genre": "Fantasy",
+      "note": "The Running Grave: 2 eps Dec 7, rest Dec 14",
+      "genre": "Crime drama",
       "status": "soon",
-      "statusText": "Dec 25",
-      "score": "",
-      "blurb": "The books adapted as a series, one season per book.",
+      "statusText": "Dec 7",
+      "score": "85",
+      "blurb": "A war-veteran private eye and his partner crack London's darkest cases.",
       "rank": "",
       "liked": false,
       "watching": false,
-      "whenKey": 20261125,
+      "coming": true,
+      "whenKey": 20261107,
       "whenGroup": "December"
      },
      {
-      "id": "netflix:pride-and-prejudice",
-      "t": "Pride and Prejudice",
-      "appName": "Netflix",
-      "color": "0xE50914FF",
-      "channelId": "12",
-      "contentId": "81737965",
+      "id": "hulu:only-murders-in-the-building",
+      "t": "Only Murders in the Building",
+      "appName": "Hulu",
+      "color": "0x1CE783FF",
+      "channelId": "2285",
+      "contentId": "",
       "mediaType": "series",
-      "note": "All 6 eps out Dec 3",
-      "genre": "Period drama",
-      "status": "now",
-      "statusText": "New episodes",
-      "score": "",
-      "blurb": "A new limited-series take on Austen's classic.",
+      "note": "S6 (London) premieres Dec 8, then Tuesdays",
+      "genre": "Mystery comedy",
+      "status": "soon",
+      "statusText": "Dec 8",
+      "score": "86",
+      "blurb": "Three neighbors, one podcast, too many murders.",
       "rank": "",
       "liked": false,
       "watching": false,
-      "whenKey": 99999999,
-      "whenGroup": ""
+      "coming": true,
+      "whenKey": 20261108,
+      "whenGroup": "December"
      },
      {
       "id": "netflix:unaccustomed-earth",
@@ -66,6 +67,7 @@
       "rank": "",
       "liked": false,
       "watching": false,
+      "coming": true,
       "whenKey": 20261117,
       "whenGroup": "December"
      },
@@ -86,8 +88,134 @@
       "rank": "",
       "liked": false,
       "watching": false,
+      "coming": true,
       "whenKey": 20261118,
       "whenGroup": "December"
+     },
+     {
+      "id": "hbomax:harry-potter",
+      "t": "Harry Potter",
+      "appName": "HBO Max",
+      "color": "0x7B2CFFFF",
+      "channelId": "61322",
+      "contentId": "",
+      "mediaType": "series",
+      "note": "2-ep premiere Dec 25, then Sundays",
+      "genre": "Fantasy",
+      "status": "soon",
+      "statusText": "Dec 25",
+      "score": "",
+      "blurb": "The books adapted as a series, one season per book.",
+      "rank": "",
+      "liked": false,
+      "watching": false,
+      "coming": true,
+      "whenKey": 20261125,
+      "whenGroup": "December"
+     }
+    ]
+   },
+   {
+    "key": "up-january-2027",
+    "title": "January 2027",
+    "items": [
+     {
+      "id": "peacock:the-traitors",
+      "t": "The Traitors",
+      "appName": "Peacock",
+      "color": "0xF5B700FF",
+      "channelId": "593099",
+      "contentId": "",
+      "mediaType": "series",
+      "note": "Season 5 premieres Jan 14",
+      "genre": "Reality",
+      "status": "wait",
+      "statusText": "Jan 14, 2027",
+      "score": "85",
+      "blurb": "Celebrities, a Scottish castle, and secret murderers.",
+      "rank": "",
+      "liked": false,
+      "watching": false,
+      "coming": true,
+      "whenKey": 20270014,
+      "whenGroup": "January 2027"
+     },
+     {
+      "id": "hbomax:the-pitt",
+      "t": "The Pitt",
+      "appName": "HBO Max",
+      "color": "0x7B2CFFFF",
+      "channelId": "61322",
+      "contentId": "",
+      "mediaType": "series",
+      "note": "Season 3 expected Jan 2027",
+      "genre": "Medical drama",
+      "status": "wait",
+      "statusText": "Jan 2027",
+      "score": "94",
+      "blurb": "One ER shift per season, an hour per episode.",
+      "rank": "",
+      "liked": false,
+      "watching": false,
+      "coming": true,
+      "whenKey": 20270032,
+      "whenGroup": "January 2027"
+     }
+    ]
+   },
+   {
+    "key": "up-sometime-in-2027",
+    "title": "Sometime in 2027",
+    "items": [
+     {
+      "id": "hbomax:a-knight-of-the-seven-kingdoms",
+      "t": "A Knight of the Seven Kingdoms",
+      "appName": "HBO Max",
+      "color": "0x7B2CFFFF",
+      "channelId": "61322",
+      "contentId": "",
+      "mediaType": "series",
+      "note": "Season 2 expected 2027",
+      "genre": "Fantasy",
+      "status": "wait",
+      "statusText": "2027",
+      "score": "90",
+      "blurb": "A hedge knight and his squire, a century before Thrones.",
+      "rank": "",
+      "liked": false,
+      "watching": false,
+      "coming": true,
+      "whenKey": 20271132,
+      "whenGroup": "Sometime in 2027"
+     }
+    ]
+   }
+  ],
+  "discover": [
+   {
+    "key": "discover",
+    "title": "Worth starting",
+    "items": [
+     {
+      "id": "netflix:pride-and-prejudice",
+      "t": "Pride and Prejudice",
+      "appName": "Netflix",
+      "color": "0xE50914FF",
+      "channelId": "12",
+      "contentId": "81737965",
+      "mediaType": "series",
+      "note": "All 6 eps out Dec 3",
+      "genre": "Period drama",
+      "status": "now",
+      "statusText": "New episodes",
+      "score": "",
+      "blurb": "A new limited-series take on Austen's classic.",
+      "rank": "",
+      "liked": false,
+      "watching": false,
+      "coming": false,
+      "whenKey": 99999999,
+      "whenGroup": ""
      },
      {
       "id": "hulu:abbott-elementary",
@@ -106,6 +234,7 @@
       "rank": "",
       "liked": false,
       "watching": false,
+      "coming": false,
       "whenKey": 99999999,
       "whenGroup": ""
      },
@@ -126,6 +255,7 @@
       "rank": "",
       "liked": false,
       "watching": false,
+      "coming": true,
       "whenKey": 20261108,
       "whenGroup": "December"
      },
@@ -146,6 +276,7 @@
       "rank": "",
       "liked": false,
       "watching": false,
+      "coming": true,
       "whenKey": 20261107,
       "whenGroup": "December"
      },
@@ -166,6 +297,7 @@
       "rank": "",
       "liked": false,
       "watching": false,
+      "coming": false,
       "whenKey": 99999999,
       "whenGroup": ""
      },
@@ -186,6 +318,7 @@
       "rank": "",
       "liked": false,
       "watching": false,
+      "coming": false,
       "whenKey": 99999999,
       "whenGroup": ""
      },
@@ -206,6 +339,7 @@
       "rank": "",
       "liked": false,
       "watching": false,
+      "coming": false,
       "whenKey": 99999999,
       "whenGroup": ""
      },
@@ -226,6 +360,7 @@
       "rank": "",
       "liked": false,
       "watching": false,
+      "coming": false,
       "whenKey": 99999999,
       "whenGroup": ""
      },
@@ -246,6 +381,7 @@
       "rank": "",
       "liked": false,
       "watching": false,
+      "coming": false,
       "whenKey": 99999999,
       "whenGroup": "No date yet"
      },
@@ -266,6 +402,7 @@
       "rank": "",
       "liked": false,
       "watching": false,
+      "coming": false,
       "whenKey": 99999999,
       "whenGroup": ""
      },
@@ -286,6 +423,7 @@
       "rank": "",
       "liked": false,
       "watching": false,
+      "coming": false,
       "whenKey": 99999999,
       "whenGroup": ""
      },
@@ -306,6 +444,7 @@
       "rank": "",
       "liked": false,
       "watching": false,
+      "coming": false,
       "whenKey": 99999999,
       "whenGroup": "No date yet"
      },
@@ -326,6 +465,7 @@
       "rank": "",
       "liked": false,
       "watching": false,
+      "coming": true,
       "whenKey": 20270032,
       "whenGroup": "January 2027"
      },
@@ -346,6 +486,7 @@
       "rank": "",
       "liked": false,
       "watching": false,
+      "coming": false,
       "whenKey": 99999999,
       "whenGroup": "No date yet"
      },
@@ -366,6 +507,7 @@
       "rank": "",
       "liked": false,
       "watching": false,
+      "coming": false,
       "whenKey": 99999999,
       "whenGroup": "No date yet"
      },
@@ -386,6 +528,7 @@
       "rank": "",
       "liked": false,
       "watching": false,
+      "coming": false,
       "whenKey": 99999999,
       "whenGroup": ""
      },
@@ -406,6 +549,7 @@
       "rank": "",
       "liked": false,
       "watching": false,
+      "coming": false,
       "whenKey": 99999999,
       "whenGroup": ""
      },
@@ -426,6 +570,7 @@
       "rank": "",
       "liked": false,
       "watching": false,
+      "coming": false,
       "whenKey": 99999999,
       "whenGroup": ""
      },
@@ -446,6 +591,7 @@
       "rank": "",
       "liked": false,
       "watching": false,
+      "coming": false,
       "whenKey": 99999999,
       "whenGroup": ""
      },
@@ -466,6 +612,7 @@
       "rank": "",
       "liked": false,
       "watching": false,
+      "coming": false,
       "whenKey": 99999999,
       "whenGroup": "No date yet"
      },
@@ -486,6 +633,7 @@
       "rank": "",
       "liked": false,
       "watching": false,
+      "coming": false,
       "whenKey": 99999999,
       "whenGroup": "No date yet"
      },
@@ -506,6 +654,7 @@
       "rank": "",
       "liked": false,
       "watching": false,
+      "coming": false,
       "whenKey": 99999999,
       "whenGroup": "No date yet"
      },
@@ -526,6 +675,7 @@
       "rank": "",
       "liked": false,
       "watching": false,
+      "coming": true,
       "whenKey": 20271132,
       "whenGroup": "Sometime in 2027"
      },
@@ -546,6 +696,7 @@
       "rank": "",
       "liked": false,
       "watching": false,
+      "coming": false,
       "whenKey": 99999999,
       "whenGroup": ""
      },
@@ -566,6 +717,7 @@
       "rank": "",
       "liked": false,
       "watching": false,
+      "coming": false,
       "whenKey": 99999999,
       "whenGroup": ""
      },
@@ -586,6 +738,7 @@
       "rank": "",
       "liked": false,
       "watching": false,
+      "coming": false,
       "whenKey": 99999999,
       "whenGroup": "No date yet"
      },
@@ -606,6 +759,7 @@
       "rank": "",
       "liked": false,
       "watching": false,
+      "coming": false,
       "whenKey": 99999999,
       "whenGroup": "No date yet"
      },
@@ -626,6 +780,7 @@
       "rank": "",
       "liked": false,
       "watching": false,
+      "coming": false,
       "whenKey": 99999999,
       "whenGroup": "No date yet"
      },
@@ -646,6 +801,7 @@
       "rank": "",
       "liked": false,
       "watching": false,
+      "coming": false,
       "whenKey": 99999999,
       "whenGroup": ""
      },
@@ -666,6 +822,7 @@
       "rank": "",
       "liked": false,
       "watching": false,
+      "coming": false,
       "whenKey": 99999999,
       "whenGroup": "No date yet"
      },
@@ -686,6 +843,7 @@
       "rank": "",
       "liked": false,
       "watching": false,
+      "coming": false,
       "whenKey": 99999999,
       "whenGroup": "No date yet"
      },
@@ -706,6 +864,7 @@
       "rank": "",
       "liked": false,
       "watching": false,
+      "coming": false,
       "whenKey": 99999999,
       "whenGroup": "No date yet"
      },
@@ -726,6 +885,7 @@
       "rank": "",
       "liked": false,
       "watching": false,
+      "coming": false,
       "whenKey": 99999999,
       "whenGroup": ""
      },
@@ -746,6 +906,7 @@
       "rank": "",
       "liked": false,
       "watching": false,
+      "coming": false,
       "whenKey": 99999999,
       "whenGroup": ""
      },
@@ -766,6 +927,7 @@
       "rank": "",
       "liked": false,
       "watching": false,
+      "coming": false,
       "whenKey": 99999999,
       "whenGroup": ""
      },
@@ -786,6 +948,7 @@
       "rank": "",
       "liked": false,
       "watching": false,
+      "coming": false,
       "whenKey": 99999999,
       "whenGroup": "No date yet"
      },
@@ -806,6 +969,7 @@
       "rank": "",
       "liked": false,
       "watching": false,
+      "coming": false,
       "whenKey": 99999999,
       "whenGroup": "No date yet"
      },
@@ -826,6 +990,7 @@
       "rank": "",
       "liked": false,
       "watching": false,
+      "coming": false,
       "whenKey": 99999999,
       "whenGroup": ""
      },
@@ -846,6 +1011,7 @@
       "rank": "",
       "liked": false,
       "watching": false,
+      "coming": false,
       "whenKey": 99999999,
       "whenGroup": "No date yet"
      },
@@ -866,6 +1032,7 @@
       "rank": "",
       "liked": false,
       "watching": false,
+      "coming": false,
       "whenKey": 99999999,
       "whenGroup": ""
      },
@@ -886,6 +1053,7 @@
       "rank": "",
       "liked": false,
       "watching": false,
+      "coming": false,
       "whenKey": 99999999,
       "whenGroup": ""
      },
@@ -906,6 +1074,7 @@
       "rank": "",
       "liked": false,
       "watching": false,
+      "coming": false,
       "whenKey": 99999999,
       "whenGroup": ""
      },
@@ -926,6 +1095,7 @@
       "rank": "",
       "liked": false,
       "watching": false,
+      "coming": false,
       "whenKey": 99999999,
       "whenGroup": ""
      },
@@ -946,6 +1116,7 @@
       "rank": "",
       "liked": false,
       "watching": false,
+      "coming": false,
       "whenKey": 99999999,
       "whenGroup": ""
      },
@@ -966,6 +1137,7 @@
       "rank": "",
       "liked": false,
       "watching": false,
+      "coming": false,
       "whenKey": 99999999,
       "whenGroup": ""
      },
@@ -986,6 +1158,7 @@
       "rank": "",
       "liked": false,
       "watching": false,
+      "coming": false,
       "whenKey": 99999999,
       "whenGroup": "No date yet"
      },
@@ -1006,6 +1179,7 @@
       "rank": "",
       "liked": false,
       "watching": false,
+      "coming": false,
       "whenKey": 99999999,
       "whenGroup": ""
      },
@@ -1026,6 +1200,7 @@
       "rank": "",
       "liked": false,
       "watching": false,
+      "coming": false,
       "whenKey": 99999999,
       "whenGroup": "No date yet"
      },
@@ -1046,6 +1221,7 @@
       "rank": "",
       "liked": false,
       "watching": false,
+      "coming": false,
       "whenKey": 99999999,
       "whenGroup": "No date yet"
      },
@@ -1066,6 +1242,7 @@
       "rank": "",
       "liked": false,
       "watching": false,
+      "coming": false,
       "whenKey": 99999999,
       "whenGroup": "No date yet"
      },
@@ -1086,6 +1263,7 @@
       "rank": "",
       "liked": false,
       "watching": false,
+      "coming": false,
       "whenKey": 99999999,
       "whenGroup": ""
      },
@@ -1106,6 +1284,7 @@
       "rank": "",
       "liked": false,
       "watching": false,
+      "coming": false,
       "whenKey": 99999999,
       "whenGroup": "No date yet"
      },
@@ -1126,6 +1305,7 @@
       "rank": "",
       "liked": false,
       "watching": false,
+      "coming": false,
       "whenKey": 99999999,
       "whenGroup": "No date yet"
      },
@@ -1146,6 +1326,7 @@
       "rank": "",
       "liked": false,
       "watching": false,
+      "coming": false,
       "whenKey": 99999999,
       "whenGroup": ""
      },
@@ -1166,6 +1347,7 @@
       "rank": "",
       "liked": false,
       "watching": false,
+      "coming": false,
       "whenKey": 99999999,
       "whenGroup": "No date yet"
      },
@@ -1186,6 +1368,7 @@
       "rank": "",
       "liked": false,
       "watching": false,
+      "coming": false,
       "whenKey": 99999999,
       "whenGroup": "No date yet"
      },
@@ -1206,6 +1389,7 @@
       "rank": "",
       "liked": false,
       "watching": false,
+      "coming": false,
       "whenKey": 99999999,
       "whenGroup": "No date yet"
      },
@@ -1226,6 +1410,7 @@
       "rank": "",
       "liked": false,
       "watching": false,
+      "coming": false,
       "whenKey": 99999999,
       "whenGroup": "No date yet"
      },
@@ -1246,6 +1431,7 @@
       "rank": "",
       "liked": false,
       "watching": false,
+      "coming": false,
       "whenKey": 99999999,
       "whenGroup": ""
      },
@@ -1266,6 +1452,7 @@
       "rank": "",
       "liked": false,
       "watching": false,
+      "coming": false,
       "whenKey": 99999999,
       "whenGroup": "No date yet"
      },
@@ -1286,6 +1473,7 @@
       "rank": "",
       "liked": false,
       "watching": false,
+      "coming": false,
       "whenKey": 99999999,
       "whenGroup": ""
      },
@@ -1306,6 +1494,7 @@
       "rank": "",
       "liked": false,
       "watching": false,
+      "coming": false,
       "whenKey": 99999999,
       "whenGroup": ""
      },
@@ -1326,6 +1515,7 @@
       "rank": "",
       "liked": false,
       "watching": false,
+      "coming": false,
       "whenKey": 99999999,
       "whenGroup": "No date yet"
      },
@@ -1346,6 +1536,7 @@
       "rank": "",
       "liked": false,
       "watching": false,
+      "coming": false,
       "whenKey": 99999999,
       "whenGroup": "No date yet"
      },
@@ -1366,6 +1557,7 @@
       "rank": "",
       "liked": false,
       "watching": false,
+      "coming": false,
       "whenKey": 99999999,
       "whenGroup": ""
      },
@@ -1386,6 +1578,7 @@
       "rank": "",
       "liked": false,
       "watching": false,
+      "coming": true,
       "whenKey": 20270014,
       "whenGroup": "January 2027"
      },
@@ -1406,6 +1599,7 @@
       "rank": "",
       "liked": false,
       "watching": false,
+      "coming": false,
       "whenKey": 99999999,
       "whenGroup": "No date yet"
      },
@@ -1426,6 +1620,7 @@
       "rank": "",
       "liked": false,
       "watching": false,
+      "coming": false,
       "whenKey": 99999999,
       "whenGroup": ""
      },
@@ -1446,6 +1641,7 @@
       "rank": "",
       "liked": false,
       "watching": false,
+      "coming": false,
       "whenKey": 99999999,
       "whenGroup": "No date yet"
      },
@@ -1466,6 +1662,7 @@
       "rank": "",
       "liked": false,
       "watching": false,
+      "coming": false,
       "whenKey": 99999999,
       "whenGroup": "No date yet"
      },
@@ -1486,6 +1683,7 @@
       "rank": "",
       "liked": false,
       "watching": false,
+      "coming": false,
       "whenKey": 99999999,
       "whenGroup": ""
      },
@@ -1506,6 +1704,7 @@
       "rank": "",
       "liked": false,
       "watching": false,
+      "coming": false,
       "whenKey": 99999999,
       "whenGroup": "No date yet"
      },
@@ -1526,6 +1725,7 @@
       "rank": "",
       "liked": false,
       "watching": false,
+      "coming": false,
       "whenKey": 99999999,
       "whenGroup": ""
      },
@@ -1546,6 +1746,7 @@
       "rank": "",
       "liked": false,
       "watching": false,
+      "coming": false,
       "whenKey": 99999999,
       "whenGroup": ""
      },
@@ -1566,6 +1767,7 @@
       "rank": "",
       "liked": false,
       "watching": false,
+      "coming": false,
       "whenKey": 99999999,
       "whenGroup": ""
      },
@@ -1586,6 +1788,7 @@
       "rank": "",
       "liked": false,
       "watching": false,
+      "coming": false,
       "whenKey": 99999999,
       "whenGroup": "No date yet"
      },
@@ -1606,6 +1809,7 @@
       "rank": "",
       "liked": false,
       "watching": false,
+      "coming": false,
       "whenKey": 99999999,
       "whenGroup": ""
      },
@@ -1626,6 +1830,7 @@
       "rank": "",
       "liked": false,
       "watching": false,
+      "coming": false,
       "whenKey": 99999999,
       "whenGroup": "No date yet"
      },
@@ -1646,6 +1851,7 @@
       "rank": "",
       "liked": false,
       "watching": false,
+      "coming": false,
       "whenKey": 99999999,
       "whenGroup": "No date yet"
      },
@@ -1666,6 +1872,7 @@
       "rank": "",
       "liked": false,
       "watching": false,
+      "coming": false,
       "whenKey": 99999999,
       "whenGroup": "No date yet"
      },
@@ -1686,6 +1893,7 @@
       "rank": "",
       "liked": false,
       "watching": false,
+      "coming": false,
       "whenKey": 99999999,
       "whenGroup": "No date yet"
      },
@@ -1706,6 +1914,7 @@
       "rank": "",
       "liked": false,
       "watching": false,
+      "coming": false,
       "whenKey": 99999999,
       "whenGroup": "No date yet"
      },
@@ -1726,6 +1935,7 @@
       "rank": "",
       "liked": false,
       "watching": false,
+      "coming": false,
       "whenKey": 99999999,
       "whenGroup": ""
      },
@@ -1746,6 +1956,7 @@
       "rank": "",
       "liked": false,
       "watching": false,
+      "coming": false,
       "whenKey": 99999999,
       "whenGroup": "No date yet"
      },
@@ -1766,6 +1977,7 @@
       "rank": "",
       "liked": false,
       "watching": false,
+      "coming": false,
       "whenKey": 99999999,
       "whenGroup": ""
      },
@@ -1786,6 +1998,7 @@
       "rank": "",
       "liked": false,
       "watching": false,
+      "coming": false,
       "whenKey": 99999999,
       "whenGroup": "No date yet"
      },
@@ -1806,6 +2019,7 @@
       "rank": "",
       "liked": false,
       "watching": false,
+      "coming": false,
       "whenKey": 99999999,
       "whenGroup": "No date yet"
      },
@@ -1826,6 +2040,7 @@
       "rank": "",
       "liked": false,
       "watching": false,
+      "coming": false,
       "whenKey": 99999999,
       "whenGroup": "No date yet"
      },
@@ -1846,6 +2061,7 @@
       "rank": "",
       "liked": false,
       "watching": false,
+      "coming": false,
       "whenKey": 99999999,
       "whenGroup": "No date yet"
      },
@@ -1866,6 +2082,7 @@
       "rank": "",
       "liked": false,
       "watching": false,
+      "coming": false,
       "whenKey": 99999999,
       "whenGroup": "No date yet"
      },
@@ -1886,6 +2103,7 @@
       "rank": "",
       "liked": false,
       "watching": false,
+      "coming": false,
       "whenKey": 99999999,
       "whenGroup": "No date yet"
      },
@@ -1906,6 +2124,7 @@
       "rank": "",
       "liked": false,
       "watching": false,
+      "coming": false,
       "whenKey": 99999999,
       "whenGroup": "No date yet"
      },
@@ -1926,6 +2145,7 @@
       "rank": "",
       "liked": false,
       "watching": false,
+      "coming": false,
       "whenKey": 99999999,
       "whenGroup": "No date yet"
      },
@@ -1946,6 +2166,7 @@
       "rank": "",
       "liked": false,
       "watching": false,
+      "coming": false,
       "whenKey": 99999999,
       "whenGroup": "No date yet"
      },
@@ -1966,6 +2187,7 @@
       "rank": "",
       "liked": false,
       "watching": false,
+      "coming": false,
       "whenKey": 99999999,
       "whenGroup": "No date yet"
      },
@@ -1986,6 +2208,7 @@
       "rank": "",
       "liked": false,
       "watching": false,
+      "coming": false,
       "whenKey": 99999999,
       "whenGroup": "No date yet"
      },
@@ -2006,6 +2229,7 @@
       "rank": "",
       "liked": false,
       "watching": false,
+      "coming": false,
       "whenKey": 99999999,
       "whenGroup": ""
      }
@@ -2034,6 +2258,7 @@
       "rank": "1",
       "liked": false,
       "watching": false,
+      "coming": false,
       "whenKey": 99999999,
       "whenGroup": "No date yet"
      },
@@ -2054,6 +2279,7 @@
       "rank": "2",
       "liked": false,
       "watching": false,
+      "coming": false,
       "whenKey": 99999999,
       "whenGroup": "No date yet"
      },
@@ -2074,6 +2300,7 @@
       "rank": "3",
       "liked": false,
       "watching": false,
+      "coming": false,
       "whenKey": 99999999,
       "whenGroup": "No date yet"
      },
@@ -2094,6 +2321,7 @@
       "rank": "4",
       "liked": false,
       "watching": false,
+      "coming": false,
       "whenKey": 99999999,
       "whenGroup": "No date yet"
      },
@@ -2114,6 +2342,7 @@
       "rank": "5",
       "liked": false,
       "watching": false,
+      "coming": false,
       "whenKey": 99999999,
       "whenGroup": "No date yet"
      },
@@ -2134,6 +2363,7 @@
       "rank": "6",
       "liked": false,
       "watching": false,
+      "coming": false,
       "whenKey": 99999999,
       "whenGroup": "No date yet"
      },
@@ -2154,6 +2384,7 @@
       "rank": "7",
       "liked": false,
       "watching": false,
+      "coming": false,
       "whenKey": 99999999,
       "whenGroup": "No date yet"
      },
@@ -2174,6 +2405,7 @@
       "rank": "8",
       "liked": false,
       "watching": false,
+      "coming": false,
       "whenKey": 99999999,
       "whenGroup": "No date yet"
      },
@@ -2194,6 +2426,7 @@
       "rank": "9",
       "liked": false,
       "watching": false,
+      "coming": false,
       "whenKey": 99999999,
       "whenGroup": "No date yet"
      },
@@ -2214,6 +2447,7 @@
       "rank": "10",
       "liked": false,
       "watching": false,
+      "coming": false,
       "whenKey": 99999999,
       "whenGroup": ""
      },
@@ -2234,6 +2468,7 @@
       "rank": "11",
       "liked": false,
       "watching": false,
+      "coming": false,
       "whenKey": 99999999,
       "whenGroup": "No date yet"
      },
@@ -2254,6 +2489,7 @@
       "rank": "12",
       "liked": false,
       "watching": false,
+      "coming": false,
       "whenKey": 99999999,
       "whenGroup": ""
      }
@@ -2280,6 +2516,7 @@
       "rank": "1",
       "liked": false,
       "watching": false,
+      "coming": false,
       "whenKey": 99999999,
       "whenGroup": ""
      },
@@ -2300,6 +2537,7 @@
       "rank": "2",
       "liked": false,
       "watching": false,
+      "coming": false,
       "whenKey": 99999999,
       "whenGroup": "No date yet"
      },
@@ -2320,6 +2558,7 @@
       "rank": "3",
       "liked": false,
       "watching": false,
+      "coming": false,
       "whenKey": 99999999,
       "whenGroup": ""
      },
@@ -2340,6 +2579,7 @@
       "rank": "4",
       "liked": false,
       "watching": false,
+      "coming": false,
       "whenKey": 99999999,
       "whenGroup": ""
      },
@@ -2360,6 +2600,7 @@
       "rank": "5",
       "liked": false,
       "watching": false,
+      "coming": false,
       "whenKey": 99999999,
       "whenGroup": "No date yet"
      },
@@ -2380,6 +2621,7 @@
       "rank": "6",
       "liked": false,
       "watching": false,
+      "coming": false,
       "whenKey": 99999999,
       "whenGroup": ""
      },
@@ -2400,6 +2642,7 @@
       "rank": "7",
       "liked": false,
       "watching": false,
+      "coming": false,
       "whenKey": 99999999,
       "whenGroup": "No date yet"
      },
@@ -2420,6 +2663,7 @@
       "rank": "8",
       "liked": false,
       "watching": false,
+      "coming": false,
       "whenKey": 99999999,
       "whenGroup": ""
      }
@@ -2446,6 +2690,7 @@
       "rank": "",
       "liked": false,
       "watching": false,
+      "coming": true,
       "whenKey": 20261125,
       "whenGroup": "December"
      },
@@ -2466,6 +2711,7 @@
       "rank": "1",
       "liked": false,
       "watching": false,
+      "coming": true,
       "whenKey": 20270032,
       "whenGroup": "January 2027"
      },
@@ -2486,6 +2732,7 @@
       "rank": "2",
       "liked": false,
       "watching": false,
+      "coming": false,
       "whenKey": 99999999,
       "whenGroup": ""
      },
@@ -2506,6 +2753,7 @@
       "rank": "3",
       "liked": false,
       "watching": false,
+      "coming": false,
       "whenKey": 99999999,
       "whenGroup": ""
      },
@@ -2526,6 +2774,7 @@
       "rank": "4",
       "liked": false,
       "watching": false,
+      "coming": false,
       "whenKey": 99999999,
       "whenGroup": "No date yet"
      },
@@ -2546,6 +2795,7 @@
       "rank": "5",
       "liked": false,
       "watching": false,
+      "coming": true,
       "whenKey": 20271132,
       "whenGroup": "Sometime in 2027"
      },
@@ -2566,6 +2816,7 @@
       "rank": "6",
       "liked": false,
       "watching": false,
+      "coming": false,
       "whenKey": 99999999,
       "whenGroup": ""
      },
@@ -2586,6 +2837,7 @@
       "rank": "7",
       "liked": false,
       "watching": false,
+      "coming": false,
       "whenKey": 99999999,
       "whenGroup": ""
      },
@@ -2606,6 +2858,7 @@
       "rank": "8",
       "liked": false,
       "watching": false,
+      "coming": false,
       "whenKey": 99999999,
       "whenGroup": "No date yet"
      },
@@ -2626,6 +2879,7 @@
       "rank": "9",
       "liked": false,
       "watching": false,
+      "coming": false,
       "whenKey": 99999999,
       "whenGroup": "No date yet"
      },
@@ -2646,6 +2900,7 @@
       "rank": "10",
       "liked": false,
       "watching": false,
+      "coming": false,
       "whenKey": 99999999,
       "whenGroup": "No date yet"
      },
@@ -2666,6 +2921,7 @@
       "rank": "11",
       "liked": false,
       "watching": false,
+      "coming": true,
       "whenKey": 20261107,
       "whenGroup": "December"
      },
@@ -2686,6 +2942,7 @@
       "rank": "12",
       "liked": false,
       "watching": false,
+      "coming": false,
       "whenKey": 99999999,
       "whenGroup": ""
      },
@@ -2706,6 +2963,7 @@
       "rank": "13",
       "liked": false,
       "watching": false,
+      "coming": false,
       "whenKey": 99999999,
       "whenGroup": "No date yet"
      },
@@ -2726,6 +2984,7 @@
       "rank": "14",
       "liked": false,
       "watching": false,
+      "coming": false,
       "whenKey": 99999999,
       "whenGroup": "No date yet"
      },
@@ -2746,6 +3005,7 @@
       "rank": "15",
       "liked": false,
       "watching": false,
+      "coming": false,
       "whenKey": 99999999,
       "whenGroup": "No date yet"
      }
@@ -2772,6 +3032,7 @@
       "rank": "1",
       "liked": false,
       "watching": false,
+      "coming": false,
       "whenKey": 99999999,
       "whenGroup": "No date yet"
      },
@@ -2792,6 +3053,7 @@
       "rank": "2",
       "liked": false,
       "watching": false,
+      "coming": false,
       "whenKey": 99999999,
       "whenGroup": ""
      },
@@ -2812,6 +3074,7 @@
       "rank": "3",
       "liked": false,
       "watching": false,
+      "coming": false,
       "whenKey": 99999999,
       "whenGroup": ""
      },
@@ -2832,6 +3095,7 @@
       "rank": "4",
       "liked": false,
       "watching": false,
+      "coming": false,
       "whenKey": 99999999,
       "whenGroup": ""
      },
@@ -2852,6 +3116,7 @@
       "rank": "5",
       "liked": false,
       "watching": false,
+      "coming": false,
       "whenKey": 99999999,
       "whenGroup": "No date yet"
      },
@@ -2872,6 +3137,7 @@
       "rank": "6",
       "liked": false,
       "watching": false,
+      "coming": false,
       "whenKey": 99999999,
       "whenGroup": ""
      },
@@ -2892,6 +3158,7 @@
       "rank": "7",
       "liked": false,
       "watching": false,
+      "coming": false,
       "whenKey": 99999999,
       "whenGroup": "No date yet"
      },
@@ -2912,6 +3179,7 @@
       "rank": "8",
       "liked": false,
       "watching": false,
+      "coming": false,
       "whenKey": 99999999,
       "whenGroup": "No date yet"
      },
@@ -2932,6 +3200,7 @@
       "rank": "9",
       "liked": false,
       "watching": false,
+      "coming": true,
       "whenKey": 20261108,
       "whenGroup": "December"
      },
@@ -2952,6 +3221,7 @@
       "rank": "10",
       "liked": false,
       "watching": false,
+      "coming": false,
       "whenKey": 99999999,
       "whenGroup": "No date yet"
      },
@@ -2972,6 +3242,7 @@
       "rank": "11",
       "liked": false,
       "watching": false,
+      "coming": false,
       "whenKey": 99999999,
       "whenGroup": ""
      },
@@ -2992,6 +3263,7 @@
       "rank": "12",
       "liked": false,
       "watching": false,
+      "coming": false,
       "whenKey": 99999999,
       "whenGroup": "No date yet"
      },
@@ -3012,6 +3284,7 @@
       "rank": "13",
       "liked": false,
       "watching": false,
+      "coming": false,
       "whenKey": 99999999,
       "whenGroup": "No date yet"
      },
@@ -3032,6 +3305,7 @@
       "rank": "14",
       "liked": false,
       "watching": false,
+      "coming": false,
       "whenKey": 99999999,
       "whenGroup": ""
      }
@@ -3058,6 +3332,7 @@
       "rank": "",
       "liked": false,
       "watching": false,
+      "coming": false,
       "whenKey": 99999999,
       "whenGroup": ""
      },
@@ -3078,6 +3353,7 @@
       "rank": "",
       "liked": false,
       "watching": false,
+      "coming": true,
       "whenKey": 20261117,
       "whenGroup": "December"
      },
@@ -3098,6 +3374,7 @@
       "rank": "1",
       "liked": false,
       "watching": false,
+      "coming": false,
       "whenKey": 99999999,
       "whenGroup": ""
      },
@@ -3118,6 +3395,7 @@
       "rank": "2",
       "liked": false,
       "watching": false,
+      "coming": false,
       "whenKey": 99999999,
       "whenGroup": ""
      },
@@ -3138,6 +3416,7 @@
       "rank": "3",
       "liked": false,
       "watching": false,
+      "coming": false,
       "whenKey": 99999999,
       "whenGroup": "No date yet"
      },
@@ -3158,6 +3437,7 @@
       "rank": "4",
       "liked": false,
       "watching": false,
+      "coming": false,
       "whenKey": 99999999,
       "whenGroup": ""
      },
@@ -3178,6 +3458,7 @@
       "rank": "5",
       "liked": false,
       "watching": false,
+      "coming": false,
       "whenKey": 99999999,
       "whenGroup": ""
      },
@@ -3198,6 +3479,7 @@
       "rank": "6",
       "liked": false,
       "watching": false,
+      "coming": false,
       "whenKey": 99999999,
       "whenGroup": "No date yet"
      },
@@ -3218,6 +3500,7 @@
       "rank": "7",
       "liked": false,
       "watching": false,
+      "coming": false,
       "whenKey": 99999999,
       "whenGroup": ""
      },
@@ -3238,6 +3521,7 @@
       "rank": "8",
       "liked": false,
       "watching": false,
+      "coming": false,
       "whenKey": 99999999,
       "whenGroup": ""
      },
@@ -3258,6 +3542,7 @@
       "rank": "9",
       "liked": false,
       "watching": false,
+      "coming": false,
       "whenKey": 99999999,
       "whenGroup": "No date yet"
      },
@@ -3278,6 +3563,7 @@
       "rank": "10",
       "liked": false,
       "watching": false,
+      "coming": false,
       "whenKey": 99999999,
       "whenGroup": ""
      },
@@ -3298,6 +3584,7 @@
       "rank": "11",
       "liked": false,
       "watching": false,
+      "coming": false,
       "whenKey": 99999999,
       "whenGroup": "No date yet"
      },
@@ -3318,6 +3605,7 @@
       "rank": "12",
       "liked": false,
       "watching": false,
+      "coming": false,
       "whenKey": 99999999,
       "whenGroup": "No date yet"
      },
@@ -3338,6 +3626,7 @@
       "rank": "13",
       "liked": false,
       "watching": false,
+      "coming": false,
       "whenKey": 99999999,
       "whenGroup": "No date yet"
      },
@@ -3358,6 +3647,7 @@
       "rank": "14",
       "liked": false,
       "watching": false,
+      "coming": false,
       "whenKey": 99999999,
       "whenGroup": "No date yet"
      }
@@ -3384,6 +3674,7 @@
       "rank": "",
       "liked": false,
       "watching": false,
+      "coming": true,
       "whenKey": 20261118,
       "whenGroup": "December"
      },
@@ -3404,6 +3695,7 @@
       "rank": "1",
       "liked": false,
       "watching": false,
+      "coming": false,
       "whenKey": 99999999,
       "whenGroup": "No date yet"
      },
@@ -3424,6 +3716,7 @@
       "rank": "2",
       "liked": false,
       "watching": false,
+      "coming": false,
       "whenKey": 99999999,
       "whenGroup": ""
      },
@@ -3444,6 +3737,7 @@
       "rank": "3",
       "liked": false,
       "watching": false,
+      "coming": false,
       "whenKey": 99999999,
       "whenGroup": "No date yet"
      },
@@ -3464,6 +3758,7 @@
       "rank": "4",
       "liked": false,
       "watching": false,
+      "coming": false,
       "whenKey": 99999999,
       "whenGroup": ""
      },
@@ -3484,6 +3779,7 @@
       "rank": "5",
       "liked": false,
       "watching": false,
+      "coming": false,
       "whenKey": 99999999,
       "whenGroup": "No date yet"
      },
@@ -3504,6 +3800,7 @@
       "rank": "6",
       "liked": false,
       "watching": false,
+      "coming": false,
       "whenKey": 99999999,
       "whenGroup": "No date yet"
      },
@@ -3524,6 +3821,7 @@
       "rank": "7",
       "liked": false,
       "watching": false,
+      "coming": false,
       "whenKey": 99999999,
       "whenGroup": "No date yet"
      },
@@ -3544,6 +3842,7 @@
       "rank": "8",
       "liked": false,
       "watching": false,
+      "coming": false,
       "whenKey": 99999999,
       "whenGroup": "No date yet"
      },
@@ -3564,6 +3863,7 @@
       "rank": "9",
       "liked": false,
       "watching": false,
+      "coming": false,
       "whenKey": 99999999,
       "whenGroup": "No date yet"
      },
@@ -3584,6 +3884,7 @@
       "rank": "10",
       "liked": false,
       "watching": false,
+      "coming": false,
       "whenKey": 99999999,
       "whenGroup": ""
      },
@@ -3604,6 +3905,7 @@
       "rank": "11",
       "liked": false,
       "watching": false,
+      "coming": false,
       "whenKey": 99999999,
       "whenGroup": "No date yet"
      }
@@ -3630,6 +3932,7 @@
       "rank": "1",
       "liked": false,
       "watching": false,
+      "coming": false,
       "whenKey": 99999999,
       "whenGroup": ""
      },
@@ -3650,6 +3953,7 @@
       "rank": "2",
       "liked": false,
       "watching": false,
+      "coming": false,
       "whenKey": 99999999,
       "whenGroup": ""
      },
@@ -3670,6 +3974,7 @@
       "rank": "3",
       "liked": false,
       "watching": false,
+      "coming": false,
       "whenKey": 99999999,
       "whenGroup": ""
      },
@@ -3690,6 +3995,7 @@
       "rank": "4",
       "liked": false,
       "watching": false,
+      "coming": false,
       "whenKey": 99999999,
       "whenGroup": ""
      },
@@ -3710,6 +4016,7 @@
       "rank": "5",
       "liked": false,
       "watching": false,
+      "coming": true,
       "whenKey": 20270014,
       "whenGroup": "January 2027"
      },
@@ -3730,6 +4037,7 @@
       "rank": "6",
       "liked": false,
       "watching": false,
+      "coming": false,
       "whenKey": 99999999,
       "whenGroup": ""
      },
@@ -3750,6 +4058,7 @@
       "rank": "7",
       "liked": false,
       "watching": false,
+      "coming": false,
       "whenKey": 99999999,
       "whenGroup": ""
      },
@@ -3770,6 +4079,7 @@
       "rank": "8",
       "liked": false,
       "watching": false,
+      "coming": false,
       "whenKey": 99999999,
       "whenGroup": "No date yet"
      },
@@ -3790,6 +4100,7 @@
       "rank": "9",
       "liked": false,
       "watching": false,
+      "coming": false,
       "whenKey": 99999999,
       "whenGroup": "No date yet"
      }
@@ -3816,6 +4127,7 @@
       "rank": "1",
       "liked": false,
       "watching": false,
+      "coming": false,
       "whenKey": 99999999,
       "whenGroup": ""
      },
@@ -3836,6 +4148,7 @@
       "rank": "2",
       "liked": false,
       "watching": false,
+      "coming": false,
       "whenKey": 99999999,
       "whenGroup": ""
      },
@@ -3856,6 +4169,7 @@
       "rank": "3",
       "liked": false,
       "watching": false,
+      "coming": false,
       "whenKey": 99999999,
       "whenGroup": "No date yet"
      },
@@ -3876,6 +4190,7 @@
       "rank": "4",
       "liked": false,
       "watching": false,
+      "coming": false,
       "whenKey": 99999999,
       "whenGroup": "No date yet"
      },
@@ -3896,6 +4211,7 @@
       "rank": "5",
       "liked": false,
       "watching": false,
+      "coming": false,
       "whenKey": 99999999,
       "whenGroup": "No date yet"
      },
@@ -3916,6 +4232,7 @@
       "rank": "6",
       "liked": false,
       "watching": false,
+      "coming": false,
       "whenKey": 99999999,
       "whenGroup": ""
      },
@@ -3936,6 +4253,7 @@
       "rank": "7",
       "liked": false,
       "watching": false,
+      "coming": false,
       "whenKey": 99999999,
       "whenGroup": ""
      },
@@ -3956,6 +4274,7 @@
       "rank": "8",
       "liked": false,
       "watching": false,
+      "coming": false,
       "whenKey": 99999999,
       "whenGroup": "No date yet"
      },
@@ -3976,6 +4295,7 @@
       "rank": "9",
       "liked": false,
       "watching": false,
+      "coming": false,
       "whenKey": 99999999,
       "whenGroup": ""
      },
@@ -3996,6 +4316,7 @@
       "rank": "10",
       "liked": false,
       "watching": false,
+      "coming": false,
       "whenKey": 99999999,
       "whenGroup": "No date yet"
      },
@@ -4016,6 +4337,7 @@
       "rank": "11",
       "liked": false,
       "watching": false,
+      "coming": false,
       "whenKey": 99999999,
       "whenGroup": "No date yet"
      },
@@ -4036,6 +4358,7 @@
       "rank": "12",
       "liked": false,
       "watching": false,
+      "coming": false,
       "whenKey": 99999999,
       "whenGroup": "No date yet"
      },
@@ -4056,6 +4379,7 @@
       "rank": "13",
       "liked": false,
       "watching": false,
+      "coming": false,
       "whenKey": 99999999,
       "whenGroup": ""
      }

@@ -64,13 +64,18 @@ for (const sh of shows) {
   sh.when = wn;
 }
 
+// Not out yet: a brand-new show (no score) that hasn't premiered. Nothing to watch until it does.
+const notOut = s => (s.status === 'soon' || s.status === 'wait') && s.s == null;
+// Coming up: has a confirmed premiere/return soon, or a date we could read.
+const isComing = s => (s.status === 'soon' || s.status === 'wait') && (s.status === 'soon' || !!s.when);
+
 const hex = c => { let h = String(c || '#888888').replace('#', ''); if (h.length === 3) h = h.split('').map(x => x + x).join(''); return /^[0-9a-fA-F]{6}$/.test(h) ? '0x' + h.toUpperCase() + 'FF' : '0x888888FF'; };
 const okKid = s => showKids || !s.kid;
 const item = (s, rank) => ({
   id: s.id, t: s.t, appName: s.appName, color: hex(s.color), channelId: CH[s.app] || '', contentId: links[s.id] || '', mediaType: 'series',
   note: s.note || '', genre: s.g || '', status: s.status, statusText: (s.status === 'soon' || s.status === 'wait') && s.when ? whenLabel(s.when) : ST[s.status], score: s.s == null ? '' : String(s.s),
   blurb: s.blurb || '', rank: rank ? String(rank) : '', liked: r[s.id] === 1, watching: !!w[s.id],
-  whenKey: s.when ? s.when.key : 99999999, whenGroup: (s.status === 'soon' || s.status === 'wait') ? whenGroup(s.when) : ''
+  coming: isComing(s), whenKey: s.when ? s.when.key : 99999999, whenGroup: (s.status === 'soon' || s.status === 'wait') ? whenGroup(s.when) : ''
 });
 const byScore = (a, b) => (b.s ?? 101) - (a.s ?? 101);
 
@@ -86,18 +91,22 @@ const add = (key, title, list) => { if (list.length) sections.push({ key, title,
 add('now', 'New episodes', mine.filter(s => s.status === 'now').sort(byScore));
 add('done', 'Ready to binge', mine.filter(s => s.status === 'done').sort(byScore));
 
-// Upcoming: your Watching shows that aren't out yet, by release date, grouped by month.
+// Upcoming: your Watching shows that aren't out yet, plus every show with a premiere or return coming up,
+// by release date, grouped by month.
 const byWhen = (a, b) => (a.when ? a.when.key : 1e9) - (b.when ? b.when.key : 1e9) || (a.status === 'soon' ? 0 : 1) - (b.status === 'soon' ? 0 : 1) || byScore(a, b);
+const upList = shows.filter(s => (s.status === 'soon' || s.status === 'wait') && (
+  (w[s.id] && (s.custom || (okKid(s) && r[s.id] !== -1))) ||
+  (!w[s.id] && !s.custom && okKid(s) && r[s.id] !== -1 && isComing(s))));
 const upcoming = [];
-for (const s of mine.filter(s => s.status === 'soon' || s.status === 'wait').sort(byWhen)) {
+for (const s of upList.sort(byWhen)) {
   const g = whenGroup(s.when);
   let sec = upcoming[upcoming.length - 1];
   if (!sec || sec.title !== g) { sec = { key: 'up-' + slug(g), title: g, items: [] }; upcoming.push(sec); }
   sec.items.push(item(s));
 }
 
-// Discover: everything that clears the bar and isn't on your list. New and airing first, then highest rated.
-const discover = shows.filter(s => !s.custom && qualifies(s) && !w[s.id] && vis(s))
+// Discover: everything you can start right now that clears the bar and isn't on your list. New and airing first, then highest rated.
+const discover = shows.filter(s => !s.custom && qualifies(s) && !w[s.id] && vis(s) && !notOut(s))
   .sort((a, b) => fresh(a) - fresh(b) || (a.s == null ? -1 : 0) - (b.s == null ? -1 : 0) || (b.s ?? 0) - (a.s ?? 0));
 
 // By app: each app's shows that clear the bar, best first, ranked.

@@ -49,6 +49,7 @@ sub onContent()
     parts = [c.appName]
     if c.note <> "" then parts.Push(c.note)
     if c.genre <> "" then parts.Push(c.genre)
+    if c.onList = true then parts.Push("On your list")
     if c.liked = true then parts.Push("Liked")
     if c.rank <> "" then m.rank.text = "#" + c.rank else m.rank.text = ""
     m.meta.text = parts.Join("   ·   ")
