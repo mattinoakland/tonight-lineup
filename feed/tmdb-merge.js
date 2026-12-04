@@ -5,6 +5,11 @@
 // Existing shows keep their title, score and blurb; their status and note are updated from TMDB's episode dates.
 // New shows are added with TMDB's score (when it has enough votes) and overview. Nothing is removed.
 const fs = require('fs');
+// Node's fetch ignores HTTPS_PROXY unless NODE_USE_ENV_PROXY is set; cloud sessions need the proxy. Re-run with it.
+if ((process.env.HTTPS_PROXY || process.env.https_proxy) && !process.env.NODE_USE_ENV_PROXY) {
+  const r = require('child_process').spawnSync(process.execPath, process.argv.slice(1), { stdio: 'inherit', env: { ...process.env, NODE_USE_ENV_PROXY: '1', NODE_NO_WARNINGS: '1' } });
+  process.exit(r.status == null ? 1 : r.status);
+}
 const [catPath, statePath] = process.argv.slice(2);
 const cat = JSON.parse(fs.readFileSync(catPath, 'utf8'));
 const st = statePath ? (JSON.parse(fs.readFileSync(statePath, 'utf8') || '{}') || {}) : {};
