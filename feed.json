@@ -1,6 +1,6 @@
 {
  "updated": "Thu 4:21 PM",
- "generatedAt": "2026-12-04T00:57:08.082Z",
+ "generatedAt": "2026-12-04T01:17:39.107Z",
  "sections": [
   {
    "key": "discover",
@@ -24,7 +24,7 @@
      "appName": "Netflix",
      "color": "0xE50914FF",
      "channelId": "12",
-     "contentId": "",
+     "contentId": "81737965",
      "mediaType": "series",
      "note": "All 6 eps out Dec 3",
      "genre": "Period drama",
@@ -37,7 +37,7 @@
      "appName": "Netflix",
      "color": "0xE50914FF",
      "channelId": "12",
-     "contentId": "",
+     "contentId": "81594947",
      "mediaType": "series",
      "note": "Premieres Dec 17, 8 eps",
      "genre": "Drama",
@@ -180,7 +180,7 @@
      "appName": "Netflix",
      "color": "0xE50914FF",
      "channelId": "12",
-     "contentId": "",
+     "contentId": "81435684",
      "mediaType": "series",
      "note": "Complete, 2 seasons",
      "genre": "Animated fantasy",
