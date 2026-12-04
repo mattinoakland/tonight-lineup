@@ -79,7 +79,7 @@ const item = (s, rank) => ({
 });
 const byScore = (a, b) => (b.s ?? 101) - (a.s ?? 101);
 
-const BAR = 80;
+const BAR = 75;   // TMDB scores run a little lower than the critic blend
 const qualifies = s => s.s == null || s.s >= BAR;
 const vis = s => okKid(s) && r[s.id] !== -1 && !seen[s.id];
 const fresh = s => (s.status === 'now' || s.status === 'soon') ? 0 : 1;

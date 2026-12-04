@@ -3,3 +3,4 @@
 .DS_Store
 screenshot*.jpg
 roku/secrets.json
+feed/.tmdb-token
