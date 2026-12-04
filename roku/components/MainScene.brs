@@ -167,6 +167,7 @@ sub addMark(id as string, act as string)
 end sub
 
 sub sendPending()
+    print "[inbox] pending marks: "; FormatJson(m.marks)
     if m.sending then
         m.sendAgain = true
         return
@@ -194,7 +195,9 @@ sub onSent()
         end if
     end for
     saveMarks()
-    if m.inbox.error = "notoken" and not m.warnedNoToken then
+    if Left(m.inbox.error, 4) = "http" then
+        showToast("Couldn't sync to your phone (" + m.inbox.error + "). Will retry.")
+    else if m.inbox.error = "notoken" and not m.warnedNoToken then
         m.warnedNoToken = true
         showToast("Saved on this TV. Phone sync isn't set up yet.")
     end if

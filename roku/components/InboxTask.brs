@@ -38,10 +38,21 @@ sub send()
         port = CreateObject("roMessagePort")
         ut.SetMessagePort(port)
         code = 0
+        reason = ""
         if ut.AsyncPostFromString(req) then
             msg = wait(15000, port)
-            if msg <> invalid then code = msg.GetResponseCode() else ut.AsyncCancel()
+            if msg <> invalid then
+                code = msg.GetResponseCode()
+                reason = msg.GetFailureReason()
+                if code < 200 or code >= 300 then reason = reason + " " + Left(msg.GetString(), 300)
+            else
+                ut.AsyncCancel()
+                reason = "timed out"
+            end if
+        else
+            reason = "could not start request"
         end if
+        print "[inbox] PUT inbox/"; name; " -> "; code; " "; reason
         ' 201 created; 422 means that exact file already exists, so it was sent before.
         if code = 201 or code = 200 or code = 422 then
             sent.Push(mk.id + "|" + mk.at.ToStr())
