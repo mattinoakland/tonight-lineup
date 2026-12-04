@@ -74,9 +74,22 @@ const okKid = s => showKids || !s.kid;
 // Reality and anime are hidden unless the show is already on one of your lists.
 const HIDE_GENRE = /reality|anime/i;
 const okGenre = s => !HIDE_GENRE.test(s.g || '') || !!(w[s.id] || seen[s.id] || r[s.id]);
+// The TV shows dates in plain words ("this Friday", "yesterday"), worked out on the TV against its own clock.
+// So day-exact dates in notes go out as {YYYY-MM-DD} tokens; the TV swaps in the words.
+const pad = n => String(n).padStart(2, '0');
+const tokOf = (y, m, d) => '{' + y + '-' + pad(m + 1) + '-' + pad(d) + '}';
+function tokenize(note) {
+  const mon = '(jan|feb|mar|apr|may|jun|jul|aug|sep|sept|oct|nov|dec)[a-z]*\\.?';
+  let t = String(note || '').replace(new RegExp('\\b' + mon + '\\s+(\\d{1,2})(?:st|nd|rd|th)?\\b(?:,?\\s+(\\d{4}))?', 'gi'),
+    (all, mo, d, y) => { const m = mIndex(mo); return tokOf(y ? +y : inferYear(m), m, +d); });
+  t = t.replace(/\b(today|tonight|tomorrow|yesterday)\s*\((\{[\d-]+\})\)/gi, '$2');   // "out today (Dec 4)"
+  t = t.replace(/;\s*next (\{[\d-]+\})/g, '; new episode $1');                          // "next next Friday" reads badly
+  return t;
+}
 const item = (s, rank) => ({
   id: s.id, t: s.t, appName: s.appName, color: hex(s.color), channelId: CH[s.app] || '', contentId: links[s.id] || '', mediaType: 'series',
   note: s.note || '', genre: s.g || '', status: s.status, statusText: (s.status === 'soon' || s.status === 'wait') && s.when ? whenLabel(s.when) : ST[s.status], score: s.s == null ? '' : String(s.s),
+  noteT: tokenize(s.note), statusT: (s.status === 'soon' || s.status === 'wait') && s.when && s.when.prec === 'day' ? tokOf(s.when.y, s.when.m, s.when.d) : '',
   blurb: s.blurb || '', rank: rank ? String(rank) : '', liked: r[s.id] === 1, watching: !!w[s.id],
   coming: isComing(s), whenKey: s.when ? s.when.key : 99999999, whenGroup: (s.status === 'soon' || s.status === 'wait') ? whenGroup(s.when) : ''
 });

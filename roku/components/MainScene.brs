@@ -12,7 +12,15 @@ sub init()
     m.tabLine = m.top.findNode("tabLine")
     m.tabs = [m.top.findNode("tab0"), m.top.findNode("tab1"), m.top.findNode("tab2"), m.top.findNode("tab3")]
     m.top.findNode("heading").font = mkFont("font:BoldSystemFontFile", 60)
-    m.top.findNode("hint").font = mkFont("font:SystemFontFile", 26)
+    m.clock = m.top.findNode("clock")
+    m.clock.font = mkFont("font:SystemFontFile", 36)
+    m.dayNum = -1
+    m.clockTimer = CreateObject("roSGNode", "Timer")
+    m.clockTimer.repeat = true
+    m.clockTimer.duration = 20
+    m.clockTimer.observeField("fire", "onClock")
+    m.clockTimer.control = "start"
+    onClock()
     for each t in m.tabs
         t.font = mkFont("font:BoldSystemFontFile", 40)
     end for
@@ -54,6 +62,99 @@ sub init()
     updateTabs()
     loadFeed()
 end sub
+
+' Today's date and time in the corner. When the day rolls over, redraw so "tomorrow" becomes "today".
+sub onClock()
+    now = CreateObject("roDateTime")
+    now.ToLocalTime()
+    h = now.GetHours()
+    ampm = "AM"
+    if h >= 12 then ampm = "PM"
+    h12 = h mod 12
+    if h12 = 0 then h12 = 12
+    mi = now.GetMinutes()
+    mm = mi.ToStr()
+    if mi < 10 then mm = "0" + mm
+    m.clock.text = now.GetWeekday() + ", " + monthName(now.GetMonth()) + " " + now.GetDayOfMonth().ToStr() + "   " + h12.ToStr() + ":" + mm + " " + ampm
+    d = todayNum()
+    if m.dayNum >= 0 and d <> m.dayNum and m.data <> invalid then
+        m.keepIndex = m.list.itemFocused
+        render()
+    end if
+    m.dayNum = d
+end sub
+
+function monthName(mo as integer) as string
+    names = ["January", "February", "March", "April", "May", "June", "July", "August", "September", "October", "November", "December"]
+    return names[mo - 1]
+end function
+
+' Days since 1970 for a YYYY-MM-DD date (calendar day, no time zone shifts).
+function dayNumOf(iso as string) as integer
+    dt = CreateObject("roDateTime")
+    dt.FromISO8601String(iso + "T00:00:00Z")
+    return Int(dt.AsSeconds() / 86400)
+end function
+
+function todayNum() as integer
+    now = CreateObject("roDateTime")
+    now.ToLocalTime()
+    mo = now.GetMonth()
+    d = now.GetDayOfMonth()
+    iso = now.GetYear().ToStr() + "-"
+    if mo < 10 then iso = iso + "0"
+    iso = iso + mo.ToStr() + "-"
+    if d < 10 then iso = iso + "0"
+    return dayNumOf(iso + d.ToStr())
+end function
+
+' A date in plain words, relative to today: today, tomorrow, this Friday, next Tuesday, in 3 weeks, last week...
+function relDay(iso as string) as string
+    diff = dayNumOf(iso) - todayNum()
+    dt = CreateObject("roDateTime")
+    dt.FromISO8601String(iso + "T12:00:00Z")
+    wd = dt.GetWeekday()
+    if diff = 0 then return "today"
+    if diff = 1 then return "tomorrow"
+    if diff = -1 then return "yesterday"
+    if diff >= 2 and diff <= 6 then return "this " + wd
+    if diff >= 7 and diff <= 13 then return "next " + wd
+    if diff >= 14 and diff <= 48 then return "in " + Int((diff + 3) / 7).ToStr() + " weeks"
+    if diff > 48 then return "in " + monthName(dt.GetMonth())
+    if diff <= -2 and diff >= -6 then return wd
+    if diff <= -7 and diff >= -13 then return "last week"
+    return Int((-diff + 3) / 7).ToStr() + " weeks ago"
+end function
+
+' Swaps each {YYYY-MM-DD} in a feed note for plain words.
+function plainDates(t as string) as string
+    out = ""
+    i = 1
+    while true
+        a = Instr(i, t, "{")
+        if a = 0 then exit while
+        b = Instr(a, t, "}")
+        if b = 0 or b - a <> 11 then exit while
+        out = out + Mid(t, i, a - i) + relDay(Mid(t, a + 1, 10))
+        i = b + 1
+    end while
+    return out + Mid(t, i)
+end function
+
+function noteOf(it as object) as string
+    if str0(it.noteT) <> "" then return plainDates(str0(it.noteT))
+    return str0(it.note)
+end function
+
+function statusOf(it as object) as string
+    if str0(it.statusT) <> "" then return capFirst(plainDates(str0(it.statusT)))
+    return str0(it.statusText)
+end function
+
+function capFirst(t as string) as string
+    if t = "" then return t
+    return UCase(Left(t, 1)) + Mid(t, 2)
+end function
 
 function mkFont(uri as string, size as integer) as object
     f = CreateObject("roSGNode", "Font")
@@ -350,8 +451,8 @@ sub render()
                 n.addFields({
                     isHeader: false, showId: str0(it.id),
                     appName: str0(it.appName), appColor: str0(it.color), channelId: str0(it.channelId),
-                    contentId: str0(it.contentId), mediaType: str0(it.mediaType), note: str0(it.note),
-                    genre: str0(it.genre), status: str0(it.status), statusText: str0(it.statusText), score: str0(it.score),
+                    contentId: str0(it.contentId), mediaType: str0(it.mediaType), note: noteOf(it),
+                    genre: str0(it.genre), status: str0(it.status), statusText: statusOf(it), score: str0(it.score),
                     blurb: str0(it.blurb), rank: str0(it.rank), liked: bool0(it.liked), watching: w,
                     btnText: btn, btnFocus: false, onList: (w and (m.view = 2 or m.view = 3))
                 })

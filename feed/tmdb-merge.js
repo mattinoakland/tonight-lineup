@@ -70,9 +70,9 @@ function statusOf(tv) {
     return ['now', `${ep(last)} out ${md(lastD)}${tail}`];
   }
   if (nextD && days(nextD, TODAY) <= 30) {
-    if (next.episode_number > 1 && lastD && days(TODAY, lastD) <= 21) return ['now', `New eps weekly; ${ep(next)} ${md(nextD)}`];
+    if (next.episode_number > 1 && lastD && days(TODAY, lastD) <= 21) return ['now', `New eps weekly; ${ep(next)} out ${md(nextD)}`];
     if (next.episode_number === 1) return ['soon', `S${next.season_number} premieres ${md(nextD)}`];
-    return ['soon', `${ep(next)} ${md(nextD)}`];
+    return ['soon', `${ep(next)} out ${md(nextD)}`];
   }
   if (tv.status === 'Ended' || tv.status === 'Canceled') return ['done', `Complete, ${tv.number_of_seasons} season${tv.number_of_seasons === 1 ? '' : 's'}`];
   if (nextD) return ['wait', `Next episode ${md(nextD)}`];
