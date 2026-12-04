@@ -1,6 +1,6 @@
 {
  "updated": "Fri 12:40 PM",
- "generatedAt": "2026-12-04T20:40:55.424Z",
+ "generatedAt": "2026-12-04T20:42:05.711Z",
  "sections": [
   {
    "key": "now",
@@ -334,27 +334,6 @@
       "watching": false,
       "coming": true,
       "whenKey": 20270001,
-      "whenGroup": "January 2027"
-     },
-     {
-      "id": "peacock:the-traitors",
-      "t": "The Traitors",
-      "appName": "Peacock",
-      "color": "0xF5B700FF",
-      "channelId": "593099",
-      "contentId": "",
-      "mediaType": "series",
-      "note": "Season 5 premieres Jan 14",
-      "genre": "Reality",
-      "status": "wait",
-      "statusText": "Jan 14, 2027",
-      "score": "85",
-      "blurb": "Celebrities, a Scottish castle, and secret murderers.",
-      "rank": "",
-      "liked": false,
-      "watching": false,
-      "coming": true,
-      "whenKey": 20270014,
       "whenGroup": "January 2027"
      },
      {
