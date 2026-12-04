@@ -4,15 +4,27 @@ sub init()
     m.empty = m.top.findNode("empty")
     m.toast = m.top.findNode("toast")
     m.toastBg = m.top.findNode("toastBg")
-    h = CreateObject("roSGNode", "Font")
-    h.uri = "font:BoldSystemFontFile"
-    h.size = 60
-    m.top.findNode("heading").font = h
+    m.details = m.top.findNode("details")
+    m.dTitle = m.top.findNode("dTitle")
+    m.dBlurb = m.top.findNode("dBlurb")
+    m.tabLine = m.top.findNode("tabLine")
+    m.tabs = [m.top.findNode("tab0"), m.top.findNode("tab1"), m.top.findNode("tab2")]
+    m.top.findNode("heading").font = mkFont("font:BoldSystemFontFile", 60)
+    m.top.findNode("hint").font = mkFont("font:SystemFontFile", 26)
+    for each t in m.tabs
+        t.font = mkFont("font:BoldSystemFontFile", 40)
+    end for
+    m.subLabel.font = mkFont("font:SystemFontFile", 30)
+    m.dTitle.font = mkFont("font:BoldSystemFontFile", 34)
+    m.dBlurb.font = mkFont("font:SystemFontFile", 30)
     m.top.backgroundURI = ""
     m.top.backgroundColor = "0x121212FF"
+
+    m.view = 0
+    m.data = invalid
+    m.flat = []
     m.lastFocus = 0
     m.list.observeField("itemFocused", "onItemFocused")
-    m.flat = []
     m.list.observeField("itemSelected", "onSelect")
     m.toastTimer = CreateObject("roSGNode", "Timer")
     m.toastTimer.duration = 3
@@ -22,8 +34,16 @@ sub init()
     m.refreshTimer.repeat = true
     m.refreshTimer.observeField("fire", "loadFeed")
     m.refreshTimer.control = "start"
+    updateTabs()
     loadFeed()
 end sub
+
+function mkFont(uri as string, size as integer) as object
+    f = CreateObject("roSGNode", "Font")
+    f.uri = uri
+    f.size = size
+    return f
+end function
 
 sub loadFeed()
     m.feedTask = CreateObject("roSGNode", "FeedTask")
@@ -33,7 +53,7 @@ sub loadFeed()
 end sub
 
 sub onFeedError()
-    if m.flat.Count() = 0 then
+    if m.data = invalid then
         m.subLabel.text = m.feedTask.error
         m.empty.text = "Press * on the remote to try again."
         m.empty.visible = true
@@ -43,12 +63,42 @@ sub onFeedError()
 end sub
 
 sub onFeed()
-    data = m.feedTask.result
+    m.data = m.feedTask.result
+    render()
+end sub
+
+' The sections for the current view. Older feeds (no "views") carry Discover inside "sections".
+function viewSections() as object
+    d = m.data
+    secs = []
+    if d = invalid then return secs
+    hasViews = (d.views <> invalid)
+    if m.view = 0 then
+        for each s in d.sections
+            if hasViews or s.key <> "discover" then secs.Push(s)
+        end for
+    else if m.view = 1 then
+        if hasViews then
+            if d.views.discover <> invalid then secs = d.views.discover
+        else
+            for each s in d.sections
+                if s.key = "discover" then secs.Push(s)
+            end for
+        end if
+    else
+        if hasViews and d.views.apps <> invalid then secs = d.views.apps
+    end if
+    return secs
+end function
+
+sub render()
+    if m.data = invalid then return
     root = CreateObject("roSGNode", "ContentNode")
     m.flat = []
     newCount = 0
     showCount = 0
-    for each sec in data.sections
+    isPicks = false
+    for each sec in viewSections()
         if sec.items <> invalid and sec.items.Count() > 0 then
             h = root.CreateChild("ContentNode")
             h.addFields({ isHeader: true })
@@ -60,36 +110,86 @@ sub onFeed()
                     isHeader: false,
                     appName: str0(it.appName), appColor: str0(it.color), channelId: str0(it.channelId),
                     contentId: str0(it.contentId), mediaType: str0(it.mediaType), note: str0(it.note),
-                    genre: str0(it.genre), status: str0(it.status), statusText: str0(it.statusText), score: str0(it.score)
+                    genre: str0(it.genre), status: str0(it.status), statusText: str0(it.statusText), score: str0(it.score),
+                    blurb: str0(it.blurb), rank: str0(it.rank), liked: bool0(it.liked), watching: bool0(it.watching)
                 })
                 n.title = str0(it.t)
                 m.flat.Push(n)
                 showCount = showCount + 1
             end for
             if sec.key = "now" then newCount = sec.items.Count()
+            if sec.key = "picks" then isPicks = true
         end if
     end for
     m.list.content = root
     m.lastFocus = 0
     if m.flat.Count() > 1 then m.list.jumpToItem = 1
+
     updated = ""
-    if data.updated <> invalid then updated = "   ·   Updated " + data.updated
-    if showCount = 0 then
-        m.subLabel.text = "Nothing here yet" + updated
-        m.empty.text = "Mark shows as Watching on your phone and they'll show up here."
-        m.empty.visible = true
-    else
-        m.empty.visible = false
-        if newCount = 1 then
+    if m.data.updated <> invalid and m.data.updated <> "" then updated = "   ·   Updated " + m.data.updated
+    if m.view = 0 then
+        if isPicks then
+            m.subLabel.text = "Nothing on your list yet: mark shows as Watching on your phone" + updated
+        else if newCount = 1 then
             m.subLabel.text = "1 show has new episodes" + updated
         else if newCount > 1 then
             m.subLabel.text = newCount.ToStr() + " shows have new episodes" + updated
         else
             m.subLabel.text = "Nothing new tonight on your shows" + updated
         end if
+    else if m.view = 1 then
+        m.subLabel.text = "Every show that clears the bar and isn't on your list. New and airing first." + updated
+    else
+        m.subLabel.text = "Each app's shows that clear the bar, best first." + updated
+    end if
+
+    if showCount = 0 then
+        m.details.visible = false
+        if m.view = 0 then
+            m.empty.text = "Mark shows as Watching on your phone and they'll show up here."
+        else if m.view = 1 then
+            m.empty.text = "You've been through everything here. New picks show up as the list refreshes."
+        else
+            m.empty.text = "Nothing to show yet. Press * to refresh."
+        end if
+        m.empty.visible = true
+    else
+        m.empty.visible = false
         m.list.setFocus(true)
+        if m.flat.Count() > 1 then showDetails(m.flat[1])
     end if
 end sub
+
+sub updateTabs()
+    for i = 0 to 2
+        if i = m.view then m.tabs[i].color = "0xF2F2F2FF" else m.tabs[i].color = "0x777777FF"
+    end for
+    t = m.tabs[m.view]
+    r = t.boundingRect()
+    m.tabLine.translation = [t.translation[0], 54]
+    if r.width > 0 then m.tabLine.width = r.width
+end sub
+
+sub switchView(delta as integer)
+    m.view = (m.view + delta + 3) mod 3
+    updateTabs()
+    render()
+end sub
+
+sub showDetails(n as object)
+    if n = invalid or n.isHeader then return
+    t = n.title + "   ·   " + n.appName
+    if n.score <> "" then t = t + "   ·   Worth It " + n.score
+    m.dTitle.text = t
+    if n.blurb <> "" then m.dBlurb.text = n.blurb else m.dBlurb.text = "Added by you."
+    m.details.visible = true
+end sub
+
+function bool0(v) as boolean
+    t = type(v)
+    if t = "roBoolean" or t = "Boolean" then return v
+    return false
+end function
 
 function str0(v) as string
     if v = invalid then return ""
@@ -135,6 +235,7 @@ sub onItemFocused()
         end if
     end if
     m.lastFocus = i
+    showDetails(m.flat[i])
 end sub
 
 sub onLaunched()
@@ -161,6 +262,12 @@ function onKeyEvent(key as string, press as boolean) as boolean
     if key = "options" then
         showToast("Refreshing…")
         loadFeed()
+        return true
+    else if key = "right" then
+        switchView(1)
+        return true
+    else if key = "left" then
+        switchView(-1)
         return true
     end if
     return false

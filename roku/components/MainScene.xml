@@ -2,20 +2,36 @@
 <component name="MainScene" extends="Scene">
   <children>
     <Rectangle width="1920" height="1080" color="0x121212FF" />
-    <Label id="heading" translation="[96,48]" text="Tonight's Lineup" color="0xF2F2F2FF" />
-    <Label id="sub" translation="[96,118]" width="1300" color="0xA8A8A8FF" text="Loading your shows…" />
-    <Label id="hint" translation="[1300,70]" width="524" horizAlign="right" color="0x777777FF" text="OK  open in its app      *  refresh" />
+    <Label id="heading" translation="[96,40]" text="Tonight's Lineup" color="0xF2F2F2FF" />
+    <Label id="hint" translation="[1000,62]" width="824" horizAlign="right" color="0x777777FF" text="Left/Right  switch view      OK  open in its app      *  refresh" />
+
+    <Group id="tabs" translation="[96,122]">
+      <Label id="tab0" translation="[0,0]" text="Tonight" color="0xF2F2F2FF" />
+      <Label id="tab1" translation="[250,0]" text="Discover" color="0x777777FF" />
+      <Label id="tab2" translation="[530,0]" text="By app" color="0x777777FF" />
+      <Rectangle id="tabLine" translation="[0,54]" width="150" height="5" color="0xFF5A1FFF" />
+    </Group>
+    <Label id="sub" translation="[96,196]" width="1728" color="0xA8A8A8FF" text="Loading your shows…" />
+
     <MarkupList id="list"
-      translation="[96,180]"
+      translation="[96,250]"
       itemComponentName="ShowItem"
       itemSize="[1728,116]"
       itemSpacing="[0,10]"
-      numRows="7"
+      numRows="5"
       vertFocusAnimationStyle="floatingFocus"
       drawFocusFeedback="false" />
-    <Label id="empty" translation="[96,300]" width="1728" wrap="true" color="0xA8A8A8FF" visible="false" />
-    <Rectangle id="toastBg" translation="[660,960]" width="600" height="72" color="0xF2F2F2FF" visible="false" />
-    <Label id="toast" translation="[660,960]" width="600" height="72" horizAlign="center" vertAlign="center" color="0x121212FF" visible="false" />
+    <Label id="empty" translation="[96,320]" width="1728" wrap="true" color="0xA8A8A8FF" visible="false" />
+
+    <Group id="details" translation="[96,890]" visible="false">
+      <Rectangle width="1728" height="150" color="0x1C1C1CFF" />
+      <Rectangle width="1728" height="3" color="0x2E2E2EFF" />
+      <Label id="dTitle" translation="[32,18]" width="1664" height="44" color="0xF2F2F2FF" />
+      <Label id="dBlurb" translation="[32,66]" width="1664" height="72" wrap="true" maxLines="2" color="0xC8C8C8FF" />
+    </Group>
+
+    <Rectangle id="toastBg" translation="[610,800]" width="700" height="72" color="0xF2F2F2FF" visible="false" />
+    <Label id="toast" translation="[610,800]" width="700" height="72" horizAlign="center" vertAlign="center" color="0x121212FF" visible="false" />
   </children>
   <script type="text/brightscript" uri="pkg:/components/MainScene.brs" />
 </component>

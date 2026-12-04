@@ -7,6 +7,11 @@ sub init()
     m.meta = m.top.findNode("meta")
     m.pill = m.top.findNode("pill")
     m.status = m.top.findNode("status")
+    m.rank = m.top.findNode("rank")
+    rf = CreateObject("roSGNode", "Font")
+    rf.uri = "font:BoldSystemFontFile"
+    rf.size = 20
+    m.rank.font = rf
     m.row = m.top.findNode("row")
     m.header = m.top.findNode("header")
     m.isHeader = false
@@ -47,6 +52,9 @@ sub onContent()
     parts = [c.appName]
     if c.note <> invalid and c.note <> "" then parts.Push(c.note)
     if c.genre <> invalid and c.genre <> "" then parts.Push(c.genre)
+    if c.watching = true then parts.Push("On your list")
+    if c.liked = true then parts.Push("Liked")
+    if c.rank <> invalid and c.rank <> "" then m.rank.text = "#" + c.rank else m.rank.text = ""
     m.meta.text = parts.Join("   ·   ")
     lightBox = false
     if c.score = invalid or c.score = "" then
