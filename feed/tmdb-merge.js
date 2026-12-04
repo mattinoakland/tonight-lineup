@@ -112,7 +112,8 @@ const blurbOf = o => {
   // Index the catalog by slug so existing shows are updated, not duplicated.
   const where = new Map();
   for (const [app, a] of Object.entries(cat.apps)) a.shows.forEach((row, i) => where.set(slug(row[0]), { app, i }));
-  const added = [], updated = [], skipped = { daily: 0, foreign: 0, obscure: 0 };
+  const added = [], updated = [], removed = [], drop = new Set(), skipped = { daily: 0, foreign: 0, obscure: 0, unwanted: 0 };
+  const mine = new Set(Object.keys({ ...(st.w || {}), ...(st.s || {}), ...(st.r || {}) }).map(id => id.split(':').slice(1).join(':')));
   for (const tv of details) {
     if (!tv) continue;
     const g = (tv.genres || []).map(x => x.id);
@@ -121,6 +122,13 @@ const blurbOf = o => {
     const daily = Math.max(lastEp.episode_number || 0, nextEp.episode_number || 0) > 30;   // talk, game, wrestling, telenovelas
     const isNew = tv.first_air_date && days(TODAY, tv.first_air_date) <= 180;
     const known = where.has(slug(tv.name));
+    // No reality or anime: skip new ones; drop ones already listed unless they're on the user's lists.
+    const unwanted = g.includes(10764) || (g.includes(16) && (tv.original_language === 'ja' || (tv.origin_country || []).includes('JP')));
+    if (unwanted) {
+      const hitU = where.get(slug(tv.name));
+      if (hitU && !mine.has(slug(tv.name))) { drop.add(hitU.app + '|' + hitU.i); removed.push(tv.name); }
+      skipped.unwanted++; continue;
+    }
     if (!known && daily) { skipped.daily++; continue; }
     if (!known && tv.original_language !== 'en' && (tv.vote_count || 0) < 300) { skipped.foreign++; continue; }
     if (!known && (tv.vote_count || 0) < 20 && !isNew) { skipped.obscure++; continue; }
@@ -144,6 +152,7 @@ const blurbOf = o => {
     where.set(slug(title), { app, i: cat.apps[app].shows.length - 1 });
     added.push(`${title} (${app})`);
   }
+  for (const [app, a] of Object.entries(cat.apps)) a.shows = a.shows.filter((row, i) => !drop.has(app + '|' + i));
   process.stdout.write(JSON.stringify(cat));
-  console.error(JSON.stringify({ airing: found.size, skipped, added: added.length, updated: updated.length, addedList: added, updatedList: updated }));
+  console.error(JSON.stringify({ airing: found.size, skipped, removed, added: added.length, updated: updated.length, addedList: added, updatedList: updated }));
 })().catch(e => { console.error(e.message); process.exit(1); });

@@ -71,6 +71,9 @@ const isComing = s => (s.status === 'soon' || s.status === 'wait') && (s.status 
 
 const hex = c => { let h = String(c || '#888888').replace('#', ''); if (h.length === 3) h = h.split('').map(x => x + x).join(''); return /^[0-9a-fA-F]{6}$/.test(h) ? '0x' + h.toUpperCase() + 'FF' : '0x888888FF'; };
 const okKid = s => showKids || !s.kid;
+// Reality and anime are hidden unless the show is already on one of your lists.
+const HIDE_GENRE = /reality|anime/i;
+const okGenre = s => !HIDE_GENRE.test(s.g || '') || !!(w[s.id] || seen[s.id] || r[s.id]);
 const item = (s, rank) => ({
   id: s.id, t: s.t, appName: s.appName, color: hex(s.color), channelId: CH[s.app] || '', contentId: links[s.id] || '', mediaType: 'series',
   note: s.note || '', genre: s.g || '', status: s.status, statusText: (s.status === 'soon' || s.status === 'wait') && s.when ? whenLabel(s.when) : ST[s.status], score: s.s == null ? '' : String(s.s),
@@ -81,7 +84,7 @@ const byScore = (a, b) => (b.s ?? 101) - (a.s ?? 101);
 
 const BAR = 75;   // TMDB scores run a little lower than the critic blend
 const qualifies = s => s.s == null || s.s >= BAR;
-const vis = s => okKid(s) && r[s.id] !== -1 && !seen[s.id];
+const vis = s => okKid(s) && okGenre(s) && r[s.id] !== -1 && !seen[s.id];
 const fresh = s => (s.status === 'now' || s.status === 'soon') ? 0 : 1;
 
 // Tonight: only shows you've marked Watching that you can watch now.
