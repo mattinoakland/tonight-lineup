@@ -105,15 +105,18 @@ for (const s of upList.sort(byWhen)) {
   sec.items.push(item(s));
 }
 
+// Unscored shows rank just under the bar, so scored, well-reviewed shows lead.
+const rankScore = s => s.s ?? (BAR - 3);
+
 // Discover: everything you can start right now that clears the bar and isn't on your list. New and airing first, then highest rated.
 const discover = shows.filter(s => !s.custom && qualifies(s) && !w[s.id] && vis(s) && !notOut(s))
-  .sort((a, b) => fresh(a) - fresh(b) || (a.s == null ? -1 : 0) - (b.s == null ? -1 : 0) || (b.s ?? 0) - (a.s ?? 0));
+  .sort((a, b) => fresh(a) - fresh(b) || rankScore(b) - rankScore(a));
 
 // By app: each app's shows that clear the bar, best first, ranked.
 const appSections = [];
 for (const [k, a] of Object.entries(cat.apps || {})) {
   const list = shows.filter(s => s.app === k && !s.custom && qualifies(s) && vis(s))
-    .sort((x, y) => (x.s == null ? -1 : 0) - (y.s == null ? -1 : 0) || (y.s ?? 0) - (x.s ?? 0));
+    .sort((x, y) => rankScore(y) - rankScore(x));
   let rk = 0;
   if (list.length) appSections.push({ key: 'app-' + k, title: a.name, items: list.map(s => item(s, s.s == null ? 0 : ++rk)) });
 }
