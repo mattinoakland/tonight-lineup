@@ -559,6 +559,20 @@ function isSeen(it as object) as boolean
     return (m.seen[id] = epKey(it))
 end function
 
+' Takes a show off Tonight until its next episode. False if the show isn't in the feed.
+function markWatched(id as string, title as string) as boolean
+    it = allItems()[id]
+    if it = invalid then return false
+    m.seen[id] = epKey(it)
+    saveSeen()
+    if it.status = "now" then
+        showToast(title + " is off Tonight until the next episode")
+    else
+        showToast("Marked " + title + " watched")
+    end if
+    return true
+end function
+
 sub saveSeen()
     m.reg.Write("seen", FormatJson(m.seen))
     m.reg.Flush()
@@ -860,15 +874,7 @@ end sub
 sub doButton(n as object, i as integer)
     if n.showId = "" then return
     if n.btnText = "Watched" then
-        it = allItems()[n.showId]
-        if it = invalid then return
-        m.seen[n.showId] = epKey(it)
-        saveSeen()
-        if it.status = "now" then
-            showToast(n.title + " is off Tonight until the next episode")
-        else
-            showToast("Marked " + n.title + " watched")
-        end if
+        if not markWatched(n.showId, n.title) then return
         m.keepIndex = i
         render()
         return
@@ -895,8 +901,18 @@ sub openMenu(n as object, from as string)
     m.menuFrom = from
     m.menuTitle.text = n.title
     if n.watching then
-        labels = ["Watch now", "Remove from Watch List"]
-        m.menuActions = ["watch", "remove"]
+        labels = ["Watch now"]
+        m.menuActions = ["watch"]
+        ' Mark as watched: only for a show you can watch tonight that isn't marked already.
+        it = allItems()[n.showId]
+        if it <> invalid then
+            if (it.status = "now" or it.status = "done") and not isSeen(it) then
+                labels.Push("Mark as watched")
+                m.menuActions.Push("watched")
+            end if
+        end if
+        labels.Push("Remove from Watch List")
+        m.menuActions.Push("remove")
     else
         labels = ["Add to Watch List", "I've seen it", "Not interested"]
         m.menuActions = ["add", "seen", "pass"]
@@ -929,7 +945,9 @@ sub onMenuSelected()
         launchShow(n)
         return
     end if
-    if act = "add" then
+    if act = "watched" then
+        if not markWatched(n.showId, n.title) then return
+    else if act = "add" then
         addMark(n.showId, "watch")
         if n.status = "soon" or n.status = "wait" then
             showToast("Added " + n.title + " to your Watch List. The Tonight List has it under its date.")
