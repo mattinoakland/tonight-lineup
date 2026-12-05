@@ -640,8 +640,7 @@ sub render()
             m.flat.Push(h)
             for each it in sec.items
                 w = isWatching(it)
-                btn = ""
-                if sec.key = "tonight" then btn = "Watched"
+                btn = ""   ' no row button: OK opens the popup (Watch now / Mark as watched / Remove)
                 stText = statusOf(it)
                 stKey = str0(it.status)
                 if sec.key <> "tonight" and isSeen(it) then
