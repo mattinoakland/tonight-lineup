@@ -18,10 +18,12 @@ try { jw = JSON.parse(fs.readFileSync(require('path').join(__dirname, 'links.jso
 //   netflix: the title number from netflix.com/title/<n>
 //   apple:   a tv.apple.com show URL built from the umc.cmc show id (opens the show page)
 //   hulu:    the series id (plays your next episode)
+//   disney:  the entity id from disneyplus.com/browse/entity-<id> (resumes where you left off, after picking a profile)
 //   hbomax:  the video id from play.hbomax.com/video/watch/<id> (resumes where you left off; Max's show ids don't work)
 const DEEP = {
   netflix: u => { const m = u.match(/netflix\.com\/(?:[a-z-]+\/)?title\/(\d+)/); return m ? m[1] : ''; },
   hulu: (u, s, j) => j.s || '',
+  disney: u => { const m = u.match(/entity-([0-9a-f-]{36})/); return m ? m[1] : ''; },
   hbomax: u => { const m = u.match(/\/video\/watch\/([0-9a-f-]{36})/); return m ? m[1] : ''; },
   apple: (u, s) => {
     const m = u.match(/[?&]showId=(umc\.cmc\.[a-z0-9]+)/i) || u.match(/\/show\/[^/]+\/(umc\.cmc\.[a-z0-9]+)/i);
