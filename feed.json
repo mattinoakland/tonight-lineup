@@ -1,6 +1,6 @@
 {
- "updated": "Fri 9:49 PM",
- "generatedAt": "2026-12-05T05:50:12.525Z",
+ "updated": "Fri 10:00 PM",
+ "generatedAt": "2026-12-05T06:00:28.249Z",
  "sections": [
   {
    "key": "now",
@@ -680,6 +680,37 @@
     ]
    },
    {
+    "key": "up-july-2027",
+    "title": "July 2027",
+    "items": [
+     {
+      "id": "apple:silo",
+      "t": "Silo",
+      "appName": "Apple TV",
+      "color": "0x8E8E93FF",
+      "channelId": "551012",
+      "contentId": "https%3A%2F%2Ftv.apple.com%2Fus%2Fshow%2Fsilo%2Fumc.cmc.3yksgc857px0k0rqe5zd4jice",
+      "mediaType": "series",
+      "note": "Final S4 premieres Jul 9, 2027",
+      "genre": "Sci-fi",
+      "status": "wait",
+      "statusText": "Jul 9, 2027",
+      "score": "86",
+      "noteT": "Final S4 premieres {2027-07-09}",
+      "statusT": "{2027-07-09}",
+      "poster": "https://image.tmdb.org/t/p/w342/r2QXomqKjkKHVtYGGtkf2l2Y7go.jpg",
+      "backdrop": "https://image.tmdb.org/t/p/w1280/lfxJ4XNXClsJTKhweJtV4644lya.jpg",
+      "blurb": "The last humans live in a buried silo, and it's lying to them.",
+      "rank": "",
+      "liked": false,
+      "watching": true,
+      "coming": true,
+      "whenKey": 20270609,
+      "whenGroup": "July 2027"
+     }
+    ]
+   },
+   {
     "key": "up-sometime-in-2027",
     "title": "Sometime in 2027",
     "items": [
@@ -732,31 +763,6 @@
       "poster": "https://image.tmdb.org/t/p/w342/7O4iVfOMQmdCSxhOg1WnzG1AgYT.jpg",
       "backdrop": "https://image.tmdb.org/t/p/w1280/bwSmgmd90hCWwqOKQYTEraeOZhJ.jpg",
       "blurb": "Power, betrayal and survival in feudal Japan.",
-      "rank": "",
-      "liked": false,
-      "watching": true,
-      "coming": false,
-      "whenKey": 99999999,
-      "whenGroup": "No date yet"
-     },
-     {
-      "id": "apple:silo",
-      "t": "Silo",
-      "appName": "Apple TV",
-      "color": "0x8E8E93FF",
-      "channelId": "551012",
-      "contentId": "https%3A%2F%2Ftv.apple.com%2Fus%2Fshow%2Fsilo%2Fumc.cmc.3yksgc857px0k0rqe5zd4jice",
-      "mediaType": "series",
-      "note": "S3 aired Jul–Sep 2026; final S4 TBA",
-      "genre": "Sci-fi",
-      "status": "wait",
-      "statusText": "Waiting",
-      "score": "86",
-      "noteT": "S3 aired Jul–Sep 2026; final S4 TBA",
-      "statusT": "",
-      "poster": "https://image.tmdb.org/t/p/w342/r2QXomqKjkKHVtYGGtkf2l2Y7go.jpg",
-      "backdrop": "https://image.tmdb.org/t/p/w1280/lfxJ4XNXClsJTKhweJtV4644lya.jpg",
-      "blurb": "The last humans live in a buried silo, and it's lying to them.",
       "rank": "",
       "liked": false,
       "watching": true,
@@ -4438,22 +4444,22 @@
       "channelId": "551012",
       "contentId": "https%3A%2F%2Ftv.apple.com%2Fus%2Fshow%2Fsilo%2Fumc.cmc.3yksgc857px0k0rqe5zd4jice",
       "mediaType": "series",
-      "note": "S3 aired Jul–Sep 2026; final S4 TBA",
+      "note": "Final S4 premieres Jul 9, 2027",
       "genre": "Sci-fi",
       "status": "wait",
-      "statusText": "Waiting",
+      "statusText": "Jul 9, 2027",
       "score": "86",
-      "noteT": "S3 aired Jul–Sep 2026; final S4 TBA",
-      "statusT": "",
+      "noteT": "Final S4 premieres {2027-07-09}",
+      "statusT": "{2027-07-09}",
       "poster": "https://image.tmdb.org/t/p/w342/r2QXomqKjkKHVtYGGtkf2l2Y7go.jpg",
       "backdrop": "https://image.tmdb.org/t/p/w1280/lfxJ4XNXClsJTKhweJtV4644lya.jpg",
       "blurb": "The last humans live in a buried silo, and it's lying to them.",
       "rank": "8",
       "liked": false,
       "watching": true,
-      "coming": false,
-      "whenKey": 99999999,
-      "whenGroup": "No date yet"
+      "coming": true,
+      "whenKey": 20270609,
+      "whenGroup": "July 2027"
      },
      {
       "id": "apple:widow-s-bay",
