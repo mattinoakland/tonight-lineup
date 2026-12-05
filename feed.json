@@ -1,36 +1,11 @@
 {
  "updated": "Sat 12:21 AM",
- "generatedAt": "2026-12-05T08:22:03.918Z",
+ "generatedAt": "2026-12-05T17:08:04.533Z",
  "sections": [
   {
    "key": "now",
    "title": "New episodes",
    "items": [
-    {
-     "id": "hbomax:it-s-florida-man",
-     "t": "It's Florida, Man",
-     "appName": "HBO Max",
-     "color": "0x7B2CFFFF",
-     "channelId": "61322",
-     "contentId": "2d954a71-4093-4b2c-acd6-3efc0fcee259",
-     "mediaType": "series",
-     "note": "S3E1 out Dec 4; next Dec 11",
-     "genre": "Comedy",
-     "status": "now",
-     "statusText": "New episodes",
-     "score": "",
-     "noteT": "S3E1 out {2026-12-04}; new episode {2026-12-11}",
-     "statusT": "",
-     "poster": "https://image.tmdb.org/t/p/w342/yrGQwoY9XUglAlCDzsIlr3ws4pM.jpg",
-     "backdrop": "https://image.tmdb.org/t/p/w1280/hbWqmgF9NYU2ATBWqvhLnOCeW2V.jpg",
-     "blurb": "Comic reenactments of real, very strange Florida news stories.",
-     "rank": "",
-     "liked": false,
-     "watching": true,
-     "coming": false,
-     "whenKey": 99999999,
-     "whenGroup": ""
-    },
     {
      "id": "hulu:phony",
      "t": "Phony",
@@ -2285,6 +2260,31 @@
       "whenGroup": ""
      },
      {
+      "id": "hbomax:it-s-florida-man",
+      "t": "It's Florida, Man",
+      "appName": "HBO Max",
+      "color": "0x7B2CFFFF",
+      "channelId": "61322",
+      "contentId": "2d954a71-4093-4b2c-acd6-3efc0fcee259",
+      "mediaType": "series",
+      "note": "S3E1 out Dec 4; next Dec 11",
+      "genre": "Comedy",
+      "status": "now",
+      "statusText": "New episodes",
+      "score": "",
+      "noteT": "S3E1 out {2026-12-04}; new episode {2026-12-11}",
+      "statusT": "",
+      "poster": "https://image.tmdb.org/t/p/w342/yrGQwoY9XUglAlCDzsIlr3ws4pM.jpg",
+      "backdrop": "https://image.tmdb.org/t/p/w1280/hbWqmgF9NYU2ATBWqvhLnOCeW2V.jpg",
+      "blurb": "Comic reenactments of real, very strange Florida news stories.",
+      "rank": "",
+      "liked": false,
+      "watching": false,
+      "coming": false,
+      "whenKey": 99999999,
+      "whenGroup": ""
+     },
+     {
       "id": "hbomax:get-jiro",
       "t": "GET JIRO",
       "appName": "HBO Max",
@@ -4449,7 +4449,7 @@
       "blurb": "Comic reenactments of real, very strange Florida news stories.",
       "rank": "",
       "liked": false,
-      "watching": true,
+      "watching": false,
       "coming": false,
       "whenKey": 99999999,
       "whenGroup": ""
