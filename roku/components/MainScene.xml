@@ -12,15 +12,15 @@
       <Label id="hMeta" translation="[96,338]" width="1000" height="40" color="0xC8C8C8FF" />
       <Label id="hBlurb" translation="[96,390]" width="820" height="120" wrap="true" maxLines="3" color="0xC8C8C8FF" />
       <RowList id="rows"
-        translation="[96,548]"
+        translation="[88,540]"
         itemComponentName="PosterItem"
         numRows="2"
-        itemSize="[1824,334]"
-        itemSpacing="[0,26]"
-        rowItemSize="[[180,270]]"
-        rowItemSpacing="[[26,0]]"
+        itemSize="[1832,350]"
+        itemSpacing="[0,10]"
+        rowItemSize="[[196,286]]"
+        rowItemSpacing="[[10,0]]"
         showRowLabel="[true]"
-        rowLabelOffset="[[0,14]]"
+        rowLabelOffset="[[8,6]]"
         rowLabelColor="0xF2F2F2FF"
         rowFocusAnimationStyle="floatingFocus"
         vertFocusAnimationStyle="fixedFocus"
@@ -30,11 +30,8 @@
     <Label id="clock" translation="[924,52]" width="900" horizAlign="right" color="0xC8C8C8FF" />
 
     <Group id="tabs" translation="[96,122]">
-      <Label id="tab0" translation="[0,0]" text="Tonight" color="0xF2F2F2FF" />
-      <Label id="tab1" translation="[230,0]" text="Discover" color="0x777777FF" />
-      <Label id="tab2" translation="[480,0]" text="Upcoming" color="0x777777FF" />
-      <Label id="tab3" translation="[740,0]" text="By app" color="0x777777FF" />
-      <Label id="tab4" translation="[960,0]" text="Browse" color="0x777777FF" />
+      <Label id="tab0" translation="[0,0]" text="Browse" color="0xF2F2F2FF" />
+      <Label id="tab1" translation="[230,0]" text="Tonight List" color="0x777777FF" />
       <Rectangle id="tabLine" translation="[0,54]" width="150" height="5" color="0xFF5A1FFF" />
     </Group>
     <Label id="sub" translation="[96,196]" width="1728" color="0xA8A8A8FF" text="Loading your shows…" />
@@ -54,6 +51,22 @@
       <Rectangle width="1728" height="3" color="0x2E2E2EFF" />
       <Label id="dTitle" translation="[32,18]" width="1664" height="44" color="0xF2F2F2FF" />
       <Label id="dBlurb" translation="[32,66]" width="1664" height="72" wrap="true" maxLines="2" color="0xC8C8C8FF" />
+    </Group>
+
+    <!-- Asked when you press OK on a show: add / seen it / not interested, or watch / remove if it's on your Watch List. -->
+    <Group id="menu" visible="false">
+      <Rectangle width="1920" height="1080" color="0x000000B8" />
+      <Rectangle id="menuBg" translation="[610,300]" width="700" height="480" color="0x1E1E1EFF" />
+      <Label id="menuTitle" translation="[660,340]" width="600" height="60" color="0xF2F2F2FF" />
+      <LabelList id="menuList"
+        translation="[660,430]"
+        itemSize="[600,80]"
+        itemSpacing="[0,16]"
+        numRows="3"
+        color="0xC8C8C8FF"
+        focusedColor="0xFFFFFFFF"
+        focusBitmapBlendColor="0xFF5A1FFF"
+        vertFocusAnimationStyle="floatingFocus" />
     </Group>
 
     <Rectangle id="toastBg" translation="[610,800]" width="700" height="72" color="0xF2F2F2FF" visible="false" />

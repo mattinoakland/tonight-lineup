@@ -118,7 +118,7 @@ add('done', 'Ready to binge', mine.filter(s => s.status === 'done').sort(byScore
 const byWhen = (a, b) => (a.when ? a.when.key : 1e9) - (b.when ? b.when.key : 1e9) || (a.status === 'soon' ? 0 : 1) - (b.status === 'soon' ? 0 : 1) || byScore(a, b);
 const upList = shows.filter(s => (s.status === 'soon' || s.status === 'wait') && (
   (w[s.id] && (s.custom || (okKid(s) && r[s.id] !== -1))) ||
-  (!w[s.id] && !s.custom && okKid(s) && okGenre(s) && r[s.id] !== -1 && isComing(s))));
+  (!w[s.id] && !s.custom && okKid(s) && okGenre(s) && r[s.id] !== -1 && !seen[s.id] && isComing(s))));
 const upcoming = [];
 for (const s of upList.sort(byWhen)) {
   const g = whenGroup(s.when);

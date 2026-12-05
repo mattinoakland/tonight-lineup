@@ -5,11 +5,9 @@ sub init()
     m.phTitle = m.top.findNode("phTitle")
     m.newBg = m.top.findNode("newBg")
     m.newTag = m.top.findNode("newTag")
-    m.onBg = m.top.findNode("onBg")
-    m.onTag = m.top.findNode("onTag")
+    m.check = m.top.findNode("check")
     m.phTitle.font = mkFont("font:BoldSystemFontFile", 28)
     m.newTag.font = mkFont("font:BoldSystemFontFile", 20)
-    m.onTag.font = mkFont("font:BoldSystemFontFile", 22)
 end sub
 
 function mkFont(uri as string, size as integer) as object
@@ -27,8 +25,7 @@ sub onContent()
     m.art.uri = c.poster
     m.newBg.visible = (c.status = "now")
     m.newTag.visible = m.newBg.visible
-    m.onBg.visible = (c.watching = true)
-    m.onTag.visible = m.onBg.visible
+    m.check.visible = (c.showCheck = true)
     onFocus()
 end sub
 
