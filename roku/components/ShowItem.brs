@@ -80,6 +80,11 @@ sub onContent()
     m.btn.text = c.btnText
     m.btn.visible = (c.btnText <> "")
     m.btnBg.visible = m.btn.visible
+    ' Without a button, the status tag takes the button's place at the right edge.
+    pillX = 1464
+    if m.btn.visible then pillX = 1220
+    m.pill.translation = [pillX, 38]
+    m.status.translation = [pillX, 38]
     onBtn()
     onFocus()
 end sub
