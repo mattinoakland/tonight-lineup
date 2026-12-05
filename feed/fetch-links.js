@@ -1,7 +1,8 @@
 // Finds where each show streams, from JustWatch's public catalog, and keeps it in feed/links.json.
 // Usage: node feed/fetch-links.js <catalog.json or feed.json> [feed/links.json]
 // Only shows not yet in links.json are looked up. build-feed.js turns these into Roku deep links.
-// links.json: { "<show id>": { "w": "<the app's web URL for it>", "r": "<JustWatch's Roku launch path>" } }
+// links.json: { "<show id>": { "w": "<the app's web URL for it>", "r": "<JustWatch's Roku launch path>", "s": "<app's own series id, where needed>" } }
+//   s (Hulu): JustWatch links an episode; the series id comes from that episode's hulu.com page.
 //             A show JustWatch doesn't have on that app is stored as {} so it isn't retried every run.
 const fs = require('fs'), path = require('path');
 if ((process.env.HTTPS_PROXY || process.env.https_proxy) && !process.env.NODE_USE_ENV_PROXY) {
@@ -51,6 +52,17 @@ async function search(q) {
   throw new Error('JustWatch busy');
 }
 
+// Hulu: the series id from an episode's public page (hulu.com/series/<name>-<uuid>), preferring the one named like the show.
+async function huluSeries(watchUrl, title) {
+  const res = await fetch(watchUrl, { headers: { 'user-agent': 'Mozilla/5.0', accept: 'text/html' } });
+  if (!res.ok) throw new Error('Hulu ' + res.status);
+  const html = await res.text();
+  const ids = [...html.matchAll(/hulu\.com\/series\/([a-z0-9-]+?)-([0-9a-f]{8}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{12})/g)];
+  const want = slug(title);
+  const hit = ids.find(m => m[1] === want) || ids.find(m => m[1].startsWith(want)) || ids[0];
+  return hit ? hit[2] : '';
+}
+
 (async () => {
   const todo = [...shows.values()].filter(s => !links[s.id] && PKG[s.app]);
   let found = 0, missed = 0, i = 0;
@@ -71,6 +83,12 @@ async function search(q) {
       } catch (e) { console.error(s.t + ': ' + e.message); }
     }
   }));
+  // Hulu series ids for shows that have an episode link but no series id yet.
+  const hulu = Object.keys(links).filter(id => id.startsWith('hulu:') && links[id].w && /hulu\.com\/watch\//.test(links[id].w) && links[id].s === undefined);
+  for (const id of hulu) {
+    try { links[id].s = await huluSeries(links[id].w, (shows.get(id) || { t: id.split(':')[1] }).t); }
+    catch (e) { console.error(id + ': ' + e.message); }
+  }
   const sorted = Object.fromEntries(Object.keys(links).sort().map(k => [k, links[k]]));
   fs.writeFileSync(outPath, JSON.stringify(sorted, null, 0).replace(/\},"/g, '},\n"') + '\n');
   console.error(JSON.stringify({ shows: shows.size, lookedUp: todo.length, found, missed }));
