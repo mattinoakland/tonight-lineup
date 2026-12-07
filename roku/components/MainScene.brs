@@ -660,8 +660,12 @@ sub render()
                 btn = ""   ' no row button: OK opens the popup (Watch now / Mark as watched / Remove)
                 stText = statusOf(it)
                 stKey = str0(it.status)
-                if sec.key = "watched" or (sec.key = "later" and isSeen(it)) then
+                if sec.key = "watched" then
                     stText = "Watched"
+                    stKey = "seen"
+                else if sec.key = "later" and isSeen(it) then
+                    ' Watched, and listed under its next episode's date: no tag.
+                    stText = ""
                     stKey = "seen"
                 end if
                 n = root.CreateChild("ContentNode")

@@ -85,6 +85,9 @@ sub onContent()
     if m.btn.visible then pillX = 1220
     m.pill.translation = [pillX, 38]
     m.status.translation = [pillX, 38]
+    ' No tag at all when there's nothing to say (a watched show waiting for its next episode).
+    m.pill.visible = (c.statusText <> "")
+    m.status.visible = m.pill.visible
     onBtn()
     onFocus()
 end sub
