@@ -587,6 +587,13 @@ function isSeen(it as object) as boolean
     id = str0(it.id)
     if not m.seen.DoesExist(id) then return false
     e = m.seen[id]
+    ' By episode, when both the mark and the guide's note have episode numbers.
+    if e.e <> invalid then
+        if e.e > 0 then
+            cur = latestOut(it, true)
+            if cur > 0 then return (cur <= e.e)
+        end if
+    end if
     today = todayNum()
     dates = datesIn(str0(it.noteT) + " " + str0(it.statusT))
     for each iso in dates
@@ -595,6 +602,44 @@ function isSeen(it as object) as boolean
     end for
     if dates.Count() > 0 then return true
     return (e.k = epKey(it))
+end function
+
+' Episodes a show's note dates, as { v: season * 1000 + episode, d: day number }:
+' "S4E5 out {date}", "new episode {date}" (the one after the latest numbered), "S5 premieres {date}".
+function episodeEvents(it as object) as object
+    t = str0(it.noteT)
+    ev = []
+    base = 0
+    for each mm in CreateObject("roRegex", "S(\d+)E(\d+) out \{(\d{4}-\d{2}-\d{2})\}", "").MatchAll(t)
+        v = Int(Val(mm[1])) * 1000 + Int(Val(mm[2]))
+        ev.Push({ v: v, d: dayNumOf(mm[3]) })
+        if v > base then base = v
+    end for
+    if base > 0 then
+        for each mm in CreateObject("roRegex", "new episode \{(\d{4}-\d{2}-\d{2})\}", "").MatchAll(t)
+            ev.Push({ v: base + 1, d: dayNumOf(mm[1]) })
+        end for
+    end if
+    for each mm in CreateObject("roRegex", "S(\d+) premieres \{(\d{4}-\d{2}-\d{2})\}", "").MatchAll(t)
+        ev.Push({ v: Int(Val(mm[1])) * 1000 + 1, d: dayNumOf(mm[2]) })
+    end for
+    return ev
+end function
+
+' The newest episode out (0 if the note has no episode numbers). withToday: count one dated today.
+function latestOut(it as object, withToday as boolean) as integer
+    today = todayNum()
+    best = 0
+    for each e in episodeEvents(it)
+        if e.d < today or (withToday and e.d = today) then
+            if e.v > best then best = e.v
+        end if
+    end for
+    return best
+end function
+
+function epLabel(v as integer) as string
+    return "S" + (v \ 1000).ToStr() + "E" + (v mod 1000).ToStr()
 end function
 
 ' Every {YYYY-MM-DD} date in a note, in order.
@@ -620,10 +665,13 @@ function nextAfterToday(it as object) as string
 end function
 
 ' Takes a show off Tonight until its next episode. False if the show isn't in the feed.
-function markWatched(id as string, title as string) as boolean
+' Takes a show off Tonight until an episode after the one you watched is out.
+' ep: the episode you watched (season * 1000 + episode); -1 means the latest one out.
+function markWatched(id as string, title as string, ep = -1 as integer) as boolean
     it = allItems()[id]
     if it = invalid then return false
-    m.seen[id] = { k: epKey(it), d: todayNum() }
+    if ep < 0 then ep = latestOut(it, true)
+    m.seen[id] = { k: epKey(it), d: todayNum(), e: ep }
     saveSeen()
     if it.status = "now" then
         showToast(title + " is off Tonight until the next episode")
@@ -980,8 +1028,18 @@ sub openMenu(n as object, from as string)
                 labels.Push("Not watched yet")
                 m.menuActions.Push("unseen")
             else if it.status = "now" or it.status = "done" or outToday then
-                labels.Push("Mark as watched")
-                m.menuActions.Push("watched")
+                withT = latestOut(it, true)
+                before = latestOut(it, false)
+                if withT > before and before > 0 then
+                    ' A new episode is due today: say which one you watched.
+                    labels.Push("Watched " + epLabel(withT) + " (out today)")
+                    m.menuActions.Push("watched")
+                    labels.Push("Watched " + epLabel(before) + " only")
+                    m.menuActions.Push("watchedPrev")
+                else
+                    labels.Push("Mark as watched")
+                    m.menuActions.Push("watched")
+                end if
             end if
         end if
         labels.Push("Remove from Watch List")
@@ -1020,6 +1078,10 @@ sub onMenuSelected()
     end if
     if act = "watched" then
         if not markWatched(n.showId, n.title) then return
+    else if act = "watchedPrev" then
+        it = allItems()[n.showId]
+        if it = invalid then return
+        if not markWatched(n.showId, n.title, latestOut(it, false)) then return
     else if act = "unseen" then
         if m.seen.DoesExist(n.showId) then m.seen.Delete(n.showId)
         saveSeen()
