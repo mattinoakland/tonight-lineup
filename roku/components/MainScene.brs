@@ -379,7 +379,8 @@ function viewSections() as object
     idx = allItems()
     if m.view = 0 then
         ' Tonight List: what you can watch tonight, then your other shows grouped by when they're out.
-        ' A show you've marked Watched drops to a Watched section at the bottom, until its next episode is out.
+        ' A show you've marked Watched leaves Tonight until its next episode is out: it waits under that
+        ' episode's date in the schedule, or in a Watched section at the bottom when no date is known.
         newL = []
         bingeL = []
         later = []
@@ -390,9 +391,12 @@ function viewSections() as object
                 if isSeen(it) then
                     iso = firstFuture(str0(it.statusT))
                     if iso = "" then iso = firstFuture(str0(it.noteT))
-                    k = 99999999
-                    if iso <> "" then k = isoKey(iso)
-                    watchedL.Push({ it: it, k: k })
+                    if iso <> "" then
+                        ' Its next episode is dated: it waits in the schedule under that date.
+                        later.Push({ it: it, k: isoKey(iso), g: dateLabel(iso) })
+                    else
+                        watchedL.Push({ it: it, k: 0 })
+                    end if
                 else if it.status = "now" or it.status = "done" then
                     if it.status = "now" then
                         newL.Push({ it: it, k: -isoKey(firstDate(str0(it.noteT))) })
@@ -579,7 +583,7 @@ function markWatched(id as string, title as string) as boolean
     m.seen[id] = epKey(it)
     saveSeen()
     if it.status = "now" then
-        showToast(title + " moved to Watched until the next episode")
+        showToast(title + " is off Tonight until the next episode")
     else
         showToast("Marked " + title + " watched")
     end if
@@ -656,7 +660,7 @@ sub render()
                 btn = ""   ' no row button: OK opens the popup (Watch now / Mark as watched / Remove)
                 stText = statusOf(it)
                 stKey = str0(it.status)
-                if sec.key = "watched" then
+                if sec.key = "watched" or (sec.key = "later" and isSeen(it)) then
                     stText = "Watched"
                     stKey = "seen"
                 end if
