@@ -67,11 +67,20 @@ sub init()
     m.warnedNoToken = false
     m.reg = CreateObject("roRegistrySection", "lineup")
     m.marks = loadMarks()  ' id -> { id, act: "watch"|"unwatch", at, sent }
-    m.seen = {}            ' id -> epKey when you marked it Watched (kept on this TV)
+    m.seen = {}            ' id -> { k: epKey, d: day number } from when you marked it Watched (kept on this TV)
     t = m.reg.Read("seen")
     if t <> "" then
         d = ParseJson(t)
-        if d <> invalid then m.seen = d
+        if d <> invalid then
+            for each id in d
+                v = d[id]
+                if type(v) = "roAssociativeArray" then
+                    m.seen[id] = v
+                else
+                    m.seen[id] = { k: str0(v), d: todayNum() }   ' older format: no date, treat as marked today
+                end if
+            end for
+        end if
     end if
     m.menu = m.top.findNode("menu")
     m.menuTitle = m.top.findNode("menuTitle")
@@ -388,17 +397,19 @@ function viewSections() as object
         for each id in idx
             it = idx[id]
             if isWatching(it) then
+                nextIso = firstFuture(str0(it.statusT))
+                if nextIso = "" then nextIso = firstFuture(str0(it.noteT))
+                outToday = (nextIso <> "" and dayNumOf(nextIso) = todayNum())
                 if isSeen(it) then
-                    iso = firstFuture(str0(it.statusT))
-                    if iso = "" then iso = firstFuture(str0(it.noteT))
+                    iso = nextAfterToday(it)
                     if iso <> "" then
                         ' Its next episode is dated: it waits in the schedule under that date.
                         later.Push({ it: it, k: isoKey(iso), g: dateLabel(iso) })
                     else
                         watchedL.Push({ it: it, k: 0 })
                     end if
-                else if it.status = "now" or it.status = "done" then
-                    if it.status = "now" then
+                else if it.status = "now" or it.status = "done" or outToday then
+                    if it.status = "now" or outToday then
                         newL.Push({ it: it, k: -isoKey(firstDate(str0(it.noteT))) })
                     else
                         bingeL.Push({ it: it, k: 0 })
@@ -570,17 +581,49 @@ function epKey(it as object) as string
     return str0(it.status) + "|" + t
 end function
 
+' Still watched unless an episode dated after the day you marked it is out by today.
+' Shows with no dates in their notes fall back to whether the note changed.
 function isSeen(it as object) as boolean
     id = str0(it.id)
     if not m.seen.DoesExist(id) then return false
-    return (m.seen[id] = epKey(it))
+    e = m.seen[id]
+    today = todayNum()
+    dates = datesIn(str0(it.noteT) + " " + str0(it.statusT))
+    for each iso in dates
+        dn = dayNumOf(iso)
+        if dn > e.d and dn <= today then return false
+    end for
+    if dates.Count() > 0 then return true
+    return (e.k = epKey(it))
+end function
+
+' Every {YYYY-MM-DD} date in a note, in order.
+function datesIn(t as string) as object
+    out = []
+    i = 1
+    while true
+        a = Instr(i, t, "{")
+        if a = 0 then exit while
+        if Mid(t, a + 11, 1) = "}" then out.Push(Mid(t, a + 1, 10))
+        i = a + 1
+    end while
+    return out
+end function
+
+' The first date after today in a show's notes ("" if none): when a watched show's next episode is out.
+function nextAfterToday(it as object) as string
+    today = todayNum()
+    for each iso in datesIn(str0(it.statusT) + " " + str0(it.noteT))
+        if dayNumOf(iso) > today then return iso
+    end for
+    return ""
 end function
 
 ' Takes a show off Tonight until its next episode. False if the show isn't in the feed.
 function markWatched(id as string, title as string) as boolean
     it = allItems()[id]
     if it = invalid then return false
-    m.seen[id] = epKey(it)
+    m.seen[id] = { k: epKey(it), d: todayNum() }
     saveSeen()
     if it.status = "now" then
         showToast(title + " is off Tonight until the next episode")
@@ -602,7 +645,7 @@ sub pruneSeen()
     for each id in m.seen.Keys()
         it = idx[id]
         stale = (it = invalid)
-        if not stale then stale = (epKey(it) <> m.seen[id])
+        if not stale then stale = not isSeen(it)
         if stale then
             m.seen.Delete(id)
             changed = true
@@ -660,7 +703,11 @@ sub render()
                 btn = ""   ' no row button: OK opens the popup (Watch now / Mark as watched / Remove)
                 stText = statusOf(it)
                 stKey = str0(it.status)
-                if sec.key = "watched" then
+                if sec.key = "tonight" and (stKey = "soon" or stKey = "wait") then
+                    ' Its new episode is out today.
+                    stText = "New episode"
+                    stKey = "now"
+                else if sec.key = "watched" then
                     stText = "Watched"
                     stKey = "seen"
                 else if sec.key = "later" and isSeen(it) then
@@ -926,7 +973,13 @@ sub openMenu(n as object, from as string)
         ' Mark as watched: only for a show you can watch tonight that isn't marked already.
         it = allItems()[n.showId]
         if it <> invalid then
-            if (it.status = "now" or it.status = "done") and not isSeen(it) then
+            nextIso = firstFuture(str0(it.statusT))
+            if nextIso = "" then nextIso = firstFuture(str0(it.noteT))
+            outToday = (nextIso <> "" and dayNumOf(nextIso) = todayNum())
+            if isSeen(it) then
+                labels.Push("Not watched yet")
+                m.menuActions.Push("unseen")
+            else if it.status = "now" or it.status = "done" or outToday then
                 labels.Push("Mark as watched")
                 m.menuActions.Push("watched")
             end if
@@ -967,6 +1020,10 @@ sub onMenuSelected()
     end if
     if act = "watched" then
         if not markWatched(n.showId, n.title) then return
+    else if act = "unseen" then
+        if m.seen.DoesExist(n.showId) then m.seen.Delete(n.showId)
+        saveSeen()
+        showToast(n.title + " is back on your list")
     else if act = "add" then
         addMark(n.showId, "watch")
         if n.status = "soon" or n.status = "wait" then
