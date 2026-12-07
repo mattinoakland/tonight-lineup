@@ -379,26 +379,32 @@ function viewSections() as object
     idx = allItems()
     if m.view = 0 then
         ' Tonight List: what you can watch tonight, then your other shows grouped by when they're out.
-        ' A show you've marked Watched leaves Tonight and waits under its next episode's date.
+        ' A show you've marked Watched drops to a Watched section at the bottom, until its next episode is out.
         newL = []
         bingeL = []
         later = []
+        watchedL = []
         for each id in idx
             it = idx[id]
             if isWatching(it) then
-                seen = isSeen(it)
-                if (it.status = "now" or it.status = "done") and not seen then
+                if isSeen(it) then
+                    iso = firstFuture(str0(it.statusT))
+                    if iso = "" then iso = firstFuture(str0(it.noteT))
+                    k = 99999999
+                    if iso <> "" then k = isoKey(iso)
+                    watchedL.Push({ it: it, k: k })
+                else if it.status = "now" or it.status = "done" then
                     if it.status = "now" then
                         newL.Push({ it: it, k: -isoKey(firstDate(str0(it.noteT))) })
                     else
                         bingeL.Push({ it: it, k: 0 })
                     end if
-                else if it.status = "soon" or it.status = "wait" or (seen and it.status = "now") then
+                else if it.status = "soon" or it.status = "wait" then
                     iso = firstFuture(str0(it.statusT))
                     if iso = "" then iso = firstFuture(str0(it.noteT))
                     if iso <> "" then
                         later.Push({ it: it, k: isoKey(iso), g: dateLabel(iso) })
-                    else if not seen then
+                    else
                         g = str0(it.whenGroup)
                         if g = "" or g = "No date yet" then g = "Date not announced"
                         k = 99999999
@@ -425,6 +431,13 @@ function viewSections() as object
             end if
             secs[secs.Count() - 1].items.Push(w.it)
         end for
+        if watchedL.Count() > 0 then
+            wItems = []
+            for each w in sortByK(watchedL)
+                wItems.Push(w.it)
+            end for
+            secs.Push({ key: "watched", title: "Watched", items: wItems })
+        end if
         return secs
     else if m.view = 1 then
         ' Discover: hide anything you've added here.
@@ -566,7 +579,7 @@ function markWatched(id as string, title as string) as boolean
     m.seen[id] = epKey(it)
     saveSeen()
     if it.status = "now" then
-        showToast(title + " is off Tonight until the next episode")
+        showToast(title + " moved to Watched until the next episode")
     else
         showToast("Marked " + title + " watched")
     end if
@@ -643,7 +656,7 @@ sub render()
                 btn = ""   ' no row button: OK opens the popup (Watch now / Mark as watched / Remove)
                 stText = statusOf(it)
                 stKey = str0(it.status)
-                if sec.key <> "tonight" and isSeen(it) then
+                if sec.key = "watched" then
                     stText = "Watched"
                     stKey = "seen"
                 end if
