@@ -38,6 +38,14 @@ const contentIdOf = s => {
   return id ? encodeURIComponent(id) : '';
 };
 
+// Each show's episodes out so far come from its note, or from the last committed feed when the note stops saying.
+const { shiftDates, episodesOf } = require('./episodes.js');
+const prevEps = {};
+try {
+  const old = JSON.parse(require('child_process').execFileSync('git', ['show', 'HEAD:./feed.json'], { cwd: require('path').join(__dirname, '..'), maxBuffer: 1e8, stdio: ['ignore', 'pipe', 'ignore'] }));
+  for (const secs of [old.sections || [], ...Object.values(old.views || {})]) for (const sec of secs) for (const it of sec.items || []) if (it.eps) prevEps[it.id] = it.eps;
+} catch (e) { console.error('No earlier feed to carry episodes from: ' + e.message.split('\n')[0]); }
+
 const CH = { netflix: '12', hulu: '2285', disney: '291097', prime: '13', hbomax: '61322', peacock: '593099', paramount: '31440', apple: '551012' };
 const ST = { now: 'New episodes', soon: 'Coming soon', wait: 'Waiting', done: 'Ready to binge' };
 const slug = s => String(s).toLowerCase().normalize('NFD').replace(/[^a-z0-9]+/g, '-').replace(/^-|-$/g, '');
@@ -117,10 +125,12 @@ function tokenize(note) {
   t = t.replace(/;\s*next (\{[\d-]+\})/g, '; new episode $1');                          // "next next Friday" reads badly
   return t;
 }
+const todayIso = TODAY.y + '-' + pad(TODAY.m + 1) + '-' + pad(TODAY.d);
 const item = (s, rank) => ({
   id: s.id, t: s.t, appName: s.appName, color: hex(s.color), channelId: CH[s.app] || '', contentId: contentIdOf(s), mediaType: 'series',
   note: s.note || '', genre: s.g || '', status: s.status, statusText: (s.status === 'soon' || s.status === 'wait') && s.when ? whenLabel(s.when) : ST[s.status], score: s.s == null ? '' : String(s.s),
-  noteT: tokenize(s.note), statusT: (s.status === 'soon' || s.status === 'wait') && s.when && s.when.prec === 'day' ? tokOf(s.when.y, s.when.m, s.when.d) : '',
+  noteT: shiftDates(s.id, tokenize(s.note)), eps: episodesOf(shiftDates(s.id, tokenize(s.note)), todayIso, prevEps[s.id]),
+  statusT: (s.status === 'soon' || s.status === 'wait') && s.when && s.when.prec === 'day' ? shiftDates(s.id, tokOf(s.when.y, s.when.m, s.when.d)) : '',
   poster: artOf(s.id, 0, 'w342'), backdrop: artOf(s.id, 1, 'w1280'),
   blurb: s.blurb || '', rank: rank ? String(rank) : '', liked: r[s.id] === 1, watching: !!w[s.id],
   coming: isComing(s), whenKey: s.when ? s.when.key : 99999999, whenGroup: (s.status === 'soon' || s.status === 'wait') ? whenGroup(s.when) : ''

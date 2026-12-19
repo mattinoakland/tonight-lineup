@@ -57,9 +57,9 @@
     <Group id="menu" visible="false">
       <Rectangle width="1920" height="1080" color="0x000000B8" />
       <Rectangle id="menuBg" translation="[610,300]" width="700" height="480" color="0x1E1E1EFF" />
-      <Label id="menuTitle" translation="[660,340]" width="600" height="60" color="0xF2F2F2FF" />
+      <Label id="menuTitle" translation="[660,330]" width="600" height="110" wrap="true" vertAlign="center" color="0xF2F2F2FF" />
       <LabelList id="menuList"
-        translation="[660,430]"
+        translation="[660,470]"
         itemSize="[600,80]"
         itemSpacing="[0,16]"
         numRows="3"

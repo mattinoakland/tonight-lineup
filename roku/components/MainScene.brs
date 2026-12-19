@@ -67,21 +67,12 @@ sub init()
     m.warnedNoToken = false
     m.reg = CreateObject("roRegistrySection", "lineup")
     m.marks = loadMarks()  ' id -> { id, act: "watch"|"unwatch", at, sent }
-    m.seen = {}            ' id -> { k: epKey, d: day number } from when you marked it Watched (kept on this TV)
-    t = m.reg.Read("seen")
-    if t <> "" then
-        d = ParseJson(t)
-        if d <> invalid then
-            for each id in d
-                v = d[id]
-                if type(v) = "roAssociativeArray" then
-                    m.seen[id] = v
-                else
-                    m.seen[id] = { k: str0(v), d: todayNum() }   ' older format: no date, treat as marked today
-                end if
-            end for
-        end if
-    end if
+    ' What you've watched, kept on this TV. id -> { e: last episode watched (season * 1000 + episode, 0 if unknown),
+    ' p: the one before that mark, k: epKey, d: day number of the mark }
+    m.seen = loadSeen()
+    m.open = readAA("open")   ' id -> true: was out and unwatched, so it stays on Tonight until marked
+    m.ask = readAA("ask")     ' the show last opened with Watch now: { id, title, v, at }
+    m.asked = false
     m.menu = m.top.findNode("menu")
     m.menuTitle = m.top.findNode("menuTitle")
     m.menuBg = m.top.findNode("menuBg")
@@ -237,13 +228,56 @@ sub onFeed()
     print "[feed] loaded, generated "; str0(m.data.generatedAt); " via "; str0(m.data.feedVia)
     pruneMarks()
     pruneSeen()
+    trackOpen()
     render()
     ' First load: start in the rows (or the list), not on the tabs.
     if first then exitTabs()
+    if first then askIfFinished()
     sendPending()
 end sub
 
 ' ---------- marks made on this TV ----------
+
+function readAA(key as string) as object
+    t = m.reg.Read(key)
+    if t <> "" then
+        d = ParseJson(t)
+        if type(d) = "roAssociativeArray" then return d
+    end if
+    return {}
+end function
+
+sub writeAA(key as string, v as object)
+    m.reg.Write(key, FormatJson(v))
+    m.reg.Flush()
+end sub
+
+' Marks made before episodes were tracked (Dec 6, 2026) have no episode number, and the oldest are just the note.
+' Work out the episode from the note they saved, counting a weekly episode out by the day of the mark.
+function loadSeen() as object
+    out = {}
+    saved = readAA("seen")
+    cutoff = dayNumOf("2026-12-06")
+    changed = false
+    for each id in saved
+        v = saved[id]
+        if type(v) <> "roAssociativeArray" then v = { k: str0(v), d: cutoff }
+        if v.e = invalid then
+            if v.d > cutoff then v.d = cutoff
+            v.e = 0
+            mm = CreateObject("roRegex", "S(\d+)E(\d+) out \{(\d{4}-\d{2}-\d{2})\}", "").Match(str0(v.k))
+            if mm.Count() > 3 then
+                wks = Int((v.d - dayNumOf(mm[3])) / 7)
+                if wks < 0 then wks = 0
+                v.e = Int(Val(mm[1])) * 1000 + Int(Val(mm[2])) + wks
+            end if
+            changed = true
+        end if
+        out[id] = v
+    end for
+    if changed then writeAA("seen", out)
+    return out
+end function
 
 function loadMarks() as object
     t = m.reg.Read("marks")
@@ -388,6 +422,7 @@ function viewSections() as object
     idx = allItems()
     if m.view = 0 then
         ' Tonight List: what you can watch tonight, then your other shows grouped by when they're out.
+        ' Anything out that you haven't marked watched stays in Tonight, whatever date comes next.
         ' A show you've marked Watched leaves Tonight until its next episode is out: it waits under that
         ' episode's date in the schedule, or in a Watched section at the bottom when no date is known.
         newL = []
@@ -408,9 +443,9 @@ function viewSections() as object
                     else
                         watchedL.Push({ it: it, k: 0 })
                     end if
-                else if it.status = "now" or it.status = "done" or outToday then
-                    if it.status = "now" or outToday then
-                        newL.Push({ it: it, k: -isoKey(firstDate(str0(it.noteT))) })
+                else if it.status = "now" or it.status = "done" or outToday or stillOpen(it) then
+                    if it.status <> "done" or toWatch(it) > 0 then
+                        newL.Push({ it: it, k: -lastOutDay(it) })
                     else
                         bingeL.Push({ it: it, k: 0 })
                     end if
@@ -606,9 +641,18 @@ end function
 
 ' Episodes a show's note dates, as { v: season * 1000 + episode, d: day number }:
 ' "S4E5 out {date}", "new episode {date}" (the one after the latest numbered), "S5 premieres {date}".
+' The feed lists them in eps; reading the note is the fallback.
 function episodeEvents(it as object) as object
     t = str0(it.noteT)
     ev = []
+    if it.eps <> invalid then
+        for each x in it.eps
+            dn = 0   ' out, but the day isn't known
+            if x[1] <> "" then dn = dayNumOf(x[1])
+            ev.Push({ v: x[0], d: dn })
+        end for
+        if ev.Count() > 0 then return ev
+    end if
     base = 0
     for each mm in CreateObject("roRegex", "S(\d+)E(\d+) out \{(\d{4}-\d{2}-\d{2})\}", "").MatchAll(t)
         v = Int(Val(mm[1])) * 1000 + Int(Val(mm[2]))
@@ -638,6 +682,87 @@ function latestOut(it as object, withToday as boolean) as integer
     return best
 end function
 
+' The day its newest episode came out (0 if unknown), to sort Tonight newest first.
+function lastOutDay(it as object) as integer
+    today = todayNum()
+    best = 0
+    for each e in episodeEvents(it)
+        if e.d <= today and e.d > best then best = e.d
+    end for
+    if best > 0 then return best
+    for each iso in datesIn(str0(it.noteT))
+        dn = dayNumOf(iso)
+        if dn <= today and dn > best then best = dn
+    end for
+    return best
+end function
+
+' The last episode you marked watched (0 if you haven't, or it has no numbers).
+function watchedThrough(it as object) as integer
+    id = str0(it.id)
+    if not m.seen.DoesExist(id) then return 0
+    return m.seen[id].e
+end function
+
+' The first episode you haven't watched (0 if unknown).
+function nextEp(it as object) as integer
+    done = watchedThrough(it)
+    cur = latestOut(it, true)
+    if done = 0 or cur = 0 then return 0
+    if (done \ 1000) = (cur \ 1000) then return done + 1
+    return (cur \ 1000) * 1000 + 1
+end function
+
+' How many episodes are out that you haven't watched (0 if none, or unknown).
+function toWatch(it as object) as integer
+    cur = latestOut(it, true)
+    first = nextEp(it)
+    if first = 0 or cur < first then return 0
+    return cur - first + 1
+end function
+
+' Not airing this week, but something came out that you never marked: it stays on Tonight.
+function stillOpen(it as object) as boolean
+    if toWatch(it) > 0 then return true
+    if m.open.DoesExist(str0(it.id)) then return true
+    if watchedThrough(it) > 0 or latestOut(it, true) = 0 then return false
+    ' Never marked: only if its latest episode came out since this app has been in use.
+    return lastOutDay(it) >= dayNumOf("2026-12-01")
+end function
+
+' Remember shows that are out and unwatched, so one doesn't slip off Tonight when its season ends.
+sub trackOpen()
+    idx = allItems()
+    changed = false
+    for each id in idx
+        it = idx[id]
+        want = m.open.DoesExist(id)
+        if not isWatching(it) or isSeen(it) then
+            want = false
+        else if it.status = "now" then
+            want = true
+        end if
+        if want <> m.open.DoesExist(id) then
+            if want then m.open[id] = true else m.open.Delete(id)
+            changed = true
+        end if
+    end for
+    if changed then writeAA("open", m.open)
+end sub
+
+' A show's line on the list: "2 to watch: S2E7–S2E8; new episode this Friday" once we know where you are.
+function watchNote(it as object) as string
+    n = 0
+    if isWatching(it) then n = toWatch(it)
+    if n = 0 then return noteOf(it)
+    cur = latestOut(it, true)
+    t = n.ToStr() + " to watch: " + epLabel(nextEp(it))
+    if n > 1 then t = t + "–" + epLabel(cur)
+    iso = nextAfterToday(it)
+    if iso <> "" then t = t + "; new episode " + relDay(iso)
+    return t
+end function
+
 function epLabel(v as integer) as string
     return "S" + (v \ 1000).ToStr() + "E" + (v mod 1000).ToStr()
 end function
@@ -664,16 +789,20 @@ function nextAfterToday(it as object) as string
     return ""
 end function
 
-' Takes a show off Tonight until its next episode. False if the show isn't in the feed.
 ' Takes a show off Tonight until an episode after the one you watched is out.
 ' ep: the episode you watched (season * 1000 + episode); -1 means the latest one out.
 function markWatched(id as string, title as string, ep = -1 as integer) as boolean
     it = allItems()[id]
     if it = invalid then return false
-    if ep < 0 then ep = latestOut(it, true)
-    m.seen[id] = { k: epKey(it), d: todayNum(), e: ep }
+    cur = latestOut(it, true)
+    if ep < 0 then ep = cur
+    m.seen[id] = { k: epKey(it), d: todayNum(), e: ep, p: watchedThrough(it) }
     saveSeen()
-    if it.status = "now" then
+    trackOpen()
+    n = toWatch(it)
+    if n > 0 then
+        showToast(n.ToStr() + " left to watch. Next is " + epLabel(nextEp(it)))
+    else if it.status = "now" then
         showToast(title + " is off Tonight until the next episode")
     else
         showToast("Marked " + title + " watched")
@@ -681,22 +810,38 @@ function markWatched(id as string, title as string, ep = -1 as integer) as boole
     return true
 end function
 
-sub saveSeen()
-    m.reg.Write("seen", FormatJson(m.seen))
-    m.reg.Flush()
+' Undo a mark: back to where you were before it.
+sub unmarkWatched(id as string)
+    if not m.seen.DoesExist(id) then return
+    e = m.seen[id]
+    back = 0
+    if e.p <> invalid then back = e.p
+    if back = 0 and (e.e mod 1000) > 1 then back = e.e - 1
+    if back > 0 then
+        m.seen[id] = { k: "", d: 0, e: back }
+    else
+        m.seen.Delete(id)
+    end if
+    m.open[id] = true
+    writeAA("open", m.open)
+    saveSeen()
 end sub
 
-' Forget Watched marks once a new episode is out (or the show left the feed).
+sub saveSeen()
+    writeAA("seen", m.seen)
+end sub
+
+' Forget marks with no episode number once something new is out. Numbered ones stay: they say where you are.
 sub pruneSeen()
     idx = allItems()
     changed = false
     for each id in m.seen.Keys()
         it = idx[id]
-        stale = (it = invalid)
-        if not stale then stale = not isSeen(it)
-        if stale then
-            m.seen.Delete(id)
-            changed = true
+        if it <> invalid and m.seen[id].e = 0 then
+            if not isSeen(it) then
+                m.seen.Delete(id)
+                changed = true
+            end if
         end if
     end for
     if changed then saveSeen()
@@ -752,8 +897,9 @@ sub render()
                 stText = statusOf(it)
                 stKey = str0(it.status)
                 if sec.key = "tonight" and (stKey = "soon" or stKey = "wait") then
-                    ' Its new episode is out today.
+                    ' Out today, or from a season that ended before you finished it.
                     stText = "New episode"
+                    if lastOutDay(it) < todayNum() - 7 then stText = "Unwatched"
                     stKey = "now"
                 else if sec.key = "watched" then
                     stText = "Watched"
@@ -767,7 +913,7 @@ sub render()
                 n.addFields({
                     isHeader: false, showId: str0(it.id),
                     appName: str0(it.appName), appColor: str0(it.color), channelId: str0(it.channelId),
-                    contentId: str0(it.contentId), mediaType: str0(it.mediaType), note: noteOf(it),
+                    contentId: str0(it.contentId), mediaType: str0(it.mediaType), note: watchNote(it),
                     genre: str0(it.genre), status: stKey, statusText: stText, score: str0(it.score),
                     blurb: str0(it.blurb), rank: str0(it.rank), liked: bool0(it.liked), watching: w,
                     btnText: btn, btnFocus: false, onList: (w and (m.view = 2 or m.view = 3))
@@ -1027,19 +1173,8 @@ sub openMenu(n as object, from as string)
             if isSeen(it) then
                 labels.Push("Not watched yet")
                 m.menuActions.Push("unseen")
-            else if it.status = "now" or it.status = "done" or outToday then
-                withT = latestOut(it, true)
-                before = latestOut(it, false)
-                if withT > before and before > 0 then
-                    ' A new episode is due today: say which one you watched.
-                    labels.Push("Watched " + epLabel(withT) + " (out today)")
-                    m.menuActions.Push("watched")
-                    labels.Push("Watched " + epLabel(before) + " only")
-                    m.menuActions.Push("watchedPrev")
-                else
-                    labels.Push("Mark as watched")
-                    m.menuActions.Push("watched")
-                end if
+            else if it.status = "now" or it.status = "done" or outToday or stillOpen(it) then
+                addWatchedChoices(it, labels, m.menuActions)
             end if
         end if
         labels.Push("Remove from Watch List")
@@ -1048,13 +1183,72 @@ sub openMenu(n as object, from as string)
         labels = ["Add to Watch List", "I've seen it", "Not interested"]
         m.menuActions = ["add", "seen", "pass"]
     end if
+    showMenu(labels)
+end sub
+
+' The ways to say what you've watched: one at a time, or caught up.
+sub addWatchedChoices(it as object, labels as object, acts as object)
+    cur = latestOut(it, true)
+    n = toWatch(it)
+    if n > 0 then
+        labels.Push("Watched " + epLabel(nextEp(it)))
+        acts.Push("watchedNext")
+        if n > 1 then
+            labels.Push("All caught up (" + epLabel(cur) + ")")
+            acts.Push("watched")
+        end if
+    else if cur > 0 and it.status <> "done" then
+        ' We don't know where you are yet.
+        labels.Push("All caught up (" + epLabel(cur) + ")")
+        acts.Push("watched")
+        if (cur mod 1000) > 1 then
+            labels.Push("Only " + epLabel(cur) + " left")
+            acts.Push("watchedPrev")
+        end if
+    else
+        labels.Push("Mark as watched")
+        acts.Push("watched")
+    end if
+end sub
+
+' After Watch now: the next time the app opens, ask whether you finished it.
+sub askIfFinished()
+    if m.asked or m.ask.id = invalid then return
+    if m.menu.visible or m.view <> 4 or m.rowNodes.Count() = 0 then return
+    ' Back within 10 minutes: too soon to have watched it. Ask next time.
+    if CreateObject("roDateTime").AsSeconds() - m.ask.at < 600 then return
+    m.asked = true
+    a = m.ask
+    m.ask = {}
+    writeAA("ask", m.ask)
+    it = allItems()[a.id]
+    if it = invalid then return
+    if not isWatching(it) or isSeen(it) then return
+    n = toWatch(it)
+    if n = 0 and it.status = "done" then return   ' part-way through a binge: nothing useful to ask
+    m.menuNode = { showId: str0(it.id), title: str0(it.t), status: str0(it.status) }
+    m.menuFrom = "ask"
+    m.menuActions = []
+    labels = []
+    if n > 0 then
+        m.menuTitle.text = "Did you finish " + epLabel(nextEp(it)) + " of " + str0(it.t) + "?"
+    else
+        m.menuTitle.text = "Did you finish " + str0(it.t) + "?"
+    end if
+    addWatchedChoices(it, labels, m.menuActions)
+    labels.Push("Not yet")
+    m.menuActions.Push("notyet")
+    showMenu(labels)
+end sub
+
+sub showMenu(labels as object)
     c = CreateObject("roSGNode", "ContentNode")
     for each l in labels
         o = c.CreateChild("ContentNode")
         o.title = l
     end for
     m.menuList.numRows = labels.Count()
-    m.menuBg.height = 160 + labels.Count() * 96
+    m.menuBg.height = 210 + labels.Count() * 96
     m.menuList.content = c
     m.menuList.jumpToItem = 0
     m.menu.visible = true
@@ -1063,7 +1257,7 @@ end sub
 
 sub closeMenu()
     m.menu.visible = false
-    if m.menuFrom = "rows" then m.rows.setFocus(true) else m.list.setFocus(true)
+    if m.menuFrom = "list" then m.list.setFocus(true) else m.rows.setFocus(true)
 end sub
 
 sub onMenuSelected()
@@ -1076,15 +1270,19 @@ sub onMenuSelected()
         launchShow(n)
         return
     end if
-    if act = "watched" then
+    if act = "notyet" then return
+    if act = "watchedNext" then
+        it = allItems()[n.showId]
+        if it = invalid then return
+        if not markWatched(n.showId, n.title, nextEp(it)) then return
+    else if act = "watched" then
         if not markWatched(n.showId, n.title) then return
     else if act = "watchedPrev" then
         it = allItems()[n.showId]
         if it = invalid then return
-        if not markWatched(n.showId, n.title, latestOut(it, false)) then return
+        if not markWatched(n.showId, n.title, latestOut(it, true) - 1) then return
     else if act = "unseen" then
-        if m.seen.DoesExist(n.showId) then m.seen.Delete(n.showId)
-        saveSeen()
+        unmarkWatched(n.showId)
         showToast(n.title + " is back on your list")
     else if act = "add" then
         addMark(n.showId, "watch")
@@ -1105,9 +1303,13 @@ sub onMenuSelected()
             m.seen.Delete(n.showId)
             saveSeen()
         end if
+        if m.open.DoesExist(n.showId) then
+            m.open.Delete(n.showId)
+            writeAA("open", m.open)
+        end if
         showToast("Removed " + n.title + " from your Watch List")
     end if
-    if m.menuFrom = "rows" then
+    if m.menuFrom <> "list" then
         m.keepShow = { id: n.showId, row: m.rowTitles[m.browsePos[0]], col: m.browsePos[1] }
     else
         m.keepIndex = m.list.itemFocused
@@ -1117,6 +1319,8 @@ end sub
 
 sub onLaunched()
     if not m.launchTask.ok then
+        m.ask = {}
+        writeAA("ask", m.ask)
         showToast("Couldn't open " + m.launchName + ". Is it installed?")
     end if
 end sub
@@ -1280,7 +1484,7 @@ sub renderBrowse()
             n.addFields({
                 showId: str0(it.id), poster: str0(it.poster), backdrop: str0(it.backdrop),
                 appName: str0(it.appName), channelId: str0(it.channelId), contentId: str0(it.contentId),
-                mediaType: str0(it.mediaType), status: str0(it.status), statusText: statusOf(it), note: noteOf(it),
+                mediaType: str0(it.mediaType), status: str0(it.status), statusText: statusOf(it), note: watchNote(it),
                 genre: str0(it.genre), score: str0(it.score), blurb: str0(it.blurb), watching: isWatching(it),
                 showCheck: (isWatching(it) and r.title <> "Watch List")
             })
@@ -1384,6 +1588,14 @@ sub launchShow(n as object)
     m.launchTask.target = { channelId: n.channelId, contentId: n.contentId, mediaType: n.mediaType }
     m.launchTask.observeField("done", "onLaunched")
     m.launchName = n.appName
+    ' Saved before the app closes, so it can ask about it next time.
+    it = allItems()[n.showId]
+    if it <> invalid then
+        if isWatching(it) and not isSeen(it) then
+            m.ask = { id: n.showId, at: CreateObject("roDateTime").AsSeconds() }
+            writeAA("ask", m.ask)
+        end if
+    end if
     m.launchTask.control = "run"
 end sub
 

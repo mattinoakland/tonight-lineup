@@ -29,7 +29,13 @@
      "watching": true,
      "coming": false,
      "whenKey": 99999999,
-     "whenGroup": ""
+     "whenGroup": "",
+     "eps": [
+      [
+       1002,
+       "2026-12-18"
+      ]
+     ]
     },
     {
      "id": "paramount:cupertino",
@@ -54,7 +60,17 @@
      "watching": true,
      "coming": false,
      "whenKey": 99999999,
-     "whenGroup": ""
+     "whenGroup": "",
+     "eps": [
+      [
+       1009,
+       "2026-12-03"
+      ],
+      [
+       1010,
+       "2027-01-17"
+      ]
+     ]
     },
     {
      "id": "paramount:dexter-resurrection",
@@ -69,7 +85,7 @@
      "status": "now",
      "statusText": "New episodes",
      "score": "87",
-     "noteT": "S2E7 out {2026-12-13}; new episode {2026-12-20}",
+     "noteT": "S2E7 out {2026-12-11}; new episode {2026-12-18}",
      "statusT": "",
      "poster": "https://image.tmdb.org/t/p/w342/o2Oyi3boT100bY5kCP4MBiTeetO.jpg",
      "backdrop": "https://image.tmdb.org/t/p/w1280/vcpj6rRDS93ImHCLPY8bwBuFGjR.jpg",
@@ -79,7 +95,17 @@
      "watching": true,
      "coming": false,
      "whenKey": 99999999,
-     "whenGroup": ""
+     "whenGroup": "",
+     "eps": [
+      [
+       2007,
+       "2026-12-11"
+      ],
+      [
+       2008,
+       "2026-12-18"
+      ]
+     ]
     },
     {
      "id": "hulu:only-murders-in-the-building",
@@ -104,7 +130,17 @@
      "watching": true,
      "coming": false,
      "whenKey": 99999999,
-     "whenGroup": ""
+     "whenGroup": "",
+     "eps": [
+      [
+       6004,
+       "2026-12-15"
+      ],
+      [
+       6005,
+       "2026-12-22"
+      ]
+     ]
     },
     {
      "id": "hbomax:c-b-strike",
@@ -129,7 +165,8 @@
      "watching": true,
      "coming": false,
      "whenKey": 99999999,
-     "whenGroup": ""
+     "whenGroup": "",
+     "eps": []
     },
     {
      "id": "prime:maxton-hall",
@@ -154,7 +191,17 @@
      "watching": true,
      "coming": false,
      "whenKey": 99999999,
-     "whenGroup": ""
+     "whenGroup": "",
+     "eps": [
+      [
+       3004,
+       "2026-12-16"
+      ],
+      [
+       3005,
+       "2026-12-23"
+      ]
+     ]
     },
     {
      "id": "apple:bad-monkey",
@@ -179,7 +226,17 @@
      "watching": true,
      "coming": false,
      "whenKey": 99999999,
-     "whenGroup": ""
+     "whenGroup": "",
+     "eps": [
+      [
+       2003,
+       "2026-12-15"
+      ],
+      [
+       2004,
+       "2026-12-22"
+      ]
+     ]
     },
     {
      "id": "apple:nocturne",
@@ -204,7 +261,17 @@
      "watching": true,
      "coming": false,
      "whenKey": 99999999,
-     "whenGroup": ""
+     "whenGroup": "",
+     "eps": [
+      [
+       1009,
+       "2026-12-17"
+      ],
+      [
+       1010,
+       "2026-12-24"
+      ]
+     ]
     },
     {
      "id": "paramount:tulsa-king",
@@ -229,7 +296,13 @@
      "watching": true,
      "coming": false,
      "whenKey": 99999999,
-     "whenGroup": ""
+     "whenGroup": "",
+     "eps": [
+      [
+       4010,
+       "2026-12-18"
+      ]
+     ]
     },
     {
      "id": "hbomax:the-gilded-age",
@@ -254,7 +327,17 @@
      "watching": true,
      "coming": false,
      "whenKey": 99999999,
-     "whenGroup": ""
+     "whenGroup": "",
+     "eps": [
+      [
+       4007,
+       "2026-12-13"
+      ],
+      [
+       4008,
+       "2026-12-20"
+      ]
+     ]
     }
    ]
   },
@@ -285,7 +368,8 @@
      "watching": true,
      "coming": false,
      "whenKey": 99999999,
-     "whenGroup": ""
+     "whenGroup": "",
+     "eps": []
     },
     {
      "id": "disney:andor",
@@ -310,7 +394,8 @@
      "watching": true,
      "coming": false,
      "whenKey": 99999999,
-     "whenGroup": ""
+     "whenGroup": "",
+     "eps": []
     },
     {
      "id": "hbomax:the-penguin",
@@ -335,7 +420,8 @@
      "watching": true,
      "coming": false,
      "whenKey": 99999999,
-     "whenGroup": ""
+     "whenGroup": "",
+     "eps": []
     },
     {
      "id": "hulu:the-bear",
@@ -360,7 +446,8 @@
      "watching": true,
      "coming": false,
      "whenKey": 99999999,
-     "whenGroup": ""
+     "whenGroup": "",
+     "eps": []
     },
     {
      "id": "disney:the-mandalorian",
@@ -385,7 +472,8 @@
      "watching": true,
      "coming": false,
      "whenKey": 99999999,
-     "whenGroup": ""
+     "whenGroup": "",
+     "eps": []
     },
     {
      "id": "netflix:pride-and-prejudice",
@@ -410,7 +498,13 @@
      "watching": true,
      "coming": false,
      "whenKey": 99999999,
-     "whenGroup": ""
+     "whenGroup": "",
+     "eps": [
+      [
+       1006,
+       "2026-12-03"
+      ]
+     ]
     }
    ]
   }
@@ -444,7 +538,13 @@
       "watching": true,
       "coming": true,
       "whenKey": 20261124,
-      "whenGroup": "December"
+      "whenGroup": "December",
+      "eps": [
+       [
+        6001,
+        "2026-12-24"
+       ]
+      ]
      },
      {
       "id": "hbomax:harry-potter",
@@ -469,7 +569,13 @@
       "watching": true,
       "coming": true,
       "whenKey": 20261125,
-      "whenGroup": "December"
+      "whenGroup": "December",
+      "eps": [
+       [
+        1002,
+        "2026-12-25"
+       ]
+      ]
      },
      {
       "id": "netflix:mayfair-witches",
@@ -494,7 +600,13 @@
       "watching": false,
       "coming": true,
       "whenKey": 20261130,
-      "whenGroup": "December"
+      "whenGroup": "December",
+      "eps": [
+       [
+        3001,
+        "2026-12-30"
+       ]
+      ]
      },
      {
       "id": "prime:reacher",
@@ -519,7 +631,8 @@
       "watching": true,
       "coming": true,
       "whenKey": 20261132,
-      "whenGroup": "December"
+      "whenGroup": "December",
+      "eps": []
      }
     ]
    },
@@ -550,7 +663,13 @@
       "watching": false,
       "coming": true,
       "whenKey": 20270001,
-      "whenGroup": "January 2027"
+      "whenGroup": "January 2027",
+      "eps": [
+       [
+        3001,
+        "2027-01-01"
+       ]
+      ]
      },
      {
       "id": "hbomax:doctor-foster",
@@ -575,7 +694,13 @@
       "watching": false,
       "coming": true,
       "whenKey": 20270001,
-      "whenGroup": "January 2027"
+      "whenGroup": "January 2027",
+      "eps": [
+       [
+        3001,
+        "2027-01-01"
+       ]
+      ]
      },
      {
       "id": "prime:unforgotten",
@@ -600,7 +725,13 @@
       "watching": false,
       "coming": true,
       "whenKey": 20270003,
-      "whenGroup": "January 2027"
+      "whenGroup": "January 2027",
+      "eps": [
+       [
+        7001,
+        "2027-01-03"
+       ]
+      ]
      },
      {
       "id": "hbomax:silent-witness",
@@ -625,7 +756,13 @@
       "watching": false,
       "coming": true,
       "whenKey": 20270004,
-      "whenGroup": "January 2027"
+      "whenGroup": "January 2027",
+      "eps": [
+       [
+        30001,
+        "2027-01-04"
+       ]
+      ]
      },
      {
       "id": "hulu:high-potential",
@@ -650,7 +787,13 @@
       "watching": false,
       "coming": true,
       "whenKey": 20270005,
-      "whenGroup": "January 2027"
+      "whenGroup": "January 2027",
+      "eps": [
+       [
+        3001,
+        "2027-01-05"
+       ]
+      ]
      },
      {
       "id": "hulu:will-trent",
@@ -675,7 +818,13 @@
       "watching": false,
       "coming": true,
       "whenKey": 20270005,
-      "whenGroup": "January 2027"
+      "whenGroup": "January 2027",
+      "eps": [
+       [
+        5001,
+        "2027-01-05"
+       ]
+      ]
      },
      {
       "id": "prime:baywatch",
@@ -700,7 +849,13 @@
       "watching": false,
       "coming": true,
       "whenKey": 20270006,
-      "whenGroup": "January 2027"
+      "whenGroup": "January 2027",
+      "eps": [
+       [
+        1001,
+        "2027-01-06"
+       ]
+      ]
      },
      {
       "id": "hulu:the-rookie",
@@ -725,7 +880,13 @@
       "watching": false,
       "coming": true,
       "whenKey": 20270006,
-      "whenGroup": "January 2027"
+      "whenGroup": "January 2027",
+      "eps": [
+       [
+        9001,
+        "2027-01-06"
+       ]
+      ]
      },
      {
       "id": "prime:wild-cards",
@@ -750,7 +911,13 @@
       "watching": false,
       "coming": true,
       "whenKey": 20270006,
-      "whenGroup": "January 2027"
+      "whenGroup": "January 2027",
+      "eps": [
+       [
+        4001,
+        "2027-01-06"
+       ]
+      ]
      },
      {
       "id": "hulu:shifting-gears",
@@ -775,7 +942,13 @@
       "watching": false,
       "coming": true,
       "whenKey": 20270006,
-      "whenGroup": "January 2027"
+      "whenGroup": "January 2027",
+      "eps": [
+       [
+        3001,
+        "2027-01-06"
+       ]
+      ]
      },
      {
       "id": "hulu:am-i-being-unreasonable",
@@ -800,7 +973,13 @@
       "watching": false,
       "coming": true,
       "whenKey": 20270007,
-      "whenGroup": "January 2027"
+      "whenGroup": "January 2027",
+      "eps": [
+       [
+        3001,
+        "2027-01-07"
+       ]
+      ]
      },
      {
       "id": "hbomax:the-pitt",
@@ -825,7 +1004,13 @@
       "watching": true,
       "coming": true,
       "whenKey": 20270007,
-      "whenGroup": "January 2027"
+      "whenGroup": "January 2027",
+      "eps": [
+       [
+        3001,
+        "2027-01-07"
+       ]
+      ]
      },
      {
       "id": "hulu:grey-s-anatomy",
@@ -850,7 +1035,17 @@
       "watching": false,
       "coming": true,
       "whenKey": 20270007,
-      "whenGroup": "January 2027"
+      "whenGroup": "January 2027",
+      "eps": [
+       [
+        23006,
+        ""
+       ],
+       [
+        23007,
+        "2027-01-07"
+       ]
+      ]
      },
      {
       "id": "hulu:9-1-1",
@@ -875,7 +1070,17 @@
       "watching": false,
       "coming": true,
       "whenKey": 20270007,
-      "whenGroup": "January 2027"
+      "whenGroup": "January 2027",
+      "eps": [
+       [
+        10006,
+        ""
+       ],
+       [
+        10007,
+        "2027-01-07"
+       ]
+      ]
      },
      {
       "id": "hulu:9-1-1-nashville",
@@ -900,7 +1105,17 @@
       "watching": false,
       "coming": true,
       "whenKey": 20270007,
-      "whenGroup": "January 2027"
+      "whenGroup": "January 2027",
+      "eps": [
+       [
+        2006,
+        ""
+       ],
+       [
+        2007,
+        "2027-01-07"
+       ]
+      ]
      },
      {
       "id": "prime:would-i-lie-to-you",
@@ -925,7 +1140,13 @@
       "watching": false,
       "coming": true,
       "whenKey": 20270008,
-      "whenGroup": "January 2027"
+      "whenGroup": "January 2027",
+      "eps": [
+       [
+        20001,
+        "2027-01-08"
+       ]
+      ]
      },
      {
       "id": "prime:finding-your-roots",
@@ -950,7 +1171,13 @@
       "watching": false,
       "coming": true,
       "whenKey": 20270012,
-      "whenGroup": "January 2027"
+      "whenGroup": "January 2027",
+      "eps": [
+       [
+        13001,
+        "2027-01-12"
+       ]
+      ]
      },
      {
       "id": "disney:your-friendly-neighborhood-spider-man",
@@ -975,7 +1202,13 @@
       "watching": false,
       "coming": true,
       "whenKey": 20270013,
-      "whenGroup": "January 2027"
+      "whenGroup": "January 2027",
+      "eps": [
+       [
+        2001,
+        "2027-01-13"
+       ]
+      ]
      },
      {
       "id": "netflix:3-body-problem",
@@ -1000,7 +1233,13 @@
       "watching": false,
       "coming": true,
       "whenKey": 20270014,
-      "whenGroup": "January 2027"
+      "whenGroup": "January 2027",
+      "eps": [
+       [
+        2001,
+        "2027-01-14"
+       ]
+      ]
      },
      {
       "id": "paramount:mayor-of-kingstown",
@@ -1025,7 +1264,13 @@
       "watching": false,
       "coming": true,
       "whenKey": 20270015,
-      "whenGroup": "January 2027"
+      "whenGroup": "January 2027",
+      "eps": [
+       [
+        5001,
+        "2027-01-15"
+       ]
+      ]
      },
      {
       "id": "peacock:saturday-night-live-uk",
@@ -1050,7 +1295,17 @@
       "watching": false,
       "coming": true,
       "whenKey": 20270016,
-      "whenGroup": "January 2027"
+      "whenGroup": "January 2027",
+      "eps": [
+       [
+        2006,
+        ""
+       ],
+       [
+        2007,
+        "2027-01-16"
+       ]
+      ]
      }
     ]
    },
@@ -1081,7 +1336,8 @@
       "watching": false,
       "coming": true,
       "whenKey": 20270119,
-      "whenGroup": "February 2027"
+      "whenGroup": "February 2027",
+      "eps": []
      },
      {
       "id": "hbomax:a-knight-of-the-seven-kingdoms",
@@ -1106,7 +1362,13 @@
       "watching": true,
       "coming": true,
       "whenKey": 20270121,
-      "whenGroup": "February 2027"
+      "whenGroup": "February 2027",
+      "eps": [
+       [
+        2001,
+        "2027-02-21"
+       ]
+      ]
      }
     ]
    },
@@ -1137,7 +1399,13 @@
       "watching": true,
       "coming": true,
       "whenKey": 20270217,
-      "whenGroup": "March 2027"
+      "whenGroup": "March 2027",
+      "eps": [
+       [
+        2001,
+        "2027-03-17"
+       ]
+      ]
      },
      {
       "id": "apple:the-morning-show",
@@ -1162,7 +1430,13 @@
       "watching": false,
       "coming": true,
       "whenKey": 20270231,
-      "whenGroup": "March 2027"
+      "whenGroup": "March 2027",
+      "eps": [
+       [
+        5002,
+        "2027-03-31"
+       ]
+      ]
      }
     ]
    },
@@ -1193,7 +1467,8 @@
       "watching": true,
       "coming": true,
       "whenKey": 20270326,
-      "whenGroup": "April 2027"
+      "whenGroup": "April 2027",
+      "eps": []
      }
     ]
    },
@@ -1224,7 +1499,13 @@
       "watching": true,
       "coming": true,
       "whenKey": 20270609,
-      "whenGroup": "July 2027"
+      "whenGroup": "July 2027",
+      "eps": [
+       [
+        4001,
+        "2027-07-09"
+       ]
+      ]
      }
     ]
    },
@@ -1255,7 +1536,8 @@
       "watching": true,
       "coming": true,
       "whenKey": 20271132,
-      "whenGroup": "Sometime in 2027"
+      "whenGroup": "Sometime in 2027",
+      "eps": []
      },
      {
       "id": "apple:severance",
@@ -1280,7 +1562,8 @@
       "watching": true,
       "coming": true,
       "whenKey": 20271132,
-      "whenGroup": "Sometime in 2027"
+      "whenGroup": "Sometime in 2027",
+      "eps": []
      },
      {
       "id": "apple:pluribus",
@@ -1305,7 +1588,8 @@
       "watching": true,
       "coming": true,
       "whenKey": 20271132,
-      "whenGroup": "Sometime in 2027"
+      "whenGroup": "Sometime in 2027",
+      "eps": []
      },
      {
       "id": "hbomax:the-last-of-us",
@@ -1330,7 +1614,8 @@
       "watching": true,
       "coming": true,
       "whenKey": 20271132,
-      "whenGroup": "Sometime in 2027"
+      "whenGroup": "Sometime in 2027",
+      "eps": []
      },
      {
       "id": "hbomax:industry",
@@ -1355,7 +1640,8 @@
       "watching": true,
       "coming": true,
       "whenKey": 20271132,
-      "whenGroup": "Sometime in 2027"
+      "whenGroup": "Sometime in 2027",
+      "eps": []
      },
      {
       "id": "apple:shrinking",
@@ -1380,7 +1666,8 @@
       "watching": true,
       "coming": true,
       "whenKey": 20271132,
-      "whenGroup": "Sometime in 2027"
+      "whenGroup": "Sometime in 2027",
+      "eps": []
      },
      {
       "id": "hbomax:the-white-lotus",
@@ -1405,7 +1692,8 @@
       "watching": true,
       "coming": true,
       "whenKey": 20271132,
-      "whenGroup": "Sometime in 2027"
+      "whenGroup": "Sometime in 2027",
+      "eps": []
      },
      {
       "id": "hbomax:task",
@@ -1430,7 +1718,8 @@
       "watching": true,
       "coming": true,
       "whenKey": 20271132,
-      "whenGroup": "Sometime in 2027"
+      "whenGroup": "Sometime in 2027",
+      "eps": []
      },
      {
       "id": "apple:foundation",
@@ -1455,7 +1744,8 @@
       "watching": true,
       "coming": true,
       "whenKey": 20271132,
-      "whenGroup": "Sometime in 2027"
+      "whenGroup": "Sometime in 2027",
+      "eps": []
      },
      {
       "id": "netflix:bridgerton",
@@ -1480,7 +1770,8 @@
       "watching": true,
       "coming": true,
       "whenKey": 20271132,
-      "whenGroup": "Sometime in 2027"
+      "whenGroup": "Sometime in 2027",
+      "eps": []
      },
      {
       "id": "paramount:landman",
@@ -1505,7 +1796,8 @@
       "watching": true,
       "coming": true,
       "whenKey": 20271132,
-      "whenGroup": "Sometime in 2027"
+      "whenGroup": "Sometime in 2027",
+      "eps": []
      }
     ]
    },
@@ -1536,7 +1828,13 @@
       "watching": false,
       "coming": true,
       "whenKey": 20280231,
-      "whenGroup": "March 2028"
+      "whenGroup": "March 2028",
+      "eps": [
+       [
+        6006,
+        "2026-12-06"
+       ]
+      ]
      }
     ]
    },
@@ -1567,7 +1865,13 @@
       "watching": true,
       "coming": false,
       "whenKey": 99999999,
-      "whenGroup": "No date yet"
+      "whenGroup": "No date yet",
+      "eps": [
+       [
+        1008,
+        "2026-12-01"
+       ]
+      ]
      },
      {
       "id": "hulu:fargo",
@@ -1592,7 +1896,8 @@
       "watching": true,
       "coming": false,
       "whenKey": 99999999,
-      "whenGroup": "No date yet"
+      "whenGroup": "No date yet",
+      "eps": []
      },
      {
       "id": "netflix:beef",
@@ -1617,7 +1922,8 @@
       "watching": true,
       "coming": false,
       "whenKey": 99999999,
-      "whenGroup": "No date yet"
+      "whenGroup": "No date yet",
+      "eps": []
      },
      {
       "id": "apple:ted-lasso",
@@ -1642,7 +1948,8 @@
       "watching": true,
       "coming": false,
       "whenKey": 99999999,
-      "whenGroup": "No date yet"
+      "whenGroup": "No date yet",
+      "eps": []
      },
      {
       "id": "hulu:the-lowdown",
@@ -1667,7 +1974,8 @@
       "watching": true,
       "coming": false,
       "whenKey": 99999999,
-      "whenGroup": "No date yet"
+      "whenGroup": "No date yet",
+      "eps": []
      },
      {
       "id": "hbomax:the-chair-company",
@@ -1692,7 +2000,8 @@
       "watching": true,
       "coming": false,
       "whenKey": 99999999,
-      "whenGroup": "No date yet"
+      "whenGroup": "No date yet",
+      "eps": []
      },
      {
       "id": "hulu:alien-earth",
@@ -1717,7 +2026,8 @@
       "watching": true,
       "coming": false,
       "whenKey": 99999999,
-      "whenGroup": "No date yet"
+      "whenGroup": "No date yet",
+      "eps": []
      },
      {
       "id": "apple:widow-s-bay",
@@ -1742,7 +2052,8 @@
       "watching": true,
       "coming": false,
       "whenKey": 99999999,
-      "whenGroup": "No date yet"
+      "whenGroup": "No date yet",
+      "eps": []
      },
      {
       "id": "netflix:black-mirror",
@@ -1767,7 +2078,8 @@
       "watching": true,
       "coming": false,
       "whenKey": 99999999,
-      "whenGroup": "No date yet"
+      "whenGroup": "No date yet",
+      "eps": []
      },
      {
       "id": "hulu:rivals",
@@ -1792,7 +2104,13 @@
       "watching": true,
       "coming": false,
       "whenKey": 99999999,
-      "whenGroup": "No date yet"
+      "whenGroup": "No date yet",
+      "eps": [
+       [
+        2012,
+        "2026-12-02"
+       ]
+      ]
      },
      {
       "id": "netflix:nobody-wants-this",
@@ -1817,7 +2135,8 @@
       "watching": true,
       "coming": false,
       "whenKey": 99999999,
-      "whenGroup": "No date yet"
+      "whenGroup": "No date yet",
+      "eps": []
      },
      {
       "id": "paramount:lioness",
@@ -1842,7 +2161,8 @@
       "watching": true,
       "coming": false,
       "whenKey": 99999999,
-      "whenGroup": "No date yet"
+      "whenGroup": "No date yet",
+      "eps": []
      },
      {
       "id": "paramount:mobland",
@@ -1867,7 +2187,8 @@
       "watching": true,
       "coming": false,
       "whenKey": 99999999,
-      "whenGroup": "No date yet"
+      "whenGroup": "No date yet",
+      "eps": []
      },
      {
       "id": "hbomax:euphoria",
@@ -1892,7 +2213,8 @@
       "watching": true,
       "coming": false,
       "whenKey": 99999999,
-      "whenGroup": "No date yet"
+      "whenGroup": "No date yet",
+      "eps": []
      }
     ]
    }
@@ -1925,7 +2247,17 @@
       "watching": false,
       "coming": false,
       "whenKey": 99999999,
-      "whenGroup": ""
+      "whenGroup": "",
+      "eps": [
+       [
+        4004,
+        "2026-12-13"
+       ],
+       [
+        4005,
+        "2026-12-20"
+       ]
+      ]
      },
      {
       "id": "hulu:the-rookie",
@@ -1950,7 +2282,13 @@
       "watching": false,
       "coming": true,
       "whenKey": 20270006,
-      "whenGroup": "January 2027"
+      "whenGroup": "January 2027",
+      "eps": [
+       [
+        9001,
+        "2027-01-06"
+       ]
+      ]
      },
      {
       "id": "hulu:tyler-perry-s-sistas",
@@ -1975,7 +2313,13 @@
       "watching": false,
       "coming": false,
       "whenKey": 99999999,
-      "whenGroup": ""
+      "whenGroup": "",
+      "eps": [
+       [
+        10022,
+        "2026-12-16"
+       ]
+      ]
      },
      {
       "id": "peacock:chicago-p-d",
@@ -2000,7 +2344,17 @@
       "watching": false,
       "coming": false,
       "whenKey": 99999999,
-      "whenGroup": ""
+      "whenGroup": "",
+      "eps": [
+       [
+        14008,
+        "2026-12-09"
+       ],
+       [
+        14009,
+        "2027-01-06"
+       ]
+      ]
      },
      {
       "id": "peacock:chicago-fire",
@@ -2025,7 +2379,17 @@
       "watching": false,
       "coming": false,
       "whenKey": 99999999,
-      "whenGroup": ""
+      "whenGroup": "",
+      "eps": [
+       [
+        15008,
+        "2026-12-09"
+       ],
+       [
+        15009,
+        "2027-01-06"
+       ]
+      ]
      },
      {
       "id": "paramount:cia",
@@ -2050,7 +2414,17 @@
       "watching": false,
       "coming": false,
       "whenKey": 99999999,
-      "whenGroup": ""
+      "whenGroup": "",
+      "eps": [
+       [
+        2010,
+        "2026-12-14"
+       ],
+       [
+        2011,
+        "2027-01-25"
+       ]
+      ]
      },
      {
       "id": "hulu:high-potential",
@@ -2075,7 +2449,13 @@
       "watching": false,
       "coming": true,
       "whenKey": 20270005,
-      "whenGroup": "January 2027"
+      "whenGroup": "January 2027",
+      "eps": [
+       [
+        3001,
+        "2027-01-05"
+       ]
+      ]
      },
      {
       "id": "hulu:grey-s-anatomy",
@@ -2100,7 +2480,17 @@
       "watching": false,
       "coming": true,
       "whenKey": 20270007,
-      "whenGroup": "January 2027"
+      "whenGroup": "January 2027",
+      "eps": [
+       [
+        23006,
+        ""
+       ],
+       [
+        23007,
+        "2027-01-07"
+       ]
+      ]
      },
      {
       "id": "hulu:9-1-1",
@@ -2125,7 +2515,17 @@
       "watching": false,
       "coming": true,
       "whenKey": 20270007,
-      "whenGroup": "January 2027"
+      "whenGroup": "January 2027",
+      "eps": [
+       [
+        10006,
+        ""
+       ],
+       [
+        10007,
+        "2027-01-07"
+       ]
+      ]
      },
      {
       "id": "peacock:chicago-med",
@@ -2150,7 +2550,17 @@
       "watching": false,
       "coming": false,
       "whenKey": 99999999,
-      "whenGroup": ""
+      "whenGroup": "",
+      "eps": [
+       [
+        12008,
+        "2026-12-09"
+       ],
+       [
+        12009,
+        "2027-01-06"
+       ]
+      ]
      },
      {
       "id": "paramount:ghosts",
@@ -2175,7 +2585,17 @@
       "watching": false,
       "coming": false,
       "whenKey": 99999999,
-      "whenGroup": ""
+      "whenGroup": "",
+      "eps": [
+       [
+        6004,
+        "2026-12-10"
+       ],
+       [
+        6005,
+        "2027-01-21"
+       ]
+      ]
      },
      {
       "id": "hulu:the-simpsons",
@@ -2200,7 +2620,17 @@
       "watching": false,
       "coming": false,
       "whenKey": 99999999,
-      "whenGroup": ""
+      "whenGroup": "",
+      "eps": [
+       [
+        38011,
+        "2026-12-13"
+       ],
+       [
+        38012,
+        "2026-12-20"
+       ]
+      ]
      },
      {
       "id": "paramount:fire-country",
@@ -2225,7 +2655,17 @@
       "watching": false,
       "coming": false,
       "whenKey": 99999999,
-      "whenGroup": ""
+      "whenGroup": "",
+      "eps": [
+       [
+        5008,
+        "2026-12-18"
+       ],
+       [
+        5009,
+        "2027-01-08"
+       ]
+      ]
      },
      {
       "id": "paramount:georgie-mandy-s-first-marriage",
@@ -2250,7 +2690,17 @@
       "watching": false,
       "coming": false,
       "whenKey": 99999999,
-      "whenGroup": ""
+      "whenGroup": "",
+      "eps": [
+       [
+        3009,
+        "2026-12-10"
+       ],
+       [
+        3010,
+        "2027-01-14"
+       ]
+      ]
      },
      {
       "id": "paramount:marshals",
@@ -2275,7 +2725,17 @@
       "watching": false,
       "coming": false,
       "whenKey": 99999999,
-      "whenGroup": ""
+      "whenGroup": "",
+      "eps": [
+       [
+        2009,
+        "2026-12-06"
+       ],
+       [
+        2010,
+        "2027-01-17"
+       ]
+      ]
      },
      {
       "id": "peacock:law-order-special-victims-unit",
@@ -2300,7 +2760,17 @@
       "watching": false,
       "coming": false,
       "whenKey": 99999999,
-      "whenGroup": ""
+      "whenGroup": "",
+      "eps": [
+       [
+        28007,
+        "2026-12-03"
+       ],
+       [
+        28008,
+        "2027-01-07"
+       ]
+      ]
      },
      {
       "id": "prime:finding-your-roots",
@@ -2325,7 +2795,13 @@
       "watching": false,
       "coming": true,
       "whenKey": 20270012,
-      "whenGroup": "January 2027"
+      "whenGroup": "January 2027",
+      "eps": [
+       [
+        13001,
+        "2027-01-12"
+       ]
+      ]
      },
      {
       "id": "paramount:mike-judge-s-beavis-and-butt-head",
@@ -2350,7 +2826,13 @@
       "watching": false,
       "coming": false,
       "whenKey": 99999999,
-      "whenGroup": ""
+      "whenGroup": "",
+      "eps": [
+       [
+        4024,
+        "2026-12-16"
+       ]
+      ]
      },
      {
       "id": "paramount:fbi",
@@ -2375,7 +2857,17 @@
       "watching": false,
       "coming": false,
       "whenKey": 99999999,
-      "whenGroup": ""
+      "whenGroup": "",
+      "eps": [
+       [
+        9010,
+        "2026-12-14"
+       ],
+       [
+        9011,
+        "2027-01-25"
+       ]
+      ]
      },
      {
       "id": "paramount:mayor-of-kingstown",
@@ -2400,7 +2892,13 @@
       "watching": false,
       "coming": true,
       "whenKey": 20270015,
-      "whenGroup": "January 2027"
+      "whenGroup": "January 2027",
+      "eps": [
+       [
+        5001,
+        "2027-01-15"
+       ]
+      ]
      },
      {
       "id": "disney:your-friendly-neighborhood-spider-man",
@@ -2425,7 +2923,13 @@
       "watching": false,
       "coming": true,
       "whenKey": 20270013,
-      "whenGroup": "January 2027"
+      "whenGroup": "January 2027",
+      "eps": [
+       [
+        2001,
+        "2027-01-13"
+       ]
+      ]
      },
      {
       "id": "hulu:9-1-1-nashville",
@@ -2450,7 +2954,17 @@
       "watching": false,
       "coming": true,
       "whenKey": 20270007,
-      "whenGroup": "January 2027"
+      "whenGroup": "January 2027",
+      "eps": [
+       [
+        2006,
+        ""
+       ],
+       [
+        2007,
+        "2027-01-07"
+       ]
+      ]
      },
      {
       "id": "netflix:3-body-problem",
@@ -2475,7 +2989,13 @@
       "watching": false,
       "coming": true,
       "whenKey": 20270014,
-      "whenGroup": "January 2027"
+      "whenGroup": "January 2027",
+      "eps": [
+       [
+        2001,
+        "2027-01-14"
+       ]
+      ]
      },
      {
       "id": "peacock:the-rainmaker",
@@ -2500,7 +3020,13 @@
       "watching": false,
       "coming": false,
       "whenKey": 99999999,
-      "whenGroup": ""
+      "whenGroup": "",
+      "eps": [
+       [
+        2010,
+        "2026-12-18"
+       ]
+      ]
      },
      {
       "id": "prime:would-i-lie-to-you",
@@ -2525,7 +3051,13 @@
       "watching": false,
       "coming": true,
       "whenKey": 20270008,
-      "whenGroup": "January 2027"
+      "whenGroup": "January 2027",
+      "eps": [
+       [
+        20001,
+        "2027-01-08"
+       ]
+      ]
      },
      {
       "id": "hbomax:silent-witness",
@@ -2550,7 +3082,13 @@
       "watching": false,
       "coming": true,
       "whenKey": 20270004,
-      "whenGroup": "January 2027"
+      "whenGroup": "January 2027",
+      "eps": [
+       [
+        30001,
+        "2027-01-04"
+       ]
+      ]
      },
      {
       "id": "paramount:ncis",
@@ -2575,7 +3113,17 @@
       "watching": false,
       "coming": false,
       "whenKey": 99999999,
-      "whenGroup": ""
+      "whenGroup": "",
+      "eps": [
+       [
+        24008,
+        "2026-12-08"
+       ],
+       [
+        24009,
+        "2027-01-12"
+       ]
+      ]
      },
      {
       "id": "paramount:tracker",
@@ -2600,7 +3148,17 @@
       "watching": false,
       "coming": false,
       "whenKey": 99999999,
-      "whenGroup": ""
+      "whenGroup": "",
+      "eps": [
+       [
+        4009,
+        "2026-12-06"
+       ],
+       [
+        4010,
+        "2027-01-17"
+       ]
+      ]
      },
      {
       "id": "peacock:sin-senos-si-hay-parai-so",
@@ -2625,7 +3183,13 @@
       "watching": false,
       "coming": false,
       "whenKey": 99999999,
-      "whenGroup": ""
+      "whenGroup": "",
+      "eps": [
+       [
+        4023,
+        "2026-12-16"
+       ]
+      ]
      },
      {
       "id": "prime:p-valley",
@@ -2650,7 +3214,17 @@
       "watching": false,
       "coming": false,
       "whenKey": 99999999,
-      "whenGroup": ""
+      "whenGroup": "",
+      "eps": [
+       [
+        3004,
+        "2026-12-18"
+       ],
+       [
+        3005,
+        "2026-12-25"
+       ]
+      ]
      },
      {
       "id": "paramount:ncis-origins",
@@ -2675,7 +3249,17 @@
       "watching": false,
       "coming": false,
       "whenKey": 99999999,
-      "whenGroup": ""
+      "whenGroup": "",
+      "eps": [
+       [
+        3008,
+        "2026-12-08"
+       ],
+       [
+        3009,
+        "2027-01-12"
+       ]
+      ]
      },
      {
       "id": "prime:shetland",
@@ -2700,7 +3284,13 @@
       "watching": false,
       "coming": false,
       "whenKey": 99999999,
-      "whenGroup": ""
+      "whenGroup": "",
+      "eps": [
+       [
+        11006,
+        "2026-12-17"
+       ]
+      ]
      },
      {
       "id": "prime:de-viaje-con-los-derbez",
@@ -2725,7 +3315,13 @@
       "watching": false,
       "coming": false,
       "whenKey": 99999999,
-      "whenGroup": ""
+      "whenGroup": "",
+      "eps": [
+       [
+        6007,
+        "2026-12-11"
+       ]
+      ]
      },
      {
       "id": "prime:unforgotten",
@@ -2750,7 +3346,13 @@
       "watching": false,
       "coming": true,
       "whenKey": 20270003,
-      "whenGroup": "January 2027"
+      "whenGroup": "January 2027",
+      "eps": [
+       [
+        7001,
+        "2027-01-03"
+       ]
+      ]
      },
      {
       "id": "apple:timberlake",
@@ -2775,7 +3377,17 @@
       "watching": false,
       "coming": false,
       "whenKey": 99999999,
-      "whenGroup": ""
+      "whenGroup": "",
+      "eps": [
+       [
+        1003,
+        "2026-12-17"
+       ],
+       [
+        1004,
+        "2026-12-22"
+       ]
+      ]
      },
      {
       "id": "hbomax:it-s-florida-man",
@@ -2800,7 +3412,17 @@
       "watching": false,
       "coming": false,
       "whenKey": 99999999,
-      "whenGroup": ""
+      "whenGroup": "",
+      "eps": [
+       [
+        3003,
+        "2026-12-18"
+       ],
+       [
+        3004,
+        "2026-12-25"
+       ]
+      ]
      },
      {
       "id": "hbomax:oobah-scams-for-a-better-tomorrow",
@@ -2825,7 +3447,17 @@
       "watching": false,
       "coming": false,
       "whenKey": 99999999,
-      "whenGroup": ""
+      "whenGroup": "",
+      "eps": [
+       [
+        1004,
+        "2026-12-13"
+       ],
+       [
+        1005,
+        "2026-12-20"
+       ]
+      ]
      },
      {
       "id": "hbomax:i-want-to-kill-my-boss",
@@ -2850,7 +3482,17 @@
       "watching": false,
       "coming": false,
       "whenKey": 99999999,
-      "whenGroup": ""
+      "whenGroup": "",
+      "eps": [
+       [
+        1004,
+        "2026-12-15"
+       ],
+       [
+        1005,
+        "2026-12-22"
+       ]
+      ]
      },
      {
       "id": "hbomax:my-favorite-murder",
@@ -2875,7 +3517,17 @@
       "watching": false,
       "coming": false,
       "whenKey": 99999999,
-      "whenGroup": ""
+      "whenGroup": "",
+      "eps": [
+       [
+        1003,
+        "2026-12-17"
+       ],
+       [
+        1004,
+        "2026-12-24"
+       ]
+      ]
      },
      {
       "id": "hbomax:90-day-florida",
@@ -2900,7 +3552,17 @@
       "watching": false,
       "coming": false,
       "whenKey": 99999999,
-      "whenGroup": ""
+      "whenGroup": "",
+      "eps": [
+       [
+        1001,
+        "2026-12-14"
+       ],
+       [
+        1002,
+        "2026-12-21"
+       ]
+      ]
      },
      {
       "id": "hulu:grimsburg",
@@ -2925,7 +3587,17 @@
       "watching": false,
       "coming": false,
       "whenKey": 99999999,
-      "whenGroup": ""
+      "whenGroup": "",
+      "eps": [
+       [
+        3011,
+        "2026-12-13"
+       ],
+       [
+        3012,
+        "2026-12-20"
+       ]
+      ]
      },
      {
       "id": "hulu:the-unbelievable-with-dan-aykroyd",
@@ -2950,7 +3622,13 @@
       "watching": false,
       "coming": false,
       "whenKey": 99999999,
-      "whenGroup": ""
+      "whenGroup": "",
+      "eps": [
+       [
+        4011,
+        "2026-12-18"
+       ]
+      ]
      },
      {
       "id": "hulu:true-tales-of-the-mob",
@@ -2975,7 +3653,17 @@
       "watching": false,
       "coming": false,
       "whenKey": 99999999,
-      "whenGroup": ""
+      "whenGroup": "",
+      "eps": [
+       [
+        1007,
+        "2026-12-15"
+       ],
+       [
+        1008,
+        "2026-12-22"
+       ]
+      ]
      },
      {
       "id": "hulu:mother-knows-murder-with-niecy-nash-betts-dia-la-ren",
@@ -3000,7 +3688,13 @@
       "watching": false,
       "coming": false,
       "whenKey": 99999999,
-      "whenGroup": ""
+      "whenGroup": "",
+      "eps": [
+       [
+        1006,
+        "2026-12-15"
+       ]
+      ]
      },
      {
       "id": "netflix:unaccustomed-earth",
@@ -3025,7 +3719,13 @@
       "watching": false,
       "coming": false,
       "whenKey": 99999999,
-      "whenGroup": ""
+      "whenGroup": "",
+      "eps": [
+       [
+        1008,
+        "2026-12-17"
+       ]
+      ]
      },
      {
       "id": "netflix:best-medicine",
@@ -3050,7 +3750,17 @@
       "watching": false,
       "coming": false,
       "whenKey": 99999999,
-      "whenGroup": ""
+      "whenGroup": "",
+      "eps": [
+       [
+        2010,
+        "2026-12-08"
+       ],
+       [
+        2011,
+        "2027-01-05"
+       ]
+      ]
      },
      {
       "id": "netflix:mistletoe-murders",
@@ -3075,7 +3785,13 @@
       "watching": false,
       "coming": false,
       "whenKey": 99999999,
-      "whenGroup": ""
+      "whenGroup": "",
+      "eps": [
+       [
+        3006,
+        "2026-12-10"
+       ]
+      ]
      },
      {
       "id": "netflix:the-murder-of-jonbene-t-ramsey",
@@ -3100,7 +3816,13 @@
       "watching": false,
       "coming": false,
       "whenKey": 99999999,
-      "whenGroup": ""
+      "whenGroup": "",
+      "eps": [
+       [
+        1006,
+        "2026-12-10"
+       ]
+      ]
      },
      {
       "id": "netflix:sunshine-girls",
@@ -3125,7 +3847,13 @@
       "watching": false,
       "coming": false,
       "whenKey": 99999999,
-      "whenGroup": ""
+      "whenGroup": "",
+      "eps": [
+       [
+        1010,
+        "2026-12-15"
+       ]
+      ]
      },
      {
       "id": "paramount:tyler-perry-s-ruthless",
@@ -3150,7 +3878,13 @@
       "watching": false,
       "coming": false,
       "whenKey": 99999999,
-      "whenGroup": ""
+      "whenGroup": "",
+      "eps": [
+       [
+        6014,
+        "2026-12-15"
+       ]
+      ]
      },
      {
       "id": "paramount:ncis-new-york",
@@ -3175,7 +3909,17 @@
       "watching": false,
       "coming": false,
       "whenKey": 99999999,
-      "whenGroup": ""
+      "whenGroup": "",
+      "eps": [
+       [
+        1008,
+        "2026-12-08"
+       ],
+       [
+        1009,
+        "2027-01-12"
+       ]
+      ]
      },
      {
       "id": "paramount:eternally-yours",
@@ -3200,7 +3944,17 @@
       "watching": false,
       "coming": false,
       "whenKey": 99999999,
-      "whenGroup": ""
+      "whenGroup": "",
+      "eps": [
+       [
+        1009,
+        "2026-12-10"
+       ],
+       [
+        1010,
+        "2027-01-25"
+       ]
+      ]
      },
      {
       "id": "paramount:who-the-hell-is-hamish",
@@ -3225,7 +3979,13 @@
       "watching": false,
       "coming": false,
       "whenKey": 99999999,
-      "whenGroup": ""
+      "whenGroup": "",
+      "eps": [
+       [
+        1006,
+        "2026-12-10"
+       ]
+      ]
      },
      {
       "id": "peacock:ted-the-animated-series",
@@ -3250,7 +4010,13 @@
       "watching": false,
       "coming": false,
       "whenKey": 99999999,
-      "whenGroup": ""
+      "whenGroup": "",
+      "eps": [
+       [
+        1008,
+        "2026-12-17"
+       ]
+      ]
      },
      {
       "id": "peacock:happy-s-place",
@@ -3275,7 +4041,17 @@
       "watching": false,
       "coming": false,
       "whenKey": 99999999,
-      "whenGroup": ""
+      "whenGroup": "",
+      "eps": [
+       [
+        3006,
+        "2026-12-04"
+       ],
+       [
+        3007,
+        "2027-01-15"
+       ]
+      ]
      },
      {
       "id": "peacock:the-fall-and-rise-of-reggie-dinkins",
@@ -3300,7 +4076,17 @@
       "watching": false,
       "coming": false,
       "whenKey": 99999999,
-      "whenGroup": ""
+      "whenGroup": "",
+      "eps": [
+       [
+        2006,
+        "2026-12-14"
+       ],
+       [
+        2007,
+        "2026-12-21"
+       ]
+      ]
      },
      {
       "id": "peacock:newlyweds",
@@ -3325,7 +4111,17 @@
       "watching": false,
       "coming": false,
       "whenKey": 99999999,
-      "whenGroup": ""
+      "whenGroup": "",
+      "eps": [
+       [
+        1006,
+        "2026-12-04"
+       ],
+       [
+        1007,
+        "2027-01-15"
+       ]
+      ]
      },
      {
       "id": "peacock:catfish-murders",
@@ -3350,7 +4146,13 @@
       "watching": false,
       "coming": false,
       "whenKey": 99999999,
-      "whenGroup": ""
+      "whenGroup": "",
+      "eps": [
+       [
+        1009,
+        "2026-12-13"
+       ]
+      ]
      },
      {
       "id": "prime:antiques-roadshow",
@@ -3375,7 +4177,17 @@
       "watching": false,
       "coming": false,
       "whenKey": 99999999,
-      "whenGroup": ""
+      "whenGroup": "",
+      "eps": [
+       [
+        49010,
+        "2026-12-13"
+       ],
+       [
+        49011,
+        "2026-12-20"
+       ]
+      ]
      },
      {
       "id": "prime:the-expanse",
@@ -3400,7 +4212,8 @@
       "watching": false,
       "coming": false,
       "whenKey": 99999999,
-      "whenGroup": ""
+      "whenGroup": "",
+      "eps": []
      },
      {
       "id": "hulu:what-we-do-in-the-shadows",
@@ -3425,7 +4238,8 @@
       "watching": false,
       "coming": false,
       "whenKey": 99999999,
-      "whenGroup": ""
+      "whenGroup": "",
+      "eps": []
      },
      {
       "id": "paramount:star-trek-strange-new-worlds",
@@ -3450,7 +4264,8 @@
       "watching": false,
       "coming": false,
       "whenKey": 99999999,
-      "whenGroup": "No date yet"
+      "whenGroup": "No date yet",
+      "eps": []
      },
      {
       "id": "prime:fallout",
@@ -3475,7 +4290,8 @@
       "watching": false,
       "coming": false,
       "whenKey": 99999999,
-      "whenGroup": "No date yet"
+      "whenGroup": "No date yet",
+      "eps": []
      },
      {
       "id": "prime:invincible",
@@ -3500,7 +4316,8 @@
       "watching": false,
       "coming": false,
       "whenKey": 99999999,
-      "whenGroup": "No date yet"
+      "whenGroup": "No date yet",
+      "eps": []
      },
      {
       "id": "netflix:baby-reindeer",
@@ -3525,7 +4342,8 @@
       "watching": false,
       "coming": false,
       "whenKey": 99999999,
-      "whenGroup": ""
+      "whenGroup": "",
+      "eps": []
      },
      {
       "id": "peacock:parks-and-recreation",
@@ -3550,7 +4368,8 @@
       "watching": false,
       "coming": false,
       "whenKey": 99999999,
-      "whenGroup": ""
+      "whenGroup": "",
+      "eps": []
      },
      {
       "id": "prime:the-chosen",
@@ -3575,7 +4394,13 @@
       "watching": false,
       "coming": true,
       "whenKey": 20280231,
-      "whenGroup": "March 2028"
+      "whenGroup": "March 2028",
+      "eps": [
+       [
+        6006,
+        "2026-12-06"
+       ]
+      ]
      },
      {
       "id": "apple:for-all-mankind",
@@ -3600,7 +4425,8 @@
       "watching": false,
       "coming": false,
       "whenKey": 99999999,
-      "whenGroup": "No date yet"
+      "whenGroup": "No date yet",
+      "eps": []
      },
      {
       "id": "hulu:dying-for-sex",
@@ -3625,7 +4451,8 @@
       "watching": false,
       "coming": false,
       "whenKey": 99999999,
-      "whenGroup": ""
+      "whenGroup": "",
+      "eps": []
      },
      {
       "id": "paramount:evil",
@@ -3650,7 +4477,8 @@
       "watching": false,
       "coming": false,
       "whenKey": 99999999,
-      "whenGroup": ""
+      "whenGroup": "",
+      "eps": []
      },
      {
       "id": "peacock:poker-face",
@@ -3675,7 +4503,8 @@
       "watching": false,
       "coming": false,
       "whenKey": 99999999,
-      "whenGroup": ""
+      "whenGroup": "",
+      "eps": []
      },
      {
       "id": "prime:the-boys",
@@ -3700,7 +4529,8 @@
       "watching": false,
       "coming": false,
       "whenKey": 99999999,
-      "whenGroup": ""
+      "whenGroup": "",
+      "eps": []
      },
      {
       "id": "disney:loki",
@@ -3725,7 +4555,8 @@
       "watching": false,
       "coming": false,
       "whenKey": 99999999,
-      "whenGroup": ""
+      "whenGroup": "",
+      "eps": []
      },
      {
       "id": "netflix:the-diplomat",
@@ -3750,7 +4581,8 @@
       "watching": false,
       "coming": false,
       "whenKey": 99999999,
-      "whenGroup": "No date yet"
+      "whenGroup": "No date yet",
+      "eps": []
      },
      {
       "id": "paramount:south-park",
@@ -3775,7 +4607,8 @@
       "watching": false,
       "coming": false,
       "whenKey": 99999999,
-      "whenGroup": "No date yet"
+      "whenGroup": "No date yet",
+      "eps": []
      },
      {
       "id": "prime:outlander-blood-of-my-blood",
@@ -3800,7 +4633,13 @@
       "watching": false,
       "coming": false,
       "whenKey": 99999999,
-      "whenGroup": "No date yet"
+      "whenGroup": "No date yet",
+      "eps": [
+       [
+        2010,
+        "2026-11-27"
+       ]
+      ]
      },
      {
       "id": "netflix:the-crown",
@@ -3825,7 +4664,8 @@
       "watching": false,
       "coming": false,
       "whenKey": 99999999,
-      "whenGroup": ""
+      "whenGroup": "",
+      "eps": []
      },
      {
       "id": "prime:the-devil-s-hour",
@@ -3850,7 +4690,13 @@
       "watching": false,
       "coming": false,
       "whenKey": 99999999,
-      "whenGroup": ""
+      "whenGroup": "",
+      "eps": [
+       [
+        3005,
+        "2026-12-04"
+       ]
+      ]
      },
      {
       "id": "disney:wonder-man",
@@ -3875,7 +4721,8 @@
       "watching": false,
       "coming": false,
       "whenKey": 99999999,
-      "whenGroup": "No date yet"
+      "whenGroup": "No date yet",
+      "eps": []
      },
      {
       "id": "hbomax:peacemaker",
@@ -3900,7 +4747,8 @@
       "watching": false,
       "coming": false,
       "whenKey": 99999999,
-      "whenGroup": ""
+      "whenGroup": "",
+      "eps": []
      },
      {
       "id": "disney:daredevil-born-again",
@@ -3925,7 +4773,8 @@
       "watching": false,
       "coming": false,
       "whenKey": 99999999,
-      "whenGroup": "No date yet"
+      "whenGroup": "No date yet",
+      "eps": []
      },
      {
       "id": "hulu:love-story",
@@ -3950,7 +4799,8 @@
       "watching": false,
       "coming": false,
       "whenKey": 99999999,
-      "whenGroup": ""
+      "whenGroup": "",
+      "eps": []
      },
      {
       "id": "paramount:all-the-queen-s-men",
@@ -3975,7 +4825,13 @@
       "watching": false,
       "coming": false,
       "whenKey": 99999999,
-      "whenGroup": ""
+      "whenGroup": "",
+      "eps": [
+       [
+        5016,
+        "2026-12-02"
+       ]
+      ]
      },
      {
       "id": "peacock:mrs-davis",
@@ -4000,7 +4856,8 @@
       "watching": false,
       "coming": false,
       "whenKey": 99999999,
-      "whenGroup": ""
+      "whenGroup": "",
+      "eps": []
      },
      {
       "id": "prime:spider-noir",
@@ -4025,7 +4882,8 @@
       "watching": false,
       "coming": false,
       "whenKey": 99999999,
-      "whenGroup": "No date yet"
+      "whenGroup": "No date yet",
+      "eps": []
      },
      {
       "id": "disney:agatha-all-along",
@@ -4050,7 +4908,8 @@
       "watching": false,
       "coming": false,
       "whenKey": 99999999,
-      "whenGroup": ""
+      "whenGroup": "",
+      "eps": []
      },
      {
       "id": "hbomax:house-of-the-dragon",
@@ -4075,7 +4934,8 @@
       "watching": false,
       "coming": false,
       "whenKey": 99999999,
-      "whenGroup": "No date yet"
+      "whenGroup": "No date yet",
+      "eps": []
      },
      {
       "id": "netflix:heartland",
@@ -4100,7 +4960,13 @@
       "watching": false,
       "coming": false,
       "whenKey": 99999999,
-      "whenGroup": "No date yet"
+      "whenGroup": "No date yet",
+      "eps": [
+       [
+        20010,
+        "2026-12-06"
+       ]
+      ]
      },
      {
       "id": "prime:mr-mrs-smith",
@@ -4125,7 +4991,8 @@
       "watching": false,
       "coming": false,
       "whenKey": 99999999,
-      "whenGroup": "No date yet"
+      "whenGroup": "No date yet",
+      "eps": []
      },
      {
       "id": "netflix:something-very-bad-is-going-to-happen",
@@ -4150,7 +5017,8 @@
       "watching": false,
       "coming": false,
       "whenKey": 99999999,
-      "whenGroup": "No date yet"
+      "whenGroup": "No date yet",
+      "eps": []
      },
      {
       "id": "prime:gen-v",
@@ -4175,7 +5043,8 @@
       "watching": false,
       "coming": false,
       "whenKey": 99999999,
-      "whenGroup": "No date yet"
+      "whenGroup": "No date yet",
+      "eps": []
      },
      {
       "id": "apple:the-morning-show",
@@ -4200,7 +5069,13 @@
       "watching": false,
       "coming": true,
       "whenKey": 20270231,
-      "whenGroup": "March 2027"
+      "whenGroup": "March 2027",
+      "eps": [
+       [
+        5002,
+        "2027-03-31"
+       ]
+      ]
      },
      {
       "id": "apple:presumed-innocent",
@@ -4225,7 +5100,8 @@
       "watching": false,
       "coming": true,
       "whenKey": 20270119,
-      "whenGroup": "February 2027"
+      "whenGroup": "February 2027",
+      "eps": []
      },
      {
       "id": "netflix:wednesday",
@@ -4250,7 +5126,8 @@
       "watching": false,
       "coming": false,
       "whenKey": 99999999,
-      "whenGroup": "No date yet"
+      "whenGroup": "No date yet",
+      "eps": []
      },
      {
       "id": "paramount:the-agency",
@@ -4275,7 +5152,8 @@
       "watching": false,
       "coming": false,
       "whenKey": 99999999,
-      "whenGroup": "No date yet"
+      "whenGroup": "No date yet",
+      "eps": []
      },
      {
       "id": "peacock:the-paper",
@@ -4300,7 +5178,8 @@
       "watching": false,
       "coming": false,
       "whenKey": 99999999,
-      "whenGroup": "No date yet"
+      "whenGroup": "No date yet",
+      "eps": []
      },
      {
       "id": "peacock:twisted-metal",
@@ -4325,7 +5204,8 @@
       "watching": false,
       "coming": false,
       "whenKey": 99999999,
-      "whenGroup": "No date yet"
+      "whenGroup": "No date yet",
+      "eps": []
      },
      {
       "id": "hulu:scrubs",
@@ -4350,7 +5230,13 @@
       "watching": false,
       "coming": false,
       "whenKey": 99999999,
-      "whenGroup": "No date yet"
+      "whenGroup": "No date yet",
+      "eps": [
+       [
+        2010,
+        "2026-12-09"
+       ]
+      ]
      },
      {
       "id": "hulu:overkill-what-happened-to-todd-stermer",
@@ -4375,7 +5261,13 @@
       "watching": false,
       "coming": false,
       "whenKey": 99999999,
-      "whenGroup": ""
+      "whenGroup": "",
+      "eps": [
+       [
+        1003,
+        "2026-12-09"
+       ]
+      ]
      },
      {
       "id": "netflix:world-war-ii-behind-enemy-lines",
@@ -4400,7 +5292,13 @@
       "watching": false,
       "coming": false,
       "whenKey": 99999999,
-      "whenGroup": ""
+      "whenGroup": "",
+      "eps": [
+       [
+        1004,
+        "2026-12-02"
+       ]
+      ]
      },
      {
       "id": "prime:the-boy-who-stole-billions",
@@ -4425,7 +5323,13 @@
       "watching": false,
       "coming": false,
       "whenKey": 99999999,
-      "whenGroup": ""
+      "whenGroup": "",
+      "eps": [
+       [
+        1003,
+        "2026-11-30"
+       ]
+      ]
      }
     ]
    }
@@ -4458,7 +5362,8 @@
       "watching": true,
       "coming": true,
       "whenKey": 20271132,
-      "whenGroup": "Sometime in 2027"
+      "whenGroup": "Sometime in 2027",
+      "eps": []
      },
      {
       "id": "apple:pluribus",
@@ -4483,7 +5388,8 @@
       "watching": true,
       "coming": true,
       "whenKey": 20271132,
-      "whenGroup": "Sometime in 2027"
+      "whenGroup": "Sometime in 2027",
+      "eps": []
      },
      {
       "id": "apple:the-studio",
@@ -4508,7 +5414,13 @@
       "watching": true,
       "coming": true,
       "whenKey": 20270217,
-      "whenGroup": "March 2027"
+      "whenGroup": "March 2027",
+      "eps": [
+       [
+        2001,
+        "2027-03-17"
+       ]
+      ]
      },
      {
       "id": "apple:ted-lasso",
@@ -4533,7 +5445,8 @@
       "watching": true,
       "coming": false,
       "whenKey": 99999999,
-      "whenGroup": "No date yet"
+      "whenGroup": "No date yet",
+      "eps": []
      },
      {
       "id": "apple:for-all-mankind",
@@ -4558,7 +5471,8 @@
       "watching": false,
       "coming": false,
       "whenKey": 99999999,
-      "whenGroup": "No date yet"
+      "whenGroup": "No date yet",
+      "eps": []
      },
      {
       "id": "apple:shrinking",
@@ -4583,7 +5497,8 @@
       "watching": true,
       "coming": true,
       "whenKey": 20271132,
-      "whenGroup": "Sometime in 2027"
+      "whenGroup": "Sometime in 2027",
+      "eps": []
      },
      {
       "id": "apple:silo",
@@ -4608,7 +5523,13 @@
       "watching": true,
       "coming": true,
       "whenKey": 20270609,
-      "whenGroup": "July 2027"
+      "whenGroup": "July 2027",
+      "eps": [
+       [
+        4001,
+        "2027-07-09"
+       ]
+      ]
      },
      {
       "id": "apple:widow-s-bay",
@@ -4633,7 +5554,8 @@
       "watching": true,
       "coming": false,
       "whenKey": 99999999,
-      "whenGroup": "No date yet"
+      "whenGroup": "No date yet",
+      "eps": []
      },
      {
       "id": "apple:bad-monkey",
@@ -4658,7 +5580,17 @@
       "watching": true,
       "coming": false,
       "whenKey": 99999999,
-      "whenGroup": ""
+      "whenGroup": "",
+      "eps": [
+       [
+        2003,
+        "2026-12-15"
+       ],
+       [
+        2004,
+        "2026-12-22"
+       ]
+      ]
      },
      {
       "id": "apple:foundation",
@@ -4683,7 +5615,8 @@
       "watching": true,
       "coming": true,
       "whenKey": 20271132,
-      "whenGroup": "Sometime in 2027"
+      "whenGroup": "Sometime in 2027",
+      "eps": []
      },
      {
       "id": "apple:nocturne",
@@ -4708,7 +5641,17 @@
       "watching": true,
       "coming": false,
       "whenKey": 99999999,
-      "whenGroup": ""
+      "whenGroup": "",
+      "eps": [
+       [
+        1009,
+        "2026-12-17"
+       ],
+       [
+        1010,
+        "2026-12-24"
+       ]
+      ]
      },
      {
       "id": "apple:the-morning-show",
@@ -4733,7 +5676,13 @@
       "watching": false,
       "coming": true,
       "whenKey": 20270231,
-      "whenGroup": "March 2027"
+      "whenGroup": "March 2027",
+      "eps": [
+       [
+        5002,
+        "2027-03-31"
+       ]
+      ]
      },
      {
       "id": "apple:presumed-innocent",
@@ -4758,7 +5707,8 @@
       "watching": false,
       "coming": true,
       "whenKey": 20270119,
-      "whenGroup": "February 2027"
+      "whenGroup": "February 2027",
+      "eps": []
      },
      {
       "id": "apple:timberlake",
@@ -4783,7 +5733,17 @@
       "watching": false,
       "coming": false,
       "whenKey": 99999999,
-      "whenGroup": ""
+      "whenGroup": "",
+      "eps": [
+       [
+        1003,
+        "2026-12-17"
+       ],
+       [
+        1004,
+        "2026-12-22"
+       ]
+      ]
      }
     ]
    },
@@ -4814,7 +5774,8 @@
       "watching": true,
       "coming": false,
       "whenKey": 99999999,
-      "whenGroup": ""
+      "whenGroup": "",
+      "eps": []
      },
      {
       "id": "disney:loki",
@@ -4839,7 +5800,8 @@
       "watching": false,
       "coming": false,
       "whenKey": 99999999,
-      "whenGroup": ""
+      "whenGroup": "",
+      "eps": []
      },
      {
       "id": "disney:wonder-man",
@@ -4864,7 +5826,8 @@
       "watching": false,
       "coming": false,
       "whenKey": 99999999,
-      "whenGroup": "No date yet"
+      "whenGroup": "No date yet",
+      "eps": []
      },
      {
       "id": "disney:the-mandalorian",
@@ -4889,7 +5852,8 @@
       "watching": true,
       "coming": false,
       "whenKey": 99999999,
-      "whenGroup": ""
+      "whenGroup": "",
+      "eps": []
      },
      {
       "id": "disney:daredevil-born-again",
@@ -4914,7 +5878,8 @@
       "watching": false,
       "coming": false,
       "whenKey": 99999999,
-      "whenGroup": "No date yet"
+      "whenGroup": "No date yet",
+      "eps": []
      },
      {
       "id": "disney:agatha-all-along",
@@ -4939,7 +5904,8 @@
       "watching": false,
       "coming": false,
       "whenKey": 99999999,
-      "whenGroup": ""
+      "whenGroup": "",
+      "eps": []
      },
      {
       "id": "disney:your-friendly-neighborhood-spider-man",
@@ -4964,7 +5930,13 @@
       "watching": false,
       "coming": true,
       "whenKey": 20270013,
-      "whenGroup": "January 2027"
+      "whenGroup": "January 2027",
+      "eps": [
+       [
+        2001,
+        "2027-01-13"
+       ]
+      ]
      },
      {
       "id": "disney:megastorm",
@@ -4989,7 +5961,13 @@
       "watching": false,
       "coming": false,
       "whenKey": 99999999,
-      "whenGroup": "No date yet"
+      "whenGroup": "No date yet",
+      "eps": [
+       [
+        1008,
+        "2026-12-01"
+       ]
+      ]
      }
     ]
    },
@@ -5020,7 +5998,13 @@
       "watching": true,
       "coming": true,
       "whenKey": 20270007,
-      "whenGroup": "January 2027"
+      "whenGroup": "January 2027",
+      "eps": [
+       [
+        3001,
+        "2027-01-07"
+       ]
+      ]
      },
      {
       "id": "hbomax:the-last-of-us",
@@ -5045,7 +6029,8 @@
       "watching": true,
       "coming": true,
       "whenKey": 20271132,
-      "whenGroup": "Sometime in 2027"
+      "whenGroup": "Sometime in 2027",
+      "eps": []
      },
      {
       "id": "hbomax:a-knight-of-the-seven-kingdoms",
@@ -5070,7 +6055,13 @@
       "watching": true,
       "coming": true,
       "whenKey": 20270121,
-      "whenGroup": "February 2027"
+      "whenGroup": "February 2027",
+      "eps": [
+       [
+        2001,
+        "2027-02-21"
+       ]
+      ]
      },
      {
       "id": "hbomax:the-penguin",
@@ -5095,7 +6086,8 @@
       "watching": true,
       "coming": false,
       "whenKey": 99999999,
-      "whenGroup": ""
+      "whenGroup": "",
+      "eps": []
      },
      {
       "id": "hbomax:industry",
@@ -5120,7 +6112,8 @@
       "watching": true,
       "coming": true,
       "whenKey": 20271132,
-      "whenGroup": "Sometime in 2027"
+      "whenGroup": "Sometime in 2027",
+      "eps": []
      },
      {
       "id": "hbomax:the-white-lotus",
@@ -5145,7 +6138,8 @@
       "watching": true,
       "coming": true,
       "whenKey": 20271132,
-      "whenGroup": "Sometime in 2027"
+      "whenGroup": "Sometime in 2027",
+      "eps": []
      },
      {
       "id": "hbomax:task",
@@ -5170,7 +6164,8 @@
       "watching": true,
       "coming": true,
       "whenKey": 20271132,
-      "whenGroup": "Sometime in 2027"
+      "whenGroup": "Sometime in 2027",
+      "eps": []
      },
      {
       "id": "hbomax:c-b-strike",
@@ -5195,7 +6190,8 @@
       "watching": true,
       "coming": false,
       "whenKey": 99999999,
-      "whenGroup": ""
+      "whenGroup": "",
+      "eps": []
      },
      {
       "id": "hbomax:peacemaker",
@@ -5220,7 +6216,8 @@
       "watching": false,
       "coming": false,
       "whenKey": 99999999,
-      "whenGroup": ""
+      "whenGroup": "",
+      "eps": []
      },
      {
       "id": "hbomax:the-chair-company",
@@ -5245,7 +6242,8 @@
       "watching": true,
       "coming": false,
       "whenKey": 99999999,
-      "whenGroup": "No date yet"
+      "whenGroup": "No date yet",
+      "eps": []
      },
      {
       "id": "hbomax:house-of-the-dragon",
@@ -5270,7 +6268,8 @@
       "watching": false,
       "coming": false,
       "whenKey": 99999999,
-      "whenGroup": "No date yet"
+      "whenGroup": "No date yet",
+      "eps": []
      },
      {
       "id": "hbomax:euphoria",
@@ -5295,7 +6294,8 @@
       "watching": true,
       "coming": false,
       "whenKey": 99999999,
-      "whenGroup": "No date yet"
+      "whenGroup": "No date yet",
+      "eps": []
      },
      {
       "id": "hbomax:the-gilded-age",
@@ -5320,7 +6320,17 @@
       "watching": true,
       "coming": false,
       "whenKey": 99999999,
-      "whenGroup": ""
+      "whenGroup": "",
+      "eps": [
+       [
+        4007,
+        "2026-12-13"
+       ],
+       [
+        4008,
+        "2026-12-20"
+       ]
+      ]
      },
      {
       "id": "hbomax:silent-witness",
@@ -5345,7 +6355,13 @@
       "watching": false,
       "coming": true,
       "whenKey": 20270004,
-      "whenGroup": "January 2027"
+      "whenGroup": "January 2027",
+      "eps": [
+       [
+        30001,
+        "2027-01-04"
+       ]
+      ]
      },
      {
       "id": "hbomax:it-s-florida-man",
@@ -5370,7 +6386,17 @@
       "watching": false,
       "coming": false,
       "whenKey": 99999999,
-      "whenGroup": ""
+      "whenGroup": "",
+      "eps": [
+       [
+        3003,
+        "2026-12-18"
+       ],
+       [
+        3004,
+        "2026-12-25"
+       ]
+      ]
      },
      {
       "id": "hbomax:harry-potter",
@@ -5395,7 +6421,13 @@
       "watching": true,
       "coming": true,
       "whenKey": 20261125,
-      "whenGroup": "December"
+      "whenGroup": "December",
+      "eps": [
+       [
+        1002,
+        "2026-12-25"
+       ]
+      ]
      },
      {
       "id": "hbomax:get-jiro",
@@ -5420,7 +6452,13 @@
       "watching": false,
       "coming": false,
       "whenKey": 99999999,
-      "whenGroup": "No date yet"
+      "whenGroup": "No date yet",
+      "eps": [
+       [
+        1010,
+        "2026-11-29"
+       ]
+      ]
      },
      {
       "id": "hbomax:oobah-scams-for-a-better-tomorrow",
@@ -5445,7 +6483,17 @@
       "watching": false,
       "coming": false,
       "whenKey": 99999999,
-      "whenGroup": ""
+      "whenGroup": "",
+      "eps": [
+       [
+        1004,
+        "2026-12-13"
+       ],
+       [
+        1005,
+        "2026-12-20"
+       ]
+      ]
      },
      {
       "id": "hbomax:i-want-to-kill-my-boss",
@@ -5470,7 +6518,17 @@
       "watching": false,
       "coming": false,
       "whenKey": 99999999,
-      "whenGroup": ""
+      "whenGroup": "",
+      "eps": [
+       [
+        1004,
+        "2026-12-15"
+       ],
+       [
+        1005,
+        "2026-12-22"
+       ]
+      ]
      },
      {
       "id": "hbomax:deadly-women-2-0",
@@ -5495,7 +6553,13 @@
       "watching": false,
       "coming": false,
       "whenKey": 99999999,
-      "whenGroup": "No date yet"
+      "whenGroup": "No date yet",
+      "eps": [
+       [
+        1005,
+        "2026-12-08"
+       ]
+      ]
      },
      {
       "id": "hbomax:my-favorite-murder",
@@ -5520,7 +6584,17 @@
       "watching": false,
       "coming": false,
       "whenKey": 99999999,
-      "whenGroup": ""
+      "whenGroup": "",
+      "eps": [
+       [
+        1003,
+        "2026-12-17"
+       ],
+       [
+        1004,
+        "2026-12-24"
+       ]
+      ]
      },
      {
       "id": "hbomax:i-jack-wright",
@@ -5545,7 +6619,13 @@
       "watching": false,
       "coming": false,
       "whenKey": 99999999,
-      "whenGroup": "No date yet"
+      "whenGroup": "No date yet",
+      "eps": [
+       [
+        2006,
+        "2026-12-01"
+       ]
+      ]
      },
      {
       "id": "hbomax:90-day-diaries-sleigh-the-holidays",
@@ -5570,7 +6650,13 @@
       "watching": false,
       "coming": false,
       "whenKey": 99999999,
-      "whenGroup": "No date yet"
+      "whenGroup": "No date yet",
+      "eps": [
+       [
+        1001,
+        "2026-12-06"
+       ]
+      ]
      },
      {
       "id": "hbomax:90-day-florida",
@@ -5595,7 +6681,17 @@
       "watching": false,
       "coming": false,
       "whenKey": 99999999,
-      "whenGroup": ""
+      "whenGroup": "",
+      "eps": [
+       [
+        1001,
+        "2026-12-14"
+       ],
+       [
+        1002,
+        "2026-12-21"
+       ]
+      ]
      }
     ]
    },
@@ -5626,7 +6722,8 @@
       "watching": true,
       "coming": true,
       "whenKey": 20271132,
-      "whenGroup": "Sometime in 2027"
+      "whenGroup": "Sometime in 2027",
+      "eps": []
      },
      {
       "id": "hulu:what-we-do-in-the-shadows",
@@ -5651,7 +6748,8 @@
       "watching": false,
       "coming": false,
       "whenKey": 99999999,
-      "whenGroup": ""
+      "whenGroup": "",
+      "eps": []
      },
      {
       "id": "hulu:fargo",
@@ -5676,7 +6774,8 @@
       "watching": true,
       "coming": false,
       "whenKey": 99999999,
-      "whenGroup": "No date yet"
+      "whenGroup": "No date yet",
+      "eps": []
      },
      {
       "id": "hulu:dying-for-sex",
@@ -5701,7 +6800,8 @@
       "watching": false,
       "coming": false,
       "whenKey": 99999999,
-      "whenGroup": ""
+      "whenGroup": "",
+      "eps": []
      },
      {
       "id": "hulu:the-bear",
@@ -5726,7 +6826,8 @@
       "watching": true,
       "coming": false,
       "whenKey": 99999999,
-      "whenGroup": ""
+      "whenGroup": "",
+      "eps": []
      },
      {
       "id": "hulu:the-lowdown",
@@ -5751,7 +6852,8 @@
       "watching": true,
       "coming": false,
       "whenKey": 99999999,
-      "whenGroup": "No date yet"
+      "whenGroup": "No date yet",
+      "eps": []
      },
      {
       "id": "hulu:only-murders-in-the-building",
@@ -5776,7 +6878,17 @@
       "watching": true,
       "coming": false,
       "whenKey": 99999999,
-      "whenGroup": ""
+      "whenGroup": "",
+      "eps": [
+       [
+        6004,
+        "2026-12-15"
+       ],
+       [
+        6005,
+        "2026-12-22"
+       ]
+      ]
      },
      {
       "id": "hulu:alien-earth",
@@ -5801,7 +6913,8 @@
       "watching": true,
       "coming": false,
       "whenKey": 99999999,
-      "whenGroup": "No date yet"
+      "whenGroup": "No date yet",
+      "eps": []
      },
      {
       "id": "hulu:the-rookie",
@@ -5826,7 +6939,13 @@
       "watching": false,
       "coming": true,
       "whenKey": 20270006,
-      "whenGroup": "January 2027"
+      "whenGroup": "January 2027",
+      "eps": [
+       [
+        9001,
+        "2027-01-06"
+       ]
+      ]
      },
      {
       "id": "hulu:love-story",
@@ -5851,7 +6970,8 @@
       "watching": false,
       "coming": false,
       "whenKey": 99999999,
-      "whenGroup": ""
+      "whenGroup": "",
+      "eps": []
      },
      {
       "id": "hulu:tyler-perry-s-sistas",
@@ -5876,7 +6996,13 @@
       "watching": false,
       "coming": false,
       "whenKey": 99999999,
-      "whenGroup": ""
+      "whenGroup": "",
+      "eps": [
+       [
+        10022,
+        "2026-12-16"
+       ]
+      ]
      },
      {
       "id": "hulu:rivals",
@@ -5901,7 +7027,13 @@
       "watching": true,
       "coming": false,
       "whenKey": 99999999,
-      "whenGroup": "No date yet"
+      "whenGroup": "No date yet",
+      "eps": [
+       [
+        2012,
+        "2026-12-02"
+       ]
+      ]
      },
      {
       "id": "hulu:paradise",
@@ -5926,7 +7058,8 @@
       "watching": true,
       "coming": true,
       "whenKey": 20270326,
-      "whenGroup": "April 2027"
+      "whenGroup": "April 2027",
+      "eps": []
      },
      {
       "id": "hulu:high-potential",
@@ -5951,7 +7084,13 @@
       "watching": false,
       "coming": true,
       "whenKey": 20270005,
-      "whenGroup": "January 2027"
+      "whenGroup": "January 2027",
+      "eps": [
+       [
+        3001,
+        "2027-01-05"
+       ]
+      ]
      },
      {
       "id": "hulu:grey-s-anatomy",
@@ -5976,7 +7115,17 @@
       "watching": false,
       "coming": true,
       "whenKey": 20270007,
-      "whenGroup": "January 2027"
+      "whenGroup": "January 2027",
+      "eps": [
+       [
+        23006,
+        ""
+       ],
+       [
+        23007,
+        "2027-01-07"
+       ]
+      ]
      },
      {
       "id": "hulu:9-1-1",
@@ -6001,7 +7150,17 @@
       "watching": false,
       "coming": true,
       "whenKey": 20270007,
-      "whenGroup": "January 2027"
+      "whenGroup": "January 2027",
+      "eps": [
+       [
+        10006,
+        ""
+       ],
+       [
+        10007,
+        "2027-01-07"
+       ]
+      ]
      },
      {
       "id": "hulu:the-simpsons",
@@ -6026,7 +7185,17 @@
       "watching": false,
       "coming": false,
       "whenKey": 99999999,
-      "whenGroup": ""
+      "whenGroup": "",
+      "eps": [
+       [
+        38011,
+        "2026-12-13"
+       ],
+       [
+        38012,
+        "2026-12-20"
+       ]
+      ]
      },
      {
       "id": "hulu:9-1-1-nashville",
@@ -6051,7 +7220,17 @@
       "watching": false,
       "coming": true,
       "whenKey": 20270007,
-      "whenGroup": "January 2027"
+      "whenGroup": "January 2027",
+      "eps": [
+       [
+        2006,
+        ""
+       ],
+       [
+        2007,
+        "2027-01-07"
+       ]
+      ]
      },
      {
       "id": "hulu:scrubs",
@@ -6076,7 +7255,13 @@
       "watching": false,
       "coming": false,
       "whenKey": 99999999,
-      "whenGroup": "No date yet"
+      "whenGroup": "No date yet",
+      "eps": [
+       [
+        2010,
+        "2026-12-09"
+       ]
+      ]
      },
      {
       "id": "hulu:phony",
@@ -6101,7 +7286,13 @@
       "watching": true,
       "coming": false,
       "whenKey": 99999999,
-      "whenGroup": "No date yet"
+      "whenGroup": "No date yet",
+      "eps": [
+       [
+        1008,
+        "2026-12-01"
+       ]
+      ]
      },
      {
       "id": "hulu:grimsburg",
@@ -6126,7 +7317,17 @@
       "watching": false,
       "coming": false,
       "whenKey": 99999999,
-      "whenGroup": ""
+      "whenGroup": "",
+      "eps": [
+       [
+        3011,
+        "2026-12-13"
+       ],
+       [
+        3012,
+        "2026-12-20"
+       ]
+      ]
      },
      {
       "id": "hulu:the-unbelievable-with-dan-aykroyd",
@@ -6151,7 +7352,13 @@
       "watching": false,
       "coming": false,
       "whenKey": 99999999,
-      "whenGroup": ""
+      "whenGroup": "",
+      "eps": [
+       [
+        4011,
+        "2026-12-18"
+       ]
+      ]
      },
      {
       "id": "hulu:the-terrors-of-jordan-mendoza",
@@ -6176,7 +7383,13 @@
       "watching": false,
       "coming": false,
       "whenKey": 99999999,
-      "whenGroup": "No date yet"
+      "whenGroup": "No date yet",
+      "eps": [
+       [
+        1013,
+        "2026-12-07"
+       ]
+      ]
      },
      {
       "id": "hulu:true-tales-of-the-mob",
@@ -6201,7 +7414,17 @@
       "watching": false,
       "coming": false,
       "whenKey": 99999999,
-      "whenGroup": ""
+      "whenGroup": "",
+      "eps": [
+       [
+        1007,
+        "2026-12-15"
+       ],
+       [
+        1008,
+        "2026-12-22"
+       ]
+      ]
      },
      {
       "id": "hulu:am-i-being-unreasonable",
@@ -6226,7 +7449,13 @@
       "watching": false,
       "coming": true,
       "whenKey": 20270007,
-      "whenGroup": "January 2027"
+      "whenGroup": "January 2027",
+      "eps": [
+       [
+        3001,
+        "2027-01-07"
+       ]
+      ]
      },
      {
       "id": "hulu:overkill-what-happened-to-todd-stermer",
@@ -6251,7 +7480,13 @@
       "watching": false,
       "coming": false,
       "whenKey": 99999999,
-      "whenGroup": ""
+      "whenGroup": "",
+      "eps": [
+       [
+        1003,
+        "2026-12-09"
+       ]
+      ]
      },
      {
       "id": "hulu:mother-knows-murder-with-niecy-nash-betts-dia-la-ren",
@@ -6276,7 +7511,13 @@
       "watching": false,
       "coming": false,
       "whenKey": 99999999,
-      "whenGroup": ""
+      "whenGroup": "",
+      "eps": [
+       [
+        1006,
+        "2026-12-15"
+       ]
+      ]
      }
     ]
    },
@@ -6307,7 +7548,8 @@
       "watching": true,
       "coming": false,
       "whenKey": 99999999,
-      "whenGroup": "No date yet"
+      "whenGroup": "No date yet",
+      "eps": []
      },
      {
       "id": "netflix:baby-reindeer",
@@ -6332,7 +7574,8 @@
       "watching": false,
       "coming": false,
       "whenKey": 99999999,
-      "whenGroup": ""
+      "whenGroup": "",
+      "eps": []
      },
      {
       "id": "netflix:the-diplomat",
@@ -6357,7 +7600,8 @@
       "watching": false,
       "coming": false,
       "whenKey": 99999999,
-      "whenGroup": "No date yet"
+      "whenGroup": "No date yet",
+      "eps": []
      },
      {
       "id": "netflix:the-crown",
@@ -6382,7 +7626,8 @@
       "watching": false,
       "coming": false,
       "whenKey": 99999999,
-      "whenGroup": ""
+      "whenGroup": "",
+      "eps": []
      },
      {
       "id": "netflix:black-mirror",
@@ -6407,7 +7652,8 @@
       "watching": true,
       "coming": false,
       "whenKey": 99999999,
-      "whenGroup": "No date yet"
+      "whenGroup": "No date yet",
+      "eps": []
      },
      {
       "id": "netflix:nobody-wants-this",
@@ -6432,7 +7678,8 @@
       "watching": true,
       "coming": false,
       "whenKey": 99999999,
-      "whenGroup": "No date yet"
+      "whenGroup": "No date yet",
+      "eps": []
      },
      {
       "id": "netflix:heartland",
@@ -6457,7 +7704,13 @@
       "watching": false,
       "coming": false,
       "whenKey": 99999999,
-      "whenGroup": "No date yet"
+      "whenGroup": "No date yet",
+      "eps": [
+       [
+        20010,
+        "2026-12-06"
+       ]
+      ]
      },
      {
       "id": "netflix:something-very-bad-is-going-to-happen",
@@ -6482,7 +7735,8 @@
       "watching": false,
       "coming": false,
       "whenKey": 99999999,
-      "whenGroup": "No date yet"
+      "whenGroup": "No date yet",
+      "eps": []
      },
      {
       "id": "netflix:wednesday",
@@ -6507,7 +7761,8 @@
       "watching": false,
       "coming": false,
       "whenKey": 99999999,
-      "whenGroup": "No date yet"
+      "whenGroup": "No date yet",
+      "eps": []
      },
      {
       "id": "netflix:bridgerton",
@@ -6532,7 +7787,8 @@
       "watching": true,
       "coming": true,
       "whenKey": 20271132,
-      "whenGroup": "Sometime in 2027"
+      "whenGroup": "Sometime in 2027",
+      "eps": []
      },
      {
       "id": "netflix:3-body-problem",
@@ -6557,7 +7813,13 @@
       "watching": false,
       "coming": true,
       "whenKey": 20270014,
-      "whenGroup": "January 2027"
+      "whenGroup": "January 2027",
+      "eps": [
+       [
+        2001,
+        "2027-01-14"
+       ]
+      ]
      },
      {
       "id": "netflix:emily-in-paris",
@@ -6582,7 +7844,13 @@
       "watching": true,
       "coming": true,
       "whenKey": 20261124,
-      "whenGroup": "December"
+      "whenGroup": "December",
+      "eps": [
+       [
+        6001,
+        "2026-12-24"
+       ]
+      ]
      },
      {
       "id": "netflix:unaccustomed-earth",
@@ -6607,7 +7875,13 @@
       "watching": false,
       "coming": false,
       "whenKey": 99999999,
-      "whenGroup": ""
+      "whenGroup": "",
+      "eps": [
+       [
+        1008,
+        "2026-12-17"
+       ]
+      ]
      },
      {
       "id": "netflix:best-medicine",
@@ -6632,7 +7906,17 @@
       "watching": false,
       "coming": false,
       "whenKey": 99999999,
-      "whenGroup": ""
+      "whenGroup": "",
+      "eps": [
+       [
+        2010,
+        "2026-12-08"
+       ],
+       [
+        2011,
+        "2027-01-05"
+       ]
+      ]
      },
      {
       "id": "netflix:world-war-ii-behind-enemy-lines",
@@ -6657,7 +7941,13 @@
       "watching": false,
       "coming": false,
       "whenKey": 99999999,
-      "whenGroup": ""
+      "whenGroup": "",
+      "eps": [
+       [
+        1004,
+        "2026-12-02"
+       ]
+      ]
      },
      {
       "id": "netflix:mistletoe-murders",
@@ -6682,7 +7972,13 @@
       "watching": false,
       "coming": false,
       "whenKey": 99999999,
-      "whenGroup": ""
+      "whenGroup": "",
+      "eps": [
+       [
+        3006,
+        "2026-12-10"
+       ]
+      ]
      },
      {
       "id": "netflix:collect-praise",
@@ -6707,7 +8003,13 @@
       "watching": false,
       "coming": false,
       "whenKey": 99999999,
-      "whenGroup": "No date yet"
+      "whenGroup": "No date yet",
+      "eps": [
+       [
+        1006,
+        "2026-12-01"
+       ]
+      ]
      },
      {
       "id": "netflix:the-murder-of-jonbene-t-ramsey",
@@ -6732,7 +8034,13 @@
       "watching": false,
       "coming": false,
       "whenKey": 99999999,
-      "whenGroup": ""
+      "whenGroup": "",
+      "eps": [
+       [
+        1006,
+        "2026-12-10"
+       ]
+      ]
      },
      {
       "id": "netflix:sunshine-girls",
@@ -6757,7 +8065,13 @@
       "watching": false,
       "coming": false,
       "whenKey": 99999999,
-      "whenGroup": ""
+      "whenGroup": "",
+      "eps": [
+       [
+        1010,
+        "2026-12-15"
+       ]
+      ]
      }
     ]
    },
@@ -6788,7 +8102,8 @@
       "watching": false,
       "coming": false,
       "whenKey": 99999999,
-      "whenGroup": "No date yet"
+      "whenGroup": "No date yet",
+      "eps": []
      },
      {
       "id": "paramount:evil",
@@ -6813,7 +8128,8 @@
       "watching": false,
       "coming": false,
       "whenKey": 99999999,
-      "whenGroup": ""
+      "whenGroup": "",
+      "eps": []
      },
      {
       "id": "paramount:yellowjackets",
@@ -6838,7 +8154,17 @@
       "watching": false,
       "coming": false,
       "whenKey": 99999999,
-      "whenGroup": ""
+      "whenGroup": "",
+      "eps": [
+       [
+        4004,
+        "2026-12-13"
+       ],
+       [
+        4005,
+        "2026-12-20"
+       ]
+      ]
      },
      {
       "id": "paramount:dexter-resurrection",
@@ -6853,7 +8179,7 @@
       "status": "now",
       "statusText": "New episodes",
       "score": "87",
-      "noteT": "S2E7 out {2026-12-13}; new episode {2026-12-20}",
+      "noteT": "S2E7 out {2026-12-11}; new episode {2026-12-18}",
       "statusT": "",
       "poster": "https://image.tmdb.org/t/p/w342/o2Oyi3boT100bY5kCP4MBiTeetO.jpg",
       "backdrop": "https://image.tmdb.org/t/p/w1280/vcpj6rRDS93ImHCLPY8bwBuFGjR.jpg",
@@ -6863,7 +8189,17 @@
       "watching": true,
       "coming": false,
       "whenKey": 99999999,
-      "whenGroup": ""
+      "whenGroup": "",
+      "eps": [
+       [
+        2007,
+        "2026-12-11"
+       ],
+       [
+        2008,
+        "2026-12-18"
+       ]
+      ]
      },
      {
       "id": "paramount:south-park",
@@ -6888,7 +8224,8 @@
       "watching": false,
       "coming": false,
       "whenKey": 99999999,
-      "whenGroup": "No date yet"
+      "whenGroup": "No date yet",
+      "eps": []
      },
      {
       "id": "paramount:all-the-queen-s-men",
@@ -6913,7 +8250,13 @@
       "watching": false,
       "coming": false,
       "whenKey": 99999999,
-      "whenGroup": ""
+      "whenGroup": "",
+      "eps": [
+       [
+        5016,
+        "2026-12-02"
+       ]
+      ]
      },
      {
       "id": "paramount:cia",
@@ -6938,7 +8281,17 @@
       "watching": false,
       "coming": false,
       "whenKey": 99999999,
-      "whenGroup": ""
+      "whenGroup": "",
+      "eps": [
+       [
+        2010,
+        "2026-12-14"
+       ],
+       [
+        2011,
+        "2027-01-25"
+       ]
+      ]
      },
      {
       "id": "paramount:lioness",
@@ -6963,7 +8316,8 @@
       "watching": true,
       "coming": false,
       "whenKey": 99999999,
-      "whenGroup": "No date yet"
+      "whenGroup": "No date yet",
+      "eps": []
      },
      {
       "id": "paramount:mobland",
@@ -6988,7 +8342,8 @@
       "watching": true,
       "coming": false,
       "whenKey": 99999999,
-      "whenGroup": "No date yet"
+      "whenGroup": "No date yet",
+      "eps": []
      },
      {
       "id": "paramount:ghosts",
@@ -7013,7 +8368,17 @@
       "watching": false,
       "coming": false,
       "whenKey": 99999999,
-      "whenGroup": ""
+      "whenGroup": "",
+      "eps": [
+       [
+        6004,
+        "2026-12-10"
+       ],
+       [
+        6005,
+        "2027-01-21"
+       ]
+      ]
      },
      {
       "id": "paramount:landman",
@@ -7038,7 +8403,8 @@
       "watching": true,
       "coming": true,
       "whenKey": 20271132,
-      "whenGroup": "Sometime in 2027"
+      "whenGroup": "Sometime in 2027",
+      "eps": []
      },
      {
       "id": "paramount:tulsa-king",
@@ -7063,7 +8429,13 @@
       "watching": true,
       "coming": false,
       "whenKey": 99999999,
-      "whenGroup": ""
+      "whenGroup": "",
+      "eps": [
+       [
+        4010,
+        "2026-12-18"
+       ]
+      ]
      },
      {
       "id": "paramount:the-agency",
@@ -7088,7 +8460,8 @@
       "watching": false,
       "coming": false,
       "whenKey": 99999999,
-      "whenGroup": "No date yet"
+      "whenGroup": "No date yet",
+      "eps": []
      },
      {
       "id": "paramount:fire-country",
@@ -7113,7 +8486,17 @@
       "watching": false,
       "coming": false,
       "whenKey": 99999999,
-      "whenGroup": ""
+      "whenGroup": "",
+      "eps": [
+       [
+        5008,
+        "2026-12-18"
+       ],
+       [
+        5009,
+        "2027-01-08"
+       ]
+      ]
      },
      {
       "id": "paramount:georgie-mandy-s-first-marriage",
@@ -7138,7 +8521,17 @@
       "watching": false,
       "coming": false,
       "whenKey": 99999999,
-      "whenGroup": ""
+      "whenGroup": "",
+      "eps": [
+       [
+        3009,
+        "2026-12-10"
+       ],
+       [
+        3010,
+        "2027-01-14"
+       ]
+      ]
      },
      {
       "id": "paramount:marshals",
@@ -7163,7 +8556,17 @@
       "watching": false,
       "coming": false,
       "whenKey": 99999999,
-      "whenGroup": ""
+      "whenGroup": "",
+      "eps": [
+       [
+        2009,
+        "2026-12-06"
+       ],
+       [
+        2010,
+        "2027-01-17"
+       ]
+      ]
      },
      {
       "id": "paramount:mike-judge-s-beavis-and-butt-head",
@@ -7188,7 +8591,13 @@
       "watching": false,
       "coming": false,
       "whenKey": 99999999,
-      "whenGroup": ""
+      "whenGroup": "",
+      "eps": [
+       [
+        4024,
+        "2026-12-16"
+       ]
+      ]
      },
      {
       "id": "paramount:fbi",
@@ -7213,7 +8622,17 @@
       "watching": false,
       "coming": false,
       "whenKey": 99999999,
-      "whenGroup": ""
+      "whenGroup": "",
+      "eps": [
+       [
+        9010,
+        "2026-12-14"
+       ],
+       [
+        9011,
+        "2027-01-25"
+       ]
+      ]
      },
      {
       "id": "paramount:mayor-of-kingstown",
@@ -7238,7 +8657,13 @@
       "watching": false,
       "coming": true,
       "whenKey": 20270015,
-      "whenGroup": "January 2027"
+      "whenGroup": "January 2027",
+      "eps": [
+       [
+        5001,
+        "2027-01-15"
+       ]
+      ]
      },
      {
       "id": "paramount:ncis",
@@ -7263,7 +8688,17 @@
       "watching": false,
       "coming": false,
       "whenKey": 99999999,
-      "whenGroup": ""
+      "whenGroup": "",
+      "eps": [
+       [
+        24008,
+        "2026-12-08"
+       ],
+       [
+        24009,
+        "2027-01-12"
+       ]
+      ]
      },
      {
       "id": "paramount:tracker",
@@ -7288,7 +8723,17 @@
       "watching": false,
       "coming": false,
       "whenKey": 99999999,
-      "whenGroup": ""
+      "whenGroup": "",
+      "eps": [
+       [
+        4009,
+        "2026-12-06"
+       ],
+       [
+        4010,
+        "2027-01-17"
+       ]
+      ]
      },
      {
       "id": "paramount:ncis-origins",
@@ -7313,7 +8758,17 @@
       "watching": false,
       "coming": false,
       "whenKey": 99999999,
-      "whenGroup": ""
+      "whenGroup": "",
+      "eps": [
+       [
+        3008,
+        "2026-12-08"
+       ],
+       [
+        3009,
+        "2027-01-12"
+       ]
+      ]
      },
      {
       "id": "paramount:frisco-king",
@@ -7338,7 +8793,13 @@
       "watching": true,
       "coming": false,
       "whenKey": 99999999,
-      "whenGroup": ""
+      "whenGroup": "",
+      "eps": [
+       [
+        1002,
+        "2026-12-18"
+       ]
+      ]
      },
      {
       "id": "paramount:tyler-perry-s-ruthless",
@@ -7363,7 +8824,13 @@
       "watching": false,
       "coming": false,
       "whenKey": 99999999,
-      "whenGroup": ""
+      "whenGroup": "",
+      "eps": [
+       [
+        6014,
+        "2026-12-15"
+       ]
+      ]
      },
      {
       "id": "paramount:cupertino",
@@ -7388,7 +8855,17 @@
       "watching": true,
       "coming": false,
       "whenKey": 99999999,
-      "whenGroup": ""
+      "whenGroup": "",
+      "eps": [
+       [
+        1009,
+        "2026-12-03"
+       ],
+       [
+        1010,
+        "2027-01-17"
+       ]
+      ]
      },
      {
       "id": "paramount:ncis-new-york",
@@ -7413,7 +8890,17 @@
       "watching": false,
       "coming": false,
       "whenKey": 99999999,
-      "whenGroup": ""
+      "whenGroup": "",
+      "eps": [
+       [
+        1008,
+        "2026-12-08"
+       ],
+       [
+        1009,
+        "2027-01-12"
+       ]
+      ]
      },
      {
       "id": "paramount:eternally-yours",
@@ -7438,7 +8925,17 @@
       "watching": false,
       "coming": false,
       "whenKey": 99999999,
-      "whenGroup": ""
+      "whenGroup": "",
+      "eps": [
+       [
+        1009,
+        "2026-12-10"
+       ],
+       [
+        1010,
+        "2027-01-25"
+       ]
+      ]
      },
      {
       "id": "paramount:the-elite-army-rangers",
@@ -7463,7 +8960,13 @@
       "watching": false,
       "coming": false,
       "whenKey": 99999999,
-      "whenGroup": "No date yet"
+      "whenGroup": "No date yet",
+      "eps": [
+       [
+        1004,
+        "2026-12-08"
+       ]
+      ]
      },
      {
       "id": "paramount:who-the-hell-is-hamish",
@@ -7488,7 +8991,13 @@
       "watching": false,
       "coming": false,
       "whenKey": 99999999,
-      "whenGroup": ""
+      "whenGroup": "",
+      "eps": [
+       [
+        1006,
+        "2026-12-10"
+       ]
+      ]
      }
     ]
    },
@@ -7519,7 +9028,8 @@
       "watching": false,
       "coming": false,
       "whenKey": 99999999,
-      "whenGroup": ""
+      "whenGroup": "",
+      "eps": []
      },
      {
       "id": "peacock:poker-face",
@@ -7544,7 +9054,8 @@
       "watching": false,
       "coming": false,
       "whenKey": 99999999,
-      "whenGroup": ""
+      "whenGroup": "",
+      "eps": []
      },
      {
       "id": "peacock:mrs-davis",
@@ -7569,7 +9080,8 @@
       "watching": false,
       "coming": false,
       "whenKey": 99999999,
-      "whenGroup": ""
+      "whenGroup": "",
+      "eps": []
      },
      {
       "id": "peacock:chicago-p-d",
@@ -7594,7 +9106,17 @@
       "watching": false,
       "coming": false,
       "whenKey": 99999999,
-      "whenGroup": ""
+      "whenGroup": "",
+      "eps": [
+       [
+        14008,
+        "2026-12-09"
+       ],
+       [
+        14009,
+        "2027-01-06"
+       ]
+      ]
      },
      {
       "id": "peacock:chicago-fire",
@@ -7619,7 +9141,17 @@
       "watching": false,
       "coming": false,
       "whenKey": 99999999,
-      "whenGroup": ""
+      "whenGroup": "",
+      "eps": [
+       [
+        15008,
+        "2026-12-09"
+       ],
+       [
+        15009,
+        "2027-01-06"
+       ]
+      ]
      },
      {
       "id": "peacock:chicago-med",
@@ -7644,7 +9176,17 @@
       "watching": false,
       "coming": false,
       "whenKey": 99999999,
-      "whenGroup": ""
+      "whenGroup": "",
+      "eps": [
+       [
+        12008,
+        "2026-12-09"
+       ],
+       [
+        12009,
+        "2027-01-06"
+       ]
+      ]
      },
      {
       "id": "peacock:the-paper",
@@ -7669,7 +9211,8 @@
       "watching": false,
       "coming": false,
       "whenKey": 99999999,
-      "whenGroup": "No date yet"
+      "whenGroup": "No date yet",
+      "eps": []
      },
      {
       "id": "peacock:twisted-metal",
@@ -7694,7 +9237,8 @@
       "watching": false,
       "coming": false,
       "whenKey": 99999999,
-      "whenGroup": "No date yet"
+      "whenGroup": "No date yet",
+      "eps": []
      },
      {
       "id": "peacock:law-order-special-victims-unit",
@@ -7719,7 +9263,17 @@
       "watching": false,
       "coming": false,
       "whenKey": 99999999,
-      "whenGroup": ""
+      "whenGroup": "",
+      "eps": [
+       [
+        28007,
+        "2026-12-03"
+       ],
+       [
+        28008,
+        "2027-01-07"
+       ]
+      ]
      },
      {
       "id": "peacock:the-rainmaker",
@@ -7744,7 +9298,13 @@
       "watching": false,
       "coming": false,
       "whenKey": 99999999,
-      "whenGroup": ""
+      "whenGroup": "",
+      "eps": [
+       [
+        2010,
+        "2026-12-18"
+       ]
+      ]
      },
      {
       "id": "peacock:sin-senos-si-hay-parai-so",
@@ -7769,7 +9329,13 @@
       "watching": false,
       "coming": false,
       "whenKey": 99999999,
-      "whenGroup": ""
+      "whenGroup": "",
+      "eps": [
+       [
+        4023,
+        "2026-12-16"
+       ]
+      ]
      },
      {
       "id": "peacock:ted-the-animated-series",
@@ -7794,7 +9360,13 @@
       "watching": false,
       "coming": false,
       "whenKey": 99999999,
-      "whenGroup": ""
+      "whenGroup": "",
+      "eps": [
+       [
+        1008,
+        "2026-12-17"
+       ]
+      ]
      },
      {
       "id": "peacock:happy-s-place",
@@ -7819,7 +9391,17 @@
       "watching": false,
       "coming": false,
       "whenKey": 99999999,
-      "whenGroup": ""
+      "whenGroup": "",
+      "eps": [
+       [
+        3006,
+        "2026-12-04"
+       ],
+       [
+        3007,
+        "2027-01-15"
+       ]
+      ]
      },
      {
       "id": "peacock:the-fall-and-rise-of-reggie-dinkins",
@@ -7844,7 +9426,17 @@
       "watching": false,
       "coming": false,
       "whenKey": 99999999,
-      "whenGroup": ""
+      "whenGroup": "",
+      "eps": [
+       [
+        2006,
+        "2026-12-14"
+       ],
+       [
+        2007,
+        "2026-12-21"
+       ]
+      ]
      },
      {
       "id": "peacock:newlyweds",
@@ -7869,7 +9461,17 @@
       "watching": false,
       "coming": false,
       "whenKey": 99999999,
-      "whenGroup": ""
+      "whenGroup": "",
+      "eps": [
+       [
+        1006,
+        "2026-12-04"
+       ],
+       [
+        1007,
+        "2027-01-15"
+       ]
+      ]
      },
      {
       "id": "peacock:catfish-murders",
@@ -7894,7 +9496,13 @@
       "watching": false,
       "coming": false,
       "whenKey": 99999999,
-      "whenGroup": ""
+      "whenGroup": "",
+      "eps": [
+       [
+        1009,
+        "2026-12-13"
+       ]
+      ]
      },
      {
       "id": "peacock:snapped-killer-moms",
@@ -7919,7 +9527,13 @@
       "watching": false,
       "coming": false,
       "whenKey": 99999999,
-      "whenGroup": "No date yet"
+      "whenGroup": "No date yet",
+      "eps": [
+       [
+        1008,
+        "2026-12-06"
+       ]
+      ]
      },
      {
       "id": "peacock:saturday-night-live-uk",
@@ -7944,7 +9558,17 @@
       "watching": false,
       "coming": true,
       "whenKey": 20270016,
-      "whenGroup": "January 2027"
+      "whenGroup": "January 2027",
+      "eps": [
+       [
+        2006,
+        ""
+       ],
+       [
+        2007,
+        "2027-01-16"
+       ]
+      ]
      }
     ]
    },
@@ -7975,7 +9599,8 @@
       "watching": true,
       "coming": false,
       "whenKey": 99999999,
-      "whenGroup": ""
+      "whenGroup": "",
+      "eps": []
      },
      {
       "id": "prime:the-expanse",
@@ -8000,7 +9625,8 @@
       "watching": false,
       "coming": false,
       "whenKey": 99999999,
-      "whenGroup": ""
+      "whenGroup": "",
+      "eps": []
      },
      {
       "id": "prime:fallout",
@@ -8025,7 +9651,8 @@
       "watching": false,
       "coming": false,
       "whenKey": 99999999,
-      "whenGroup": "No date yet"
+      "whenGroup": "No date yet",
+      "eps": []
      },
      {
       "id": "prime:invincible",
@@ -8050,7 +9677,8 @@
       "watching": false,
       "coming": false,
       "whenKey": 99999999,
-      "whenGroup": "No date yet"
+      "whenGroup": "No date yet",
+      "eps": []
      },
      {
       "id": "prime:the-chosen",
@@ -8075,7 +9703,13 @@
       "watching": false,
       "coming": true,
       "whenKey": 20280231,
-      "whenGroup": "March 2028"
+      "whenGroup": "March 2028",
+      "eps": [
+       [
+        6006,
+        "2026-12-06"
+       ]
+      ]
      },
      {
       "id": "prime:the-boys",
@@ -8100,7 +9734,8 @@
       "watching": false,
       "coming": false,
       "whenKey": 99999999,
-      "whenGroup": ""
+      "whenGroup": "",
+      "eps": []
      },
      {
       "id": "prime:outlander-blood-of-my-blood",
@@ -8125,7 +9760,13 @@
       "watching": false,
       "coming": false,
       "whenKey": 99999999,
-      "whenGroup": "No date yet"
+      "whenGroup": "No date yet",
+      "eps": [
+       [
+        2010,
+        "2026-11-27"
+       ]
+      ]
      },
      {
       "id": "prime:the-devil-s-hour",
@@ -8150,7 +9791,13 @@
       "watching": false,
       "coming": false,
       "whenKey": 99999999,
-      "whenGroup": ""
+      "whenGroup": "",
+      "eps": [
+       [
+        3005,
+        "2026-12-04"
+       ]
+      ]
      },
      {
       "id": "prime:reacher",
@@ -8175,7 +9822,8 @@
       "watching": true,
       "coming": true,
       "whenKey": 20261132,
-      "whenGroup": "December"
+      "whenGroup": "December",
+      "eps": []
      },
      {
       "id": "prime:spider-noir",
@@ -8200,7 +9848,8 @@
       "watching": false,
       "coming": false,
       "whenKey": 99999999,
-      "whenGroup": "No date yet"
+      "whenGroup": "No date yet",
+      "eps": []
      },
      {
       "id": "prime:maxton-hall",
@@ -8225,7 +9874,17 @@
       "watching": true,
       "coming": false,
       "whenKey": 99999999,
-      "whenGroup": ""
+      "whenGroup": "",
+      "eps": [
+       [
+        3004,
+        "2026-12-16"
+       ],
+       [
+        3005,
+        "2026-12-23"
+       ]
+      ]
      },
      {
       "id": "prime:mr-mrs-smith",
@@ -8250,7 +9909,8 @@
       "watching": false,
       "coming": false,
       "whenKey": 99999999,
-      "whenGroup": "No date yet"
+      "whenGroup": "No date yet",
+      "eps": []
      },
      {
       "id": "prime:gen-v",
@@ -8275,7 +9935,8 @@
       "watching": false,
       "coming": false,
       "whenKey": 99999999,
-      "whenGroup": "No date yet"
+      "whenGroup": "No date yet",
+      "eps": []
      },
      {
       "id": "prime:finding-your-roots",
@@ -8300,7 +9961,13 @@
       "watching": false,
       "coming": true,
       "whenKey": 20270012,
-      "whenGroup": "January 2027"
+      "whenGroup": "January 2027",
+      "eps": [
+       [
+        13001,
+        "2027-01-12"
+       ]
+      ]
      },
      {
       "id": "prime:would-i-lie-to-you",
@@ -8325,7 +9992,13 @@
       "watching": false,
       "coming": true,
       "whenKey": 20270008,
-      "whenGroup": "January 2027"
+      "whenGroup": "January 2027",
+      "eps": [
+       [
+        20001,
+        "2027-01-08"
+       ]
+      ]
      },
      {
       "id": "prime:p-valley",
@@ -8350,7 +10023,17 @@
       "watching": false,
       "coming": false,
       "whenKey": 99999999,
-      "whenGroup": ""
+      "whenGroup": "",
+      "eps": [
+       [
+        3004,
+        "2026-12-18"
+       ],
+       [
+        3005,
+        "2026-12-25"
+       ]
+      ]
      },
      {
       "id": "prime:shetland",
@@ -8375,7 +10058,13 @@
       "watching": false,
       "coming": false,
       "whenKey": 99999999,
-      "whenGroup": ""
+      "whenGroup": "",
+      "eps": [
+       [
+        11006,
+        "2026-12-17"
+       ]
+      ]
      },
      {
       "id": "prime:de-viaje-con-los-derbez",
@@ -8400,7 +10089,13 @@
       "watching": false,
       "coming": false,
       "whenKey": 99999999,
-      "whenGroup": ""
+      "whenGroup": "",
+      "eps": [
+       [
+        6007,
+        "2026-12-11"
+       ]
+      ]
      },
      {
       "id": "prime:unforgotten",
@@ -8425,7 +10120,13 @@
       "watching": false,
       "coming": true,
       "whenKey": 20270003,
-      "whenGroup": "January 2027"
+      "whenGroup": "January 2027",
+      "eps": [
+       [
+        7001,
+        "2027-01-03"
+       ]
+      ]
      },
      {
       "id": "prime:yaga",
@@ -8450,7 +10151,13 @@
       "watching": false,
       "coming": false,
       "whenKey": 99999999,
-      "whenGroup": "No date yet"
+      "whenGroup": "No date yet",
+      "eps": [
+       [
+        1008,
+        "2026-11-27"
+       ]
+      ]
      },
      {
       "id": "prime:antiques-roadshow",
@@ -8475,7 +10182,17 @@
       "watching": false,
       "coming": false,
       "whenKey": 99999999,
-      "whenGroup": ""
+      "whenGroup": "",
+      "eps": [
+       [
+        49010,
+        "2026-12-13"
+       ],
+       [
+        49011,
+        "2026-12-20"
+       ]
+      ]
      },
      {
       "id": "prime:the-boy-who-stole-billions",
@@ -8500,7 +10217,13 @@
       "watching": false,
       "coming": false,
       "whenKey": 99999999,
-      "whenGroup": ""
+      "whenGroup": "",
+      "eps": [
+       [
+        1003,
+        "2026-11-30"
+       ]
+      ]
      },
      {
       "id": "prime:baywatch",
@@ -8525,7 +10248,13 @@
       "watching": false,
       "coming": true,
       "whenKey": 20270006,
-      "whenGroup": "January 2027"
+      "whenGroup": "January 2027",
+      "eps": [
+       [
+        1001,
+        "2027-01-06"
+       ]
+      ]
      }
     ]
    }
