@@ -1,6 +1,6 @@
 {
- "updated": "Sat 12:21 AM",
- "generatedAt": "2026-12-19T19:11:06.649Z",
+ "updated": "Sun 12:21 AM",
+ "generatedAt": "2026-12-20T08:22:03.475Z",
  "sections": [
   {
    "key": "now",
@@ -14,57 +14,26 @@
      "channelId": "31440",
      "contentId": "",
      "mediaType": "series",
-     "note": "S1E1–2 out Dec 18; new eps Fridays to Jan 29",
+     "note": "S1E2 out Dec 18; next Dec 25",
      "genre": "Crime drama",
      "status": "now",
      "statusText": "New episodes",
      "score": "",
-     "noteT": "S1E1–2 out {2026-12-18}; new eps Fridays to {2027-01-29}",
+     "noteT": "S1E2 out {2026-12-18}; new episode {2026-12-25}",
      "eps": [
       [
        1002,
        "2026-12-18"
+      ],
+      [
+       1003,
+       "2026-12-25"
       ]
      ],
      "statusT": "",
      "poster": "https://image.tmdb.org/t/p/w342/9wNdTWthGpTZZaOBKlO07pK77pU.jpg",
      "backdrop": "https://image.tmdb.org/t/p/w1280/4rBugdmBu7ZgrWnh5Gp5qgwvdQ.jpg",
      "blurb": "Samuel L. Jackson's Tulsa King fixer sets up shop in Texas.",
-     "rank": "",
-     "liked": false,
-     "watching": true,
-     "coming": false,
-     "whenKey": 99999999,
-     "whenGroup": ""
-    },
-    {
-     "id": "paramount:cupertino",
-     "t": "Cupertino",
-     "appName": "Paramount+",
-     "color": "0x0064FFFF",
-     "channelId": "31440",
-     "contentId": "",
-     "mediaType": "series",
-     "note": "New eps weekly; S1E10 out Jan 17, 2027",
-     "genre": "Legal drama",
-     "status": "now",
-     "statusText": "New episodes",
-     "score": "",
-     "noteT": "New eps weekly; S1E10 out {2027-01-17}",
-     "eps": [
-      [
-       1009,
-       "2026-12-03"
-      ],
-      [
-       1010,
-       "2027-01-17"
-      ]
-     ],
-     "statusT": "",
-     "poster": "https://image.tmdb.org/t/p/w342/70AhJpOqU2oKyQF2paJA764CSje.jpg",
-     "backdrop": "https://image.tmdb.org/t/p/w1280/f9BMWxAWzFqXtqayrAyNbDFg9cK.jpg",
-     "blurb": "A scrappy lawyer takes on a Silicon Valley tech giant, from the creators of The Good Wife.",
      "rank": "",
      "liked": false,
      "watching": true,
@@ -312,12 +281,12 @@
      "channelId": "61322",
      "contentId": "d598abd3-d30a-4f46-83a5-4c70b8048908",
      "mediaType": "series",
-     "note": "S4E7 out Dec 13; next Dec 20",
+     "note": "S4E7 out Dec 13; finale Dec 20",
      "genre": "Drama",
      "status": "now",
      "statusText": "New episodes",
      "score": "77",
-     "noteT": "S4E7 out {2026-12-13}; new episode {2026-12-20}",
+     "noteT": "S4E7 out {2026-12-13}; finale {2026-12-20}",
      "eps": [
       [
        4007,
@@ -1306,6 +1275,68 @@
       "coming": true,
       "whenKey": 20270016,
       "whenGroup": "January 2027"
+     },
+     {
+      "id": "paramount:cupertino",
+      "t": "Cupertino",
+      "appName": "Paramount+",
+      "color": "0x0064FFFF",
+      "channelId": "31440",
+      "contentId": "",
+      "mediaType": "series",
+      "note": "On winter break; midseason return Jan 17 (Sundays)",
+      "genre": "Legal drama",
+      "status": "soon",
+      "statusText": "Jan 17, 2027",
+      "score": "",
+      "noteT": "On winter break; midseason return {2027-01-17} (Sundays)",
+      "eps": [
+       [
+        1009,
+        "2026-12-03"
+       ]
+      ],
+      "statusT": "{2027-01-17}",
+      "poster": "https://image.tmdb.org/t/p/w342/70AhJpOqU2oKyQF2paJA764CSje.jpg",
+      "backdrop": "https://image.tmdb.org/t/p/w1280/f9BMWxAWzFqXtqayrAyNbDFg9cK.jpg",
+      "blurb": "A scrappy lawyer takes on a Silicon Valley tech giant, from the creators of The Good Wife.",
+      "rank": "",
+      "liked": false,
+      "watching": true,
+      "coming": true,
+      "whenKey": 20270017,
+      "whenGroup": "January 2027"
+     },
+     {
+      "id": "netflix:blue-eye-samurai",
+      "t": "BLUE EYE SAMURAI",
+      "appName": "Netflix",
+      "color": "0xE50914FF",
+      "channelId": "12",
+      "contentId": "81144203",
+      "mediaType": "series",
+      "note": "S2 premieres Jan 19, 2027",
+      "genre": "Action/Adventure, Animation",
+      "status": "soon",
+      "statusText": "Jan 19, 2027",
+      "score": "85",
+      "noteT": "S2 premieres {2027-01-19}",
+      "eps": [
+       [
+        2001,
+        "2027-01-19"
+       ]
+      ],
+      "statusT": "{2027-01-19}",
+      "poster": "https://image.tmdb.org/t/p/w342/fXm3JT4WLQVnwukdvghtAblc1wc.jpg",
+      "backdrop": "https://image.tmdb.org/t/p/w1280/oCMZpwLBcb3dnRuzEKWNWrw1tHz.jpg",
+      "blurb": "Driven by a dream of revenge against those who made her an outcast in Edo-period Japan, a young warrior cuts a bloody path toward her destiny.",
+      "rank": "",
+      "liked": false,
+      "watching": false,
+      "coming": true,
+      "whenKey": 20270019,
+      "whenGroup": "January 2027"
      }
     ]
    },
@@ -1452,13 +1483,18 @@
       "channelId": "2285",
       "contentId": "2b4b8988-50c9-4097-bf93-bc34a99a5b4f",
       "mediaType": "series",
-      "note": "Final S3 reportedly premieres Apr 26, 2027 (3 eps)",
+      "note": "Final S3 premieres Apr 26, 2027 (3 eps)",
       "genre": "Thriller",
       "status": "wait",
       "statusText": "Apr 26, 2027",
       "score": "82",
-      "noteT": "Final S3 reportedly premieres {2027-04-26} (3 eps)",
-      "eps": [],
+      "noteT": "Final S3 premieres {2027-04-26} (3 eps)",
+      "eps": [
+       [
+        3003,
+        "2027-04-26"
+       ]
+      ],
       "statusT": "{2027-04-26}",
       "poster": "https://image.tmdb.org/t/p/w342/l8RqfhqEk04W5sSOjQ9zeWU1DyM.jpg",
       "backdrop": "https://image.tmdb.org/t/p/w1280/5QsLvWh8J1mXl1W05wNJknMmhzR.jpg",
@@ -2288,6 +2324,37 @@
       "watching": false,
       "coming": true,
       "whenKey": 20270006,
+      "whenGroup": "January 2027"
+     },
+     {
+      "id": "netflix:blue-eye-samurai",
+      "t": "BLUE EYE SAMURAI",
+      "appName": "Netflix",
+      "color": "0xE50914FF",
+      "channelId": "12",
+      "contentId": "81144203",
+      "mediaType": "series",
+      "note": "S2 premieres Jan 19, 2027",
+      "genre": "Action/Adventure, Animation",
+      "status": "soon",
+      "statusText": "Jan 19, 2027",
+      "score": "85",
+      "noteT": "S2 premieres {2027-01-19}",
+      "eps": [
+       [
+        2001,
+        "2027-01-19"
+       ]
+      ],
+      "statusT": "{2027-01-19}",
+      "poster": "https://image.tmdb.org/t/p/w342/fXm3JT4WLQVnwukdvghtAblc1wc.jpg",
+      "backdrop": "https://image.tmdb.org/t/p/w1280/oCMZpwLBcb3dnRuzEKWNWrw1tHz.jpg",
+      "blurb": "Driven by a dream of revenge against those who made her an outcast in Edo-period Japan, a young warrior cuts a bloody path toward her destiny.",
+      "rank": "",
+      "liked": false,
+      "watching": false,
+      "coming": true,
+      "whenKey": 20270019,
       "whenGroup": "January 2027"
      },
      {
@@ -3607,16 +3674,20 @@
       "channelId": "2285",
       "contentId": "1c95aa89-ab5f-441c-a9f2-1662e37642f5",
       "mediaType": "series",
-      "note": "S4E11 out Dec 18; season finale",
+      "note": "S4E11 out Dec 18; next Jan 1, 2027",
       "genre": "Documentary",
       "status": "now",
       "statusText": "New episodes",
       "score": "",
-      "noteT": "S4E11 out {2026-12-18}; season finale",
+      "noteT": "S4E11 out {2026-12-18}; new episode {2027-01-01}",
       "eps": [
        [
         4011,
         "2026-12-18"
+       ],
+       [
+        4012,
+        "2027-01-01"
        ]
       ],
       "statusT": "",
@@ -3848,6 +3919,37 @@
       "poster": "https://image.tmdb.org/t/p/w342/kH9nmA3spXyBqJ6UaWtFL23sB8Y.jpg",
       "backdrop": "https://image.tmdb.org/t/p/w1280/mb69g84NcQDeUCZi1twkas3XLi3.jpg",
       "blurb": "A sudden move from NYC to California lands go-getter Olivia at Valley High, where influencer Riley and horse-loving Taylor shake up her freshman year.",
+      "rank": "",
+      "liked": false,
+      "watching": false,
+      "coming": false,
+      "whenKey": 99999999,
+      "whenGroup": ""
+     },
+     {
+      "id": "netflix:living-the-dream",
+      "t": "Living the Dream",
+      "appName": "Netflix",
+      "color": "0xE50914FF",
+      "channelId": "12",
+      "contentId": "81682772",
+      "mediaType": "series",
+      "note": "S1E8 out Dec 18; season finale",
+      "genre": "Animation, Comedy",
+      "status": "now",
+      "statusText": "New episodes",
+      "score": "",
+      "noteT": "S1E8 out {2026-12-18}; season finale",
+      "eps": [
+       [
+        1008,
+        "2026-12-18"
+       ]
+      ],
+      "statusT": "",
+      "poster": "https://image.tmdb.org/t/p/w342/jbLrXQiw8HBZ7x3gzNWOZLPuY1v.jpg",
+      "backdrop": "https://image.tmdb.org/t/p/w1280/z4PlvoIEkYai4nSVoJAX6agMiYb.jpg",
+      "blurb": "Best friends Des and Ray are a couple of guys from London who feel they should have made it big by now.",
       "rank": "",
       "liked": false,
       "watching": false,
@@ -4147,6 +4249,41 @@
       "poster": "https://image.tmdb.org/t/p/w342/aMM620x9juZDxT826MnoeYntF4Q.jpg",
       "backdrop": "https://image.tmdb.org/t/p/w1280/t3aQIC1E39XvxVjcX9qKk63SOPq.jpg",
       "blurb": "The series explores real-world true crime cases where online deception, false identities, and digital manipulation resulted in fatal violence",
+      "rank": "",
+      "liked": false,
+      "watching": false,
+      "coming": false,
+      "whenKey": 99999999,
+      "whenGroup": ""
+     },
+     {
+      "id": "peacock:snapped-killer-moms",
+      "t": "Snapped: Killer Moms",
+      "appName": "Peacock",
+      "color": "0xF5B700FF",
+      "channelId": "593099",
+      "contentId": "",
+      "mediaType": "series",
+      "note": "S1E9 out Dec 13; next Dec 20",
+      "genre": "Series",
+      "status": "now",
+      "statusText": "New episodes",
+      "score": "",
+      "noteT": "S1E9 out {2026-12-13}; new episode {2026-12-20}",
+      "eps": [
+       [
+        1009,
+        "2026-12-13"
+       ],
+       [
+        1010,
+        "2026-12-20"
+       ]
+      ],
+      "statusT": "",
+      "poster": "https://image.tmdb.org/t/p/w342/hzK3n44hwSrXbHSp82F8C6K9LhW.jpg",
+      "backdrop": "https://image.tmdb.org/t/p/w1280/ozANUvH6iasIWw6dTIbf2qYZeeL.jpg",
+      "blurb": "Mothers will do absolutely anything for their children.",
       "rank": "",
       "liked": false,
       "watching": false,
@@ -6305,12 +6442,12 @@
       "channelId": "61322",
       "contentId": "d598abd3-d30a-4f46-83a5-4c70b8048908",
       "mediaType": "series",
-      "note": "S4E7 out Dec 13; next Dec 20",
+      "note": "S4E7 out Dec 13; finale Dec 20",
       "genre": "Drama",
       "status": "now",
       "statusText": "New episodes",
       "score": "77",
-      "noteT": "S4E7 out {2026-12-13}; new episode {2026-12-20}",
+      "noteT": "S4E7 out {2026-12-13}; finale {2026-12-20}",
       "eps": [
        [
         4007,
@@ -7043,13 +7180,18 @@
       "channelId": "2285",
       "contentId": "2b4b8988-50c9-4097-bf93-bc34a99a5b4f",
       "mediaType": "series",
-      "note": "Final S3 reportedly premieres Apr 26, 2027 (3 eps)",
+      "note": "Final S3 premieres Apr 26, 2027 (3 eps)",
       "genre": "Thriller",
       "status": "wait",
       "statusText": "Apr 26, 2027",
       "score": "82",
-      "noteT": "Final S3 reportedly premieres {2027-04-26} (3 eps)",
-      "eps": [],
+      "noteT": "Final S3 premieres {2027-04-26} (3 eps)",
+      "eps": [
+       [
+        3003,
+        "2027-04-26"
+       ]
+      ],
       "statusT": "{2027-04-26}",
       "poster": "https://image.tmdb.org/t/p/w342/l8RqfhqEk04W5sSOjQ9zeWU1DyM.jpg",
       "backdrop": "https://image.tmdb.org/t/p/w1280/5QsLvWh8J1mXl1W05wNJknMmhzR.jpg",
@@ -7337,16 +7479,20 @@
       "channelId": "2285",
       "contentId": "1c95aa89-ab5f-441c-a9f2-1662e37642f5",
       "mediaType": "series",
-      "note": "S4E11 out Dec 18; season finale",
+      "note": "S4E11 out Dec 18; next Jan 1, 2027",
       "genre": "Documentary",
       "status": "now",
       "statusText": "New episodes",
       "score": "",
-      "noteT": "S4E11 out {2026-12-18}; season finale",
+      "noteT": "S4E11 out {2026-12-18}; new episode {2027-01-01}",
       "eps": [
        [
         4011,
         "2026-12-18"
+       ],
+       [
+        4012,
+        "2027-01-01"
        ]
       ],
       "statusT": "",
@@ -7630,6 +7776,37 @@
       "whenGroup": ""
      },
      {
+      "id": "netflix:blue-eye-samurai",
+      "t": "BLUE EYE SAMURAI",
+      "appName": "Netflix",
+      "color": "0xE50914FF",
+      "channelId": "12",
+      "contentId": "81144203",
+      "mediaType": "series",
+      "note": "S2 premieres Jan 19, 2027",
+      "genre": "Action/Adventure, Animation",
+      "status": "soon",
+      "statusText": "Jan 19, 2027",
+      "score": "85",
+      "noteT": "S2 premieres {2027-01-19}",
+      "eps": [
+       [
+        2001,
+        "2027-01-19"
+       ]
+      ],
+      "statusT": "{2027-01-19}",
+      "poster": "https://image.tmdb.org/t/p/w342/fXm3JT4WLQVnwukdvghtAblc1wc.jpg",
+      "backdrop": "https://image.tmdb.org/t/p/w1280/oCMZpwLBcb3dnRuzEKWNWrw1tHz.jpg",
+      "blurb": "Driven by a dream of revenge against those who made her an outcast in Edo-period Japan, a young warrior cuts a bloody path toward her destiny.",
+      "rank": "5",
+      "liked": false,
+      "watching": false,
+      "coming": true,
+      "whenKey": 20270019,
+      "whenGroup": "January 2027"
+     },
+     {
       "id": "netflix:black-mirror",
       "t": "Black Mirror",
       "appName": "Netflix",
@@ -7648,7 +7825,7 @@
       "poster": "https://image.tmdb.org/t/p/w342/seN6rRfN0I6n8iDXjlSMk1QjNcq.jpg",
       "backdrop": "https://image.tmdb.org/t/p/w1280/dg3OindVAGZBjlT3xYKqIAdukPL.jpg",
       "blurb": "Tech-gone-wrong stories; start anywhere.",
-      "rank": "5",
+      "rank": "6",
       "liked": false,
       "watching": true,
       "coming": false,
@@ -7674,7 +7851,7 @@
       "poster": "https://image.tmdb.org/t/p/w342/1RNtqMeSNNBkXqK8WPUMf72vGrt.jpg",
       "backdrop": "https://image.tmdb.org/t/p/w1280/77sozyYenyY1JraK6YzLfDlTMpp.jpg",
       "blurb": "An agnostic podcast host falls for a rabbi.",
-      "rank": "6",
+      "rank": "7",
       "liked": false,
       "watching": true,
       "coming": false,
@@ -7705,7 +7882,7 @@
       "poster": "https://image.tmdb.org/t/p/w342/osAYIqIGtnVpqz4FDdGjCezE11z.jpg",
       "backdrop": "https://image.tmdb.org/t/p/w1280/11nGiX6hLdexBD4TVUAAVzSIAQy.jpg",
       "blurb": "Life is hard on the Flemings' ranch in the Alberta foothills where abused or neglected horses find refuge with a kind, hard-working family.",
-      "rank": "7",
+      "rank": "8",
       "liked": false,
       "watching": false,
       "coming": false,
@@ -7731,7 +7908,7 @@
       "poster": "https://image.tmdb.org/t/p/w342/tuj37DlqEqib8sTO4h3nHJeTAJ2.jpg",
       "backdrop": "https://image.tmdb.org/t/p/w1280/tsatObfXdVBtYmHkjdBEKzKzyNB.jpg",
       "blurb": "A bride's wedding week curdles into creeping dread.",
-      "rank": "8",
+      "rank": "9",
       "liked": false,
       "watching": false,
       "coming": false,
@@ -7757,7 +7934,7 @@
       "poster": "https://image.tmdb.org/t/p/w342/9PFonBhy4cQy7Jz20NpMygczOkv.jpg",
       "backdrop": "https://image.tmdb.org/t/p/w1280/iHSwvRVsRyxpX7FE7GbviaDvgGZ.jpg",
       "blurb": "Wednesday Addams investigates murders at Nevermore.",
-      "rank": "9",
+      "rank": "10",
       "liked": false,
       "watching": false,
       "coming": false,
@@ -7783,7 +7960,7 @@
       "poster": "https://image.tmdb.org/t/p/w342/uXTg565ahu9RwonCX1V2Hex1NU6.jpg",
       "backdrop": "https://image.tmdb.org/t/p/w1280/6umsRLI7t0ydFwCl0JNEIO0q2LH.jpg",
       "blurb": "Regency romances, one sibling per season.",
-      "rank": "10",
+      "rank": "11",
       "liked": false,
       "watching": true,
       "coming": true,
@@ -7814,7 +7991,7 @@
       "poster": "https://image.tmdb.org/t/p/w342/ykZ7hlShkdRQaL2aiieXdEMmrLb.jpg",
       "backdrop": "https://image.tmdb.org/t/p/w1280/ciizJ9Okzt9tBBGK7Q3T14LFT2j.jpg",
       "blurb": "Five scientist friends face an existential threat as the laws of physics start to unravel.",
-      "rank": "11",
+      "rank": "12",
       "liked": false,
       "watching": false,
       "coming": true,
@@ -7845,7 +8022,7 @@
       "poster": "https://image.tmdb.org/t/p/w342/c0bkO416OU7YGdOFktk45H8REgL.jpg",
       "backdrop": "https://image.tmdb.org/t/p/w1280/jXTZaHarR9TZiMoQwiQWsGYXqnS.jpg",
       "blurb": "New passions.",
-      "rank": "12",
+      "rank": "13",
       "liked": false,
       "watching": true,
       "coming": true,
@@ -8066,6 +8243,37 @@
       "poster": "https://image.tmdb.org/t/p/w342/kH9nmA3spXyBqJ6UaWtFL23sB8Y.jpg",
       "backdrop": "https://image.tmdb.org/t/p/w1280/mb69g84NcQDeUCZi1twkas3XLi3.jpg",
       "blurb": "A sudden move from NYC to California lands go-getter Olivia at Valley High, where influencer Riley and horse-loving Taylor shake up her freshman year.",
+      "rank": "",
+      "liked": false,
+      "watching": false,
+      "coming": false,
+      "whenKey": 99999999,
+      "whenGroup": ""
+     },
+     {
+      "id": "netflix:living-the-dream",
+      "t": "Living the Dream",
+      "appName": "Netflix",
+      "color": "0xE50914FF",
+      "channelId": "12",
+      "contentId": "81682772",
+      "mediaType": "series",
+      "note": "S1E8 out Dec 18; season finale",
+      "genre": "Animation, Comedy",
+      "status": "now",
+      "statusText": "New episodes",
+      "score": "",
+      "noteT": "S1E8 out {2026-12-18}; season finale",
+      "eps": [
+       [
+        1008,
+        "2026-12-18"
+       ]
+      ],
+      "statusT": "",
+      "poster": "https://image.tmdb.org/t/p/w342/jbLrXQiw8HBZ7x3gzNWOZLPuY1v.jpg",
+      "backdrop": "https://image.tmdb.org/t/p/w1280/z4PlvoIEkYai4nSVoJAX6agMiYb.jpg",
+      "blurb": "Best friends Des and Ray are a couple of guys from London who feel they should have made it big by now.",
       "rank": "",
       "liked": false,
       "watching": false,
@@ -8778,16 +8986,20 @@
       "channelId": "31440",
       "contentId": "",
       "mediaType": "series",
-      "note": "S1E1–2 out Dec 18; new eps Fridays to Jan 29",
+      "note": "S1E2 out Dec 18; next Dec 25",
       "genre": "Crime drama",
       "status": "now",
       "statusText": "New episodes",
       "score": "",
-      "noteT": "S1E1–2 out {2026-12-18}; new eps Fridays to {2027-01-29}",
+      "noteT": "S1E2 out {2026-12-18}; new episode {2026-12-25}",
       "eps": [
        [
         1002,
         "2026-12-18"
+       ],
+       [
+        1003,
+        "2026-12-25"
        ]
       ],
       "statusT": "",
@@ -8840,32 +9052,28 @@
       "channelId": "31440",
       "contentId": "",
       "mediaType": "series",
-      "note": "New eps weekly; S1E10 out Jan 17, 2027",
+      "note": "On winter break; midseason return Jan 17 (Sundays)",
       "genre": "Legal drama",
-      "status": "now",
-      "statusText": "New episodes",
+      "status": "soon",
+      "statusText": "Jan 17, 2027",
       "score": "",
-      "noteT": "New eps weekly; S1E10 out {2027-01-17}",
+      "noteT": "On winter break; midseason return {2027-01-17} (Sundays)",
       "eps": [
        [
         1009,
         "2026-12-03"
-       ],
-       [
-        1010,
-        "2027-01-17"
        ]
       ],
-      "statusT": "",
+      "statusT": "{2027-01-17}",
       "poster": "https://image.tmdb.org/t/p/w342/70AhJpOqU2oKyQF2paJA764CSje.jpg",
       "backdrop": "https://image.tmdb.org/t/p/w1280/f9BMWxAWzFqXtqayrAyNbDFg9cK.jpg",
       "blurb": "A scrappy lawyer takes on a Silicon Valley tech giant, from the creators of The Good Wife.",
       "rank": "",
       "liked": false,
       "watching": true,
-      "coming": false,
-      "whenKey": 99999999,
-      "whenGroup": ""
+      "coming": true,
+      "whenKey": 20270017,
+      "whenGroup": "January 2027"
      },
      {
       "id": "paramount:ncis-new-york",
@@ -9512,16 +9720,20 @@
       "channelId": "593099",
       "contentId": "",
       "mediaType": "series",
-      "note": "S1 finale aired Dec 6; next season TBA",
+      "note": "S1E9 out Dec 13; next Dec 20",
       "genre": "Series",
-      "status": "wait",
-      "statusText": "Waiting",
+      "status": "now",
+      "statusText": "New episodes",
       "score": "",
-      "noteT": "S1 finale aired {2026-12-06}; next season TBA",
+      "noteT": "S1E9 out {2026-12-13}; new episode {2026-12-20}",
       "eps": [
        [
-        1008,
-        "2026-12-06"
+        1009,
+        "2026-12-13"
+       ],
+       [
+        1010,
+        "2026-12-20"
        ]
       ],
       "statusT": "",
@@ -9533,7 +9745,7 @@
       "watching": false,
       "coming": false,
       "whenKey": 99999999,
-      "whenGroup": "No date yet"
+      "whenGroup": ""
      },
      {
       "id": "peacock:saturday-night-live-uk",
