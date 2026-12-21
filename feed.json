@@ -1,6 +1,6 @@
 {
- "updated": "Sun 12:21 AM",
- "generatedAt": "2026-12-20T08:22:03.475Z",
+ "updated": "Mon 12:21 AM",
+ "generatedAt": "2026-12-21T08:21:32.102Z",
  "sections": [
   {
    "key": "now",
@@ -42,6 +42,41 @@
      "whenGroup": ""
     },
     {
+     "id": "paramount:cupertino",
+     "t": "Cupertino",
+     "appName": "Paramount+",
+     "color": "0x0064FFFF",
+     "channelId": "31440",
+     "contentId": "",
+     "mediaType": "series",
+     "note": "New eps weekly; S1E10 out Jan 17, 2027",
+     "genre": "Legal drama",
+     "status": "now",
+     "statusText": "New episodes",
+     "score": "",
+     "noteT": "New eps weekly; S1E10 out {2027-01-17}",
+     "eps": [
+      [
+       1009,
+       "2026-12-03"
+      ],
+      [
+       1010,
+       "2027-01-17"
+      ]
+     ],
+     "statusT": "",
+     "poster": "https://image.tmdb.org/t/p/w342/70AhJpOqU2oKyQF2paJA764CSje.jpg",
+     "backdrop": "https://image.tmdb.org/t/p/w1280/f9BMWxAWzFqXtqayrAyNbDFg9cK.jpg",
+     "blurb": "A scrappy lawyer takes on a Silicon Valley tech giant, from the creators of The Good Wife.",
+     "rank": "",
+     "liked": false,
+     "watching": true,
+     "coming": false,
+     "whenKey": 99999999,
+     "whenGroup": ""
+    },
+    {
      "id": "paramount:dexter-resurrection",
      "t": "Dexter: Resurrection",
      "appName": "Paramount+",
@@ -49,20 +84,20 @@
      "channelId": "31440",
      "contentId": "",
      "mediaType": "series",
-     "note": "S2E7 out Dec 13; next Dec 20",
+     "note": "S2E8 out Dec 20; next Dec 27",
      "genre": "Crime",
      "status": "now",
      "statusText": "New episodes",
      "score": "87",
-     "noteT": "S2E7 out {2026-12-11}; new episode {2026-12-18}",
+     "noteT": "S2E8 out {2026-12-18}; new episode {2026-12-25}",
      "eps": [
-      [
-       2007,
-       "2026-12-11"
-      ],
       [
        2008,
        "2026-12-18"
+      ],
+      [
+       2009,
+       "2026-12-25"
       ]
      ],
      "statusT": "",
@@ -281,17 +316,13 @@
      "channelId": "61322",
      "contentId": "d598abd3-d30a-4f46-83a5-4c70b8048908",
      "mediaType": "series",
-     "note": "S4E7 out Dec 13; finale Dec 20",
+     "note": "New eps weekly; S4E8 out Dec 20",
      "genre": "Drama",
      "status": "now",
      "statusText": "New episodes",
      "score": "77",
-     "noteT": "S4E7 out {2026-12-13}; finale {2026-12-20}",
+     "noteT": "New eps weekly; S4E8 out {2026-12-20}",
      "eps": [
-      [
-       4007,
-       "2026-12-13"
-      ],
       [
        4008,
        "2026-12-20"
@@ -1277,37 +1308,6 @@
       "whenGroup": "January 2027"
      },
      {
-      "id": "paramount:cupertino",
-      "t": "Cupertino",
-      "appName": "Paramount+",
-      "color": "0x0064FFFF",
-      "channelId": "31440",
-      "contentId": "",
-      "mediaType": "series",
-      "note": "On winter break; midseason return Jan 17 (Sundays)",
-      "genre": "Legal drama",
-      "status": "soon",
-      "statusText": "Jan 17, 2027",
-      "score": "",
-      "noteT": "On winter break; midseason return {2027-01-17} (Sundays)",
-      "eps": [
-       [
-        1009,
-        "2026-12-03"
-       ]
-      ],
-      "statusT": "{2027-01-17}",
-      "poster": "https://image.tmdb.org/t/p/w342/70AhJpOqU2oKyQF2paJA764CSje.jpg",
-      "backdrop": "https://image.tmdb.org/t/p/w1280/f9BMWxAWzFqXtqayrAyNbDFg9cK.jpg",
-      "blurb": "A scrappy lawyer takes on a Silicon Valley tech giant, from the creators of The Good Wife.",
-      "rank": "",
-      "liked": false,
-      "watching": true,
-      "coming": true,
-      "whenKey": 20270017,
-      "whenGroup": "January 2027"
-     },
-     {
       "id": "netflix:blue-eye-samurai",
       "t": "BLUE EYE SAMURAI",
       "appName": "Netflix",
@@ -1336,6 +1336,68 @@
       "watching": false,
       "coming": true,
       "whenKey": 20270019,
+      "whenGroup": "January 2027"
+     },
+     {
+      "id": "paramount:the-ms-pat-show",
+      "t": "The Ms. Pat Show",
+      "appName": "Paramount+",
+      "color": "0x0064FFFF",
+      "channelId": "31440",
+      "contentId": "",
+      "mediaType": "series",
+      "note": "S6 premieres Jan 20, 2027",
+      "genre": "Comedy",
+      "status": "soon",
+      "statusText": "Jan 20, 2027",
+      "score": "",
+      "noteT": "S6 premieres {2027-01-20}",
+      "eps": [
+       [
+        6001,
+        "2027-01-20"
+       ]
+      ],
+      "statusT": "{2027-01-20}",
+      "poster": "https://image.tmdb.org/t/p/w342/sLNldjTfJjVWNE9SuIYiaXJf2Yp.jpg",
+      "backdrop": "https://image.tmdb.org/t/p/w1280/hIh5mM8VWrNlNjMEbMlG8Bmi7Tc.jpg",
+      "blurb": "A woman from Atlanta finds herself in conservative middle America where she lives her life as a reluctant suburban mom.",
+      "rank": "",
+      "liked": false,
+      "watching": false,
+      "coming": true,
+      "whenKey": 20270020,
+      "whenGroup": "January 2027"
+     },
+     {
+      "id": "disney:ahsoka",
+      "t": "Ahsoka",
+      "appName": "Disney+",
+      "color": "0x1F6FFFFF",
+      "channelId": "291097",
+      "contentId": "",
+      "mediaType": "series",
+      "note": "S2 premieres Jan 20, 2027",
+      "genre": "Sci-Fi/Fantasy, Action/Adventure",
+      "status": "soon",
+      "statusText": "Jan 20, 2027",
+      "score": "74",
+      "noteT": "S2 premieres {2027-01-20}",
+      "eps": [
+       [
+        2001,
+        "2027-01-20"
+       ]
+      ],
+      "statusT": "{2027-01-20}",
+      "poster": "https://image.tmdb.org/t/p/w342/eiJeWeCAEZAmRppnXHiTWDcCd3Q.jpg",
+      "backdrop": "https://image.tmdb.org/t/p/w1280/31GIcUUcdQPRkVtmdqgQWJMhXj1.jpg",
+      "blurb": "Former Jedi Knight Ahsoka Tano investigates an emerging threat to a vulnerable galaxy.",
+      "rank": "",
+      "liked": false,
+      "watching": false,
+      "coming": true,
+      "whenKey": 20270020,
       "whenGroup": "January 2027"
      }
     ]
@@ -1817,12 +1879,12 @@
       "channelId": "31440",
       "contentId": "",
       "mediaType": "series",
-      "note": "S3 filming; expected mid-to-late 2027",
+      "note": "S3 due early 2027, date TBA",
       "genre": "Drama",
       "status": "wait",
       "statusText": "2027",
       "score": "80",
-      "noteT": "S3 filming; expected mid-to-late 2027",
+      "noteT": "S3 due early 2027, date TBA",
       "eps": [],
       "statusT": "",
       "poster": "https://image.tmdb.org/t/p/w342/hYthRgS1nvQkGILn9YmqsF8kSk6.jpg",
@@ -2268,20 +2330,20 @@
       "channelId": "31440",
       "contentId": "",
       "mediaType": "series",
-      "note": "S4E4 out Dec 13; next Dec 20",
+      "note": "S4E5 out Dec 20; next Dec 27",
       "genre": "Thriller",
       "status": "now",
       "statusText": "New episodes",
       "score": "87",
-      "noteT": "S4E4 out {2026-12-13}; new episode {2026-12-20}",
+      "noteT": "S4E5 out {2026-12-20}; new episode {2026-12-27}",
       "eps": [
-       [
-        4004,
-        "2026-12-13"
-       ],
        [
         4005,
         "2026-12-20"
+       ],
+       [
+        4006,
+        "2026-12-27"
        ]
       ],
       "statusT": "",
@@ -2672,20 +2734,20 @@
       "channelId": "2285",
       "contentId": "c88bb35c-880b-437e-9187-ab59b52df1a2",
       "mediaType": "series",
-      "note": "S38E11 out Dec 13; next Dec 20",
+      "note": "S38E12 out Dec 20; next Dec 27",
       "genre": "Animation, Comedy",
       "status": "now",
       "statusText": "New episodes",
       "score": "80",
-      "noteT": "S38E11 out {2026-12-13}; new episode {2026-12-20}",
+      "noteT": "S38E12 out {2026-12-20}; new episode {2026-12-27}",
       "eps": [
-       [
-        38011,
-        "2026-12-13"
-       ],
        [
         38012,
         "2026-12-20"
+       ],
+       [
+        38013,
+        "2026-12-27"
        ]
       ],
       "statusT": "",
@@ -3499,17 +3561,13 @@
       "channelId": "61322",
       "contentId": "a460ae35-5bb5-4902-8787-b87e2b6abbb2",
       "mediaType": "series",
-      "note": "S1E4 out Dec 13; next Dec 20",
+      "note": "S1E5 out Dec 20; season finale",
       "genre": "Comedy, Documentary",
       "status": "now",
       "statusText": "New episodes",
       "score": "",
-      "noteT": "S1E4 out {2026-12-13}; new episode {2026-12-20}",
+      "noteT": "S1E5 out {2026-12-20}; season finale",
       "eps": [
-       [
-        1004,
-        "2026-12-13"
-       ],
        [
         1005,
         "2026-12-20"
@@ -3639,20 +3697,20 @@
       "channelId": "2285",
       "contentId": "d00762e7-74da-4595-9af0-2b257604303b",
       "mediaType": "series",
-      "note": "S3E11 out Dec 13; next Dec 20",
+      "note": "S3E12 out Dec 20; next Dec 27",
       "genre": "Animation, Comedy",
       "status": "now",
       "statusText": "New episodes",
       "score": "",
-      "noteT": "S3E11 out {2026-12-13}; new episode {2026-12-20}",
+      "noteT": "S3E12 out {2026-12-20}; new episode {2026-12-27}",
       "eps": [
-       [
-        3011,
-        "2026-12-13"
-       ],
        [
         3012,
         "2026-12-20"
+       ],
+       [
+        3013,
+        "2026-12-27"
        ]
       ],
       "statusT": "",
@@ -4264,17 +4322,13 @@
       "channelId": "593099",
       "contentId": "",
       "mediaType": "series",
-      "note": "S1E9 out Dec 13; next Dec 20",
+      "note": "S1E10 out Dec 20; season finale",
       "genre": "Series",
       "status": "now",
       "statusText": "New episodes",
       "score": "",
-      "noteT": "S1E9 out {2026-12-13}; new episode {2026-12-20}",
+      "noteT": "S1E10 out {2026-12-20}; season finale",
       "eps": [
-       [
-        1009,
-        "2026-12-13"
-       ],
        [
         1010,
         "2026-12-20"
@@ -4299,20 +4353,20 @@
       "channelId": "13",
       "contentId": "B09TXNF2GW",
       "mediaType": "series",
-      "note": "S49E10 out Dec 13; next Dec 20",
+      "note": "S49E11 out Dec 20; next Dec 27",
       "genre": "Documentary, Family",
       "status": "now",
       "statusText": "New episodes",
       "score": "",
-      "noteT": "S49E10 out {2026-12-13}; new episode {2026-12-20}",
+      "noteT": "S49E11 out {2026-12-20}; new episode {2026-12-27}",
       "eps": [
-       [
-        49010,
-        "2026-12-13"
-       ],
        [
         49011,
         "2026-12-20"
+       ],
+       [
+        49012,
+        "2026-12-27"
        ]
       ],
       "statusT": "",
@@ -6442,17 +6496,13 @@
       "channelId": "61322",
       "contentId": "d598abd3-d30a-4f46-83a5-4c70b8048908",
       "mediaType": "series",
-      "note": "S4E7 out Dec 13; finale Dec 20",
+      "note": "New eps weekly; S4E8 out Dec 20",
       "genre": "Drama",
       "status": "now",
       "statusText": "New episodes",
       "score": "77",
-      "noteT": "S4E7 out {2026-12-13}; finale {2026-12-20}",
+      "noteT": "New eps weekly; S4E8 out {2026-12-20}",
       "eps": [
-       [
-        4007,
-        "2026-12-13"
-       ],
        [
         4008,
         "2026-12-20"
@@ -6605,17 +6655,13 @@
       "channelId": "61322",
       "contentId": "a460ae35-5bb5-4902-8787-b87e2b6abbb2",
       "mediaType": "series",
-      "note": "S1E4 out Dec 13; next Dec 20",
+      "note": "S1E5 out Dec 20; season finale",
       "genre": "Comedy, Documentary",
       "status": "now",
       "statusText": "New episodes",
       "score": "",
-      "noteT": "S1E4 out {2026-12-13}; new episode {2026-12-20}",
+      "noteT": "S1E5 out {2026-12-20}; season finale",
       "eps": [
-       [
-        1004,
-        "2026-12-13"
-       ],
        [
         1005,
         "2026-12-20"
@@ -7312,20 +7358,20 @@
       "channelId": "2285",
       "contentId": "c88bb35c-880b-437e-9187-ab59b52df1a2",
       "mediaType": "series",
-      "note": "S38E11 out Dec 13; next Dec 20",
+      "note": "S38E12 out Dec 20; next Dec 27",
       "genre": "Animation, Comedy",
       "status": "now",
       "statusText": "New episodes",
       "score": "80",
-      "noteT": "S38E11 out {2026-12-13}; new episode {2026-12-20}",
+      "noteT": "S38E12 out {2026-12-20}; new episode {2026-12-27}",
       "eps": [
-       [
-        38011,
-        "2026-12-13"
-       ],
        [
         38012,
         "2026-12-20"
+       ],
+       [
+        38013,
+        "2026-12-27"
        ]
       ],
       "statusT": "",
@@ -7444,20 +7490,20 @@
       "channelId": "2285",
       "contentId": "d00762e7-74da-4595-9af0-2b257604303b",
       "mediaType": "series",
-      "note": "S3E11 out Dec 13; next Dec 20",
+      "note": "S3E12 out Dec 20; next Dec 27",
       "genre": "Animation, Comedy",
       "status": "now",
       "statusText": "New episodes",
       "score": "",
-      "noteT": "S3E11 out {2026-12-13}; new episode {2026-12-20}",
+      "noteT": "S3E12 out {2026-12-20}; new episode {2026-12-27}",
       "eps": [
-       [
-        3011,
-        "2026-12-13"
-       ],
        [
         3012,
         "2026-12-20"
+       ],
+       [
+        3013,
+        "2026-12-27"
        ]
       ],
       "statusT": "",
@@ -8347,20 +8393,20 @@
       "channelId": "31440",
       "contentId": "",
       "mediaType": "series",
-      "note": "S4E4 out Dec 13; next Dec 20",
+      "note": "S4E5 out Dec 20; next Dec 27",
       "genre": "Thriller",
       "status": "now",
       "statusText": "New episodes",
       "score": "87",
-      "noteT": "S4E4 out {2026-12-13}; new episode {2026-12-20}",
+      "noteT": "S4E5 out {2026-12-20}; new episode {2026-12-27}",
       "eps": [
-       [
-        4004,
-        "2026-12-13"
-       ],
        [
         4005,
         "2026-12-20"
+       ],
+       [
+        4006,
+        "2026-12-27"
        ]
       ],
       "statusT": "",
@@ -8382,20 +8428,20 @@
       "channelId": "31440",
       "contentId": "",
       "mediaType": "series",
-      "note": "S2E7 out Dec 13; next Dec 20",
+      "note": "S2E8 out Dec 20; next Dec 27",
       "genre": "Crime",
       "status": "now",
       "statusText": "New episodes",
       "score": "87",
-      "noteT": "S2E7 out {2026-12-11}; new episode {2026-12-18}",
+      "noteT": "S2E8 out {2026-12-18}; new episode {2026-12-25}",
       "eps": [
-       [
-        2007,
-        "2026-12-11"
-       ],
        [
         2008,
         "2026-12-18"
+       ],
+       [
+        2009,
+        "2026-12-25"
        ]
       ],
       "statusT": "",
@@ -8596,12 +8642,12 @@
       "channelId": "31440",
       "contentId": "",
       "mediaType": "series",
-      "note": "S3 filming; expected mid-to-late 2027",
+      "note": "S3 due early 2027, date TBA",
       "genre": "Drama",
       "status": "wait",
       "statusText": "2027",
       "score": "80",
-      "noteT": "S3 filming; expected mid-to-late 2027",
+      "noteT": "S3 due early 2027, date TBA",
       "eps": [],
       "statusT": "",
       "poster": "https://image.tmdb.org/t/p/w342/hYthRgS1nvQkGILn9YmqsF8kSk6.jpg",
@@ -9052,28 +9098,32 @@
       "channelId": "31440",
       "contentId": "",
       "mediaType": "series",
-      "note": "On winter break; midseason return Jan 17 (Sundays)",
+      "note": "New eps weekly; S1E10 out Jan 17, 2027",
       "genre": "Legal drama",
-      "status": "soon",
-      "statusText": "Jan 17, 2027",
+      "status": "now",
+      "statusText": "New episodes",
       "score": "",
-      "noteT": "On winter break; midseason return {2027-01-17} (Sundays)",
+      "noteT": "New eps weekly; S1E10 out {2027-01-17}",
       "eps": [
        [
         1009,
         "2026-12-03"
+       ],
+       [
+        1010,
+        "2027-01-17"
        ]
       ],
-      "statusT": "{2027-01-17}",
+      "statusT": "",
       "poster": "https://image.tmdb.org/t/p/w342/70AhJpOqU2oKyQF2paJA764CSje.jpg",
       "backdrop": "https://image.tmdb.org/t/p/w1280/f9BMWxAWzFqXtqayrAyNbDFg9cK.jpg",
       "blurb": "A scrappy lawyer takes on a Silicon Valley tech giant, from the creators of The Good Wife.",
       "rank": "",
       "liked": false,
       "watching": true,
-      "coming": true,
-      "whenKey": 20270017,
-      "whenGroup": "January 2027"
+      "coming": false,
+      "whenKey": 99999999,
+      "whenGroup": ""
      },
      {
       "id": "paramount:ncis-new-york",
@@ -9206,6 +9256,37 @@
       "coming": false,
       "whenKey": 99999999,
       "whenGroup": ""
+     },
+     {
+      "id": "paramount:the-ms-pat-show",
+      "t": "The Ms. Pat Show",
+      "appName": "Paramount+",
+      "color": "0x0064FFFF",
+      "channelId": "31440",
+      "contentId": "",
+      "mediaType": "series",
+      "note": "S6 premieres Jan 20, 2027",
+      "genre": "Comedy",
+      "status": "soon",
+      "statusText": "Jan 20, 2027",
+      "score": "",
+      "noteT": "S6 premieres {2027-01-20}",
+      "eps": [
+       [
+        6001,
+        "2027-01-20"
+       ]
+      ],
+      "statusT": "{2027-01-20}",
+      "poster": "https://image.tmdb.org/t/p/w342/sLNldjTfJjVWNE9SuIYiaXJf2Yp.jpg",
+      "backdrop": "https://image.tmdb.org/t/p/w1280/hIh5mM8VWrNlNjMEbMlG8Bmi7Tc.jpg",
+      "blurb": "A woman from Atlanta finds herself in conservative middle America where she lives her life as a reluctant suburban mom.",
+      "rank": "",
+      "liked": false,
+      "watching": false,
+      "coming": true,
+      "whenKey": 20270020,
+      "whenGroup": "January 2027"
      }
     ]
    },
@@ -9720,17 +9801,13 @@
       "channelId": "593099",
       "contentId": "",
       "mediaType": "series",
-      "note": "S1E9 out Dec 13; next Dec 20",
+      "note": "S1E10 out Dec 20; season finale",
       "genre": "Series",
       "status": "now",
       "statusText": "New episodes",
       "score": "",
-      "noteT": "S1E9 out {2026-12-13}; new episode {2026-12-20}",
+      "noteT": "S1E10 out {2026-12-20}; season finale",
       "eps": [
-       [
-        1009,
-        "2026-12-13"
-       ],
        [
         1010,
         "2026-12-20"
@@ -10379,20 +10456,20 @@
       "channelId": "13",
       "contentId": "B09TXNF2GW",
       "mediaType": "series",
-      "note": "S49E10 out Dec 13; next Dec 20",
+      "note": "S49E11 out Dec 20; next Dec 27",
       "genre": "Documentary, Family",
       "status": "now",
       "statusText": "New episodes",
       "score": "",
-      "noteT": "S49E10 out {2026-12-13}; new episode {2026-12-20}",
+      "noteT": "S49E11 out {2026-12-20}; new episode {2026-12-27}",
       "eps": [
-       [
-        49010,
-        "2026-12-13"
-       ],
        [
         49011,
         "2026-12-20"
+       ],
+       [
+        49012,
+        "2026-12-27"
        ]
       ],
       "statusT": "",
