@@ -1,6 +1,6 @@
 {
- "updated": "Mon 12:21 AM",
- "generatedAt": "2026-12-21T08:21:32.102Z",
+ "updated": "Tue 12:21 AM",
+ "generatedAt": "2026-12-22T08:21:53.832Z",
  "sections": [
   {
    "key": "now",
@@ -147,32 +147,6 @@
      "whenGroup": ""
     },
     {
-     "id": "hbomax:c-b-strike",
-     "t": "C.B. Strike",
-     "appName": "HBO Max",
-     "color": "0x7B2CFFFF",
-     "channelId": "61322",
-     "contentId": "19e27bc8-fc2a-453d-8087-9ec09258603b",
-     "mediaType": "series",
-     "note": "The Running Grave: final 3 eps out Dec 14; all 5 streaming",
-     "genre": "Crime drama",
-     "status": "now",
-     "statusText": "New episodes",
-     "score": "85",
-     "noteT": "The Running Grave: final 3 eps out {2026-12-14}; all 5 streaming",
-     "eps": [],
-     "statusT": "",
-     "poster": "https://image.tmdb.org/t/p/w342/9IF5DMeUcEaPXclFAfyMGP8CRg5.jpg",
-     "backdrop": "https://image.tmdb.org/t/p/w1280/x9yqsGeZjqmlCh5qVfhmFPp2kcH.jpg",
-     "blurb": "A war-veteran private eye and his partner crack London's darkest cases.",
-     "rank": "",
-     "liked": false,
-     "watching": true,
-     "coming": false,
-     "whenKey": 99999999,
-     "whenGroup": ""
-    },
-    {
      "id": "prime:maxton-hall",
      "t": "Maxton Hall",
      "appName": "Prime Video",
@@ -285,12 +259,12 @@
      "channelId": "31440",
      "contentId": "",
      "mediaType": "series",
-     "note": "S4E10 out Dec 18; season finale",
+     "note": "S4E10 out Dec 18; season finale; renewed for S5",
      "genre": "Crime comedy",
      "status": "now",
      "statusText": "New episodes",
      "score": "80",
-     "noteT": "S4E10 out {2026-12-18}; season finale",
+     "noteT": "S4E10 out {2026-12-18}; season finale; renewed for S5",
      "eps": [
       [
        4010,
@@ -316,12 +290,12 @@
      "channelId": "61322",
      "contentId": "d598abd3-d30a-4f46-83a5-4c70b8048908",
      "mediaType": "series",
-     "note": "New eps weekly; S4E8 out Dec 20",
+     "note": "S4E8 out Dec 20; season finale; renewed for S5",
      "genre": "Drama",
      "status": "now",
      "statusText": "New episodes",
      "score": "77",
-     "noteT": "New eps weekly; S4E8 out {2026-12-20}",
+     "noteT": "S4E8 out {2026-12-20}; season finale; renewed for S5",
      "eps": [
       [
        4008,
@@ -762,6 +736,37 @@
       "watching": false,
       "coming": true,
       "whenKey": 20270004,
+      "whenGroup": "January 2027"
+     },
+     {
+      "id": "paramount:tyler-perry-s-zatima",
+      "t": "Tyler Perry's Zatima",
+      "appName": "Paramount+",
+      "color": "0x0064FFFF",
+      "channelId": "31440",
+      "contentId": "",
+      "mediaType": "series",
+      "note": "S5 premieres Jan 5, 2027",
+      "genre": "Drama, Comedy",
+      "status": "soon",
+      "statusText": "Jan 5, 2027",
+      "score": "",
+      "noteT": "S5 premieres {2027-01-05}",
+      "eps": [
+       [
+        5001,
+        "2027-01-05"
+       ]
+      ],
+      "statusT": "{2027-01-05}",
+      "poster": "https://image.tmdb.org/t/p/w342/mccoy3vzuTHucJXkBL27SqcyAvv.jpg",
+      "backdrop": "https://image.tmdb.org/t/p/w1280/6Vtd3EMdOuoT3GIUKDbkDzSFp0Q.jpg",
+      "blurb": "Zac and Fatima take a huge step to strengthen their bond, but new friends and past actions interfere with their blossoming relationship.",
+      "rank": "",
+      "liked": false,
+      "watching": false,
+      "coming": true,
+      "whenKey": 20270005,
       "whenGroup": "January 2027"
      },
      {
@@ -1399,6 +1404,161 @@
       "coming": true,
       "whenKey": 20270020,
       "whenGroup": "January 2027"
+     },
+     {
+      "id": "netflix:ginny-georgia",
+      "t": "Ginny & Georgia",
+      "appName": "Netflix",
+      "color": "0xE50914FF",
+      "channelId": "12",
+      "contentId": "81025696",
+      "mediaType": "series",
+      "note": "S4 premieres Jan 21, 2027",
+      "genre": "Comedy, Drama",
+      "status": "soon",
+      "statusText": "Jan 21, 2027",
+      "score": "80",
+      "noteT": "S4 premieres {2027-01-21}",
+      "eps": [
+       [
+        4001,
+        "2027-01-21"
+       ]
+      ],
+      "statusT": "{2027-01-21}",
+      "poster": "https://image.tmdb.org/t/p/w342/vOwunzW4dx3n0J5mH40n9jTRSwY.jpg",
+      "backdrop": "https://image.tmdb.org/t/p/w1280/lPmUu3xkoksz3xsa1feIUoOBZrg.jpg",
+      "blurb": "Free-spirited Georgia and her two kids, Ginny and Austin, move north in search of a fresh start but find that the road to new beginnings can be bumpy.",
+      "rank": "",
+      "liked": false,
+      "watching": false,
+      "coming": true,
+      "whenKey": 20270021,
+      "whenGroup": "January 2027"
+     },
+     {
+      "id": "paramount:matlock",
+      "t": "Matlock",
+      "appName": "Paramount+",
+      "color": "0x0064FFFF",
+      "channelId": "31440",
+      "contentId": "",
+      "mediaType": "series",
+      "note": "S3 premieres Jan 21, 2027",
+      "genre": "Drama, Crime",
+      "status": "soon",
+      "statusText": "Jan 21, 2027",
+      "score": "68",
+      "noteT": "S3 premieres {2027-01-21}",
+      "eps": [
+       [
+        3001,
+        "2027-01-21"
+       ]
+      ],
+      "statusT": "{2027-01-21}",
+      "poster": "https://image.tmdb.org/t/p/w342/6kEAVyhalzv4HCAfnLfXUcF3nQZ.jpg",
+      "backdrop": "https://image.tmdb.org/t/p/w1280/amYND1mIdCYEGVqKEH764W4HBtb.jpg",
+      "blurb": "After achieving success in her younger years, the brilliant septuagenarian Madeline Matlock rejoins the workforce at a prestigious law firm where…",
+      "rank": "",
+      "liked": false,
+      "watching": false,
+      "coming": true,
+      "whenKey": 20270021,
+      "whenGroup": "January 2027"
+     },
+     {
+      "id": "paramount:eternally-yours",
+      "t": "Eternally Yours",
+      "appName": "Paramount+",
+      "color": "0x0064FFFF",
+      "channelId": "31440",
+      "contentId": "",
+      "mediaType": "series",
+      "note": "Next episode Jan 25, 2027",
+      "genre": "Comedy, Sci-Fi/Fantasy",
+      "status": "wait",
+      "statusText": "Jan 25, 2027",
+      "score": "",
+      "noteT": "Next episode {2027-01-25}",
+      "eps": [
+       [
+        1009,
+        "2026-12-10"
+       ]
+      ],
+      "statusT": "{2027-01-25}",
+      "poster": "https://image.tmdb.org/t/p/w342/gMKJJtwOnTkhkbdQabyo7OKTosb.jpg",
+      "backdrop": "https://image.tmdb.org/t/p/w1280/gwCBpVEwXl21rTPr61MSG5L6nlX.jpg",
+      "blurb": "Charles and Liz are a charming, married 500-year-old vampire couple whose relationship has survived centuries because, as vampires, divorce isn’t…",
+      "rank": "",
+      "liked": false,
+      "watching": false,
+      "coming": true,
+      "whenKey": 20270025,
+      "whenGroup": "January 2027"
+     },
+     {
+      "id": "paramount:cia",
+      "t": "CIA",
+      "appName": "Paramount+",
+      "color": "0x0064FFFF",
+      "channelId": "31440",
+      "contentId": "",
+      "mediaType": "series",
+      "note": "Next episode Jan 25, 2027",
+      "genre": "Crime, Drama",
+      "status": "wait",
+      "statusText": "Jan 25, 2027",
+      "score": "83",
+      "noteT": "Next episode {2027-01-25}",
+      "eps": [
+       [
+        2010,
+        "2026-12-14"
+       ]
+      ],
+      "statusT": "{2027-01-25}",
+      "poster": "https://image.tmdb.org/t/p/w342/fEXauqIabKrMPQ2lVTHKdrkrR4Z.jpg",
+      "backdrop": "https://image.tmdb.org/t/p/w1280/faxI8ewOUkQRy4z4vwP6kci8Ilk.jpg",
+      "blurb": "When by-the-book FBI Special Agent Bill Goodman is loaned out to a clandestine CIA/FBI task force, he finds himself teamed up with secretive and…",
+      "rank": "",
+      "liked": false,
+      "watching": false,
+      "coming": true,
+      "whenKey": 20270025,
+      "whenGroup": "January 2027"
+     },
+     {
+      "id": "paramount:fbi",
+      "t": "FBI",
+      "appName": "Paramount+",
+      "color": "0x0064FFFF",
+      "channelId": "31440",
+      "contentId": "",
+      "mediaType": "series",
+      "note": "Next episode Jan 25, 2027",
+      "genre": "Crime, Action/Adventure",
+      "status": "wait",
+      "statusText": "Jan 25, 2027",
+      "score": "79",
+      "noteT": "Next episode {2027-01-25}",
+      "eps": [
+       [
+        9010,
+        "2026-12-14"
+       ]
+      ],
+      "statusT": "{2027-01-25}",
+      "poster": "https://image.tmdb.org/t/p/w342/ok7rk8ras6W2mLC4T3lSNFoOADD.jpg",
+      "backdrop": "https://image.tmdb.org/t/p/w1280/cMCOc06ByYiWH8AlYmVhZbqB20T.jpg",
+      "blurb": "The New York office of the FBI brings to bear all their talents, intellect and technical expertise on major cases in order to keep their city and…",
+      "rank": "",
+      "liked": false,
+      "watching": false,
+      "coming": true,
+      "whenKey": 20270025,
+      "whenGroup": "January 2027"
      }
     ]
    },
@@ -1440,12 +1600,12 @@
       "channelId": "61322",
       "contentId": "c8f2532e-4477-41b5-b3f1-b64e024443dc",
       "mediaType": "series",
-      "note": "S2 premieres Feb 21, 2027 (reported)",
+      "note": "S2 premieres Feb 21, 2027",
       "genre": "Fantasy",
       "status": "wait",
       "statusText": "Feb 21, 2027",
       "score": "90",
-      "noteT": "S2 premieres {2027-02-21} (reported)",
+      "noteT": "S2 premieres {2027-02-21}",
       "eps": [
        [
         2001,
@@ -2076,6 +2236,37 @@
       "whenGroup": "No date yet"
      },
      {
+      "id": "hbomax:c-b-strike",
+      "t": "C.B. Strike",
+      "appName": "HBO Max",
+      "color": "0x7B2CFFFF",
+      "channelId": "61322",
+      "contentId": "19e27bc8-fc2a-453d-8087-9ec09258603b",
+      "mediaType": "series",
+      "note": "S7E5 out Dec 14 (finale); next season TBA",
+      "genre": "Crime drama",
+      "status": "wait",
+      "statusText": "Waiting",
+      "score": "85",
+      "noteT": "S7E5 out {2026-12-14} (finale); next season TBA",
+      "eps": [
+       [
+        7005,
+        "2026-12-14"
+       ]
+      ],
+      "statusT": "",
+      "poster": "https://image.tmdb.org/t/p/w342/9IF5DMeUcEaPXclFAfyMGP8CRg5.jpg",
+      "backdrop": "https://image.tmdb.org/t/p/w1280/x9yqsGeZjqmlCh5qVfhmFPp2kcH.jpg",
+      "blurb": "A war-veteran private eye and his partner crack London's darkest cases.",
+      "rank": "",
+      "liked": false,
+      "watching": true,
+      "coming": false,
+      "whenKey": 99999999,
+      "whenGroup": "No date yet"
+     },
+     {
       "id": "hbomax:the-chair-company",
       "t": "The Chair Company",
       "appName": "HBO Max",
@@ -2161,12 +2352,12 @@
       "channelId": "12",
       "contentId": "70264888",
       "mediaType": "series",
-      "note": "Standalone episodes",
+      "note": "S8 in production; date TBA",
       "genre": "Sci-fi anthology",
       "status": "wait",
       "statusText": "Waiting",
       "score": "84",
-      "noteT": "Standalone episodes",
+      "noteT": "S8 in production; date TBA",
       "eps": [],
       "statusT": "",
       "poster": "https://image.tmdb.org/t/p/w342/seN6rRfN0I6n8iDXjlSMk1QjNcq.jpg",
@@ -2218,12 +2409,12 @@
       "channelId": "12",
       "contentId": "81591296",
       "mediaType": "series",
-      "note": "Season 3 out Oct 22, 2026",
+      "note": "Renewed for S4; date TBA",
       "genre": "Rom-com",
       "status": "wait",
       "statusText": "Waiting",
       "score": "83",
-      "noteT": "Season 3 out {2026-10-22}",
+      "noteT": "Renewed for S4; date TBA",
       "eps": [],
       "statusT": "",
       "poster": "https://image.tmdb.org/t/p/w342/1RNtqMeSNNBkXqK8WPUMf72vGrt.jpg",
@@ -2270,12 +2461,12 @@
       "channelId": "31440",
       "contentId": "",
       "mediaType": "series",
-      "note": "Season 2 aired Sep–Nov 2026",
+      "note": "Renewed for S3; date TBA",
       "genre": "Crime drama",
       "status": "wait",
       "statusText": "Waiting",
       "score": "81",
-      "noteT": "Season 2 aired Sep–Nov 2026",
+      "noteT": "Renewed for S3; date TBA",
       "eps": [],
       "statusT": "",
       "poster": "https://image.tmdb.org/t/p/w342/5Xc7WpWsgflfgEMoBlf9TmWhfbH.jpg",
@@ -2521,41 +2712,6 @@
       "whenGroup": ""
      },
      {
-      "id": "paramount:cia",
-      "t": "CIA",
-      "appName": "Paramount+",
-      "color": "0x0064FFFF",
-      "channelId": "31440",
-      "contentId": "",
-      "mediaType": "series",
-      "note": "S2E10 out Dec 14; next Jan 25, 2027",
-      "genre": "Crime, Drama",
-      "status": "now",
-      "statusText": "New episodes",
-      "score": "83",
-      "noteT": "S2E10 out {2026-12-14}; new episode {2027-01-25}",
-      "eps": [
-       [
-        2010,
-        "2026-12-14"
-       ],
-       [
-        2011,
-        "2027-01-25"
-       ]
-      ],
-      "statusT": "",
-      "poster": "https://image.tmdb.org/t/p/w342/fEXauqIabKrMPQ2lVTHKdrkrR4Z.jpg",
-      "backdrop": "https://image.tmdb.org/t/p/w1280/faxI8ewOUkQRy4z4vwP6kci8Ilk.jpg",
-      "blurb": "When by-the-book FBI Special Agent Bill Goodman is loaned out to a clandestine CIA/FBI task force, he finds himself teamed up with secretive and…",
-      "rank": "",
-      "liked": false,
-      "watching": false,
-      "coming": false,
-      "whenKey": 99999999,
-      "whenGroup": ""
-     },
-     {
       "id": "hulu:high-potential",
       "t": "High Potential",
       "appName": "Hulu",
@@ -2699,12 +2855,12 @@
       "channelId": "31440",
       "contentId": "",
       "mediaType": "series",
-      "note": "S6E4 out Dec 10; next Jan 21, 2027",
+      "note": "New eps weekly; S6E5 out Jan 21, 2027",
       "genre": "Comedy, Sci-Fi/Fantasy",
       "status": "now",
       "statusText": "New episodes",
       "score": "81",
-      "noteT": "S6E4 out {2026-12-10}; new episode {2027-01-21}",
+      "noteT": "New eps weekly; S6E5 out {2027-01-21}",
       "eps": [
        [
         6004,
@@ -2760,6 +2916,37 @@
       "coming": false,
       "whenKey": 99999999,
       "whenGroup": ""
+     },
+     {
+      "id": "netflix:ginny-georgia",
+      "t": "Ginny & Georgia",
+      "appName": "Netflix",
+      "color": "0xE50914FF",
+      "channelId": "12",
+      "contentId": "81025696",
+      "mediaType": "series",
+      "note": "S4 premieres Jan 21, 2027",
+      "genre": "Comedy, Drama",
+      "status": "soon",
+      "statusText": "Jan 21, 2027",
+      "score": "80",
+      "noteT": "S4 premieres {2027-01-21}",
+      "eps": [
+       [
+        4001,
+        "2027-01-21"
+       ]
+      ],
+      "statusT": "{2027-01-21}",
+      "poster": "https://image.tmdb.org/t/p/w342/vOwunzW4dx3n0J5mH40n9jTRSwY.jpg",
+      "backdrop": "https://image.tmdb.org/t/p/w1280/lPmUu3xkoksz3xsa1feIUoOBZrg.jpg",
+      "blurb": "Free-spirited Georgia and her two kids, Ginny and Austin, move north in search of a fresh start but find that the road to new beginnings can be bumpy.",
+      "rank": "",
+      "liked": false,
+      "watching": false,
+      "coming": true,
+      "whenKey": 20270021,
+      "whenGroup": "January 2027"
      },
      {
       "id": "paramount:fire-country",
@@ -2956,41 +3143,6 @@
       "poster": "https://image.tmdb.org/t/p/w342/75am8jsmRHHcpIPkm4RyrMn851A.jpg",
       "backdrop": "https://image.tmdb.org/t/p/w1280/j9K1F7lWLHk0BsdDYRgP9V68HUm.jpg",
       "blurb": "Two teenage heavy-metal music fans occasionally do idiotic things because they're bored.",
-      "rank": "",
-      "liked": false,
-      "watching": false,
-      "coming": false,
-      "whenKey": 99999999,
-      "whenGroup": ""
-     },
-     {
-      "id": "paramount:fbi",
-      "t": "FBI",
-      "appName": "Paramount+",
-      "color": "0x0064FFFF",
-      "channelId": "31440",
-      "contentId": "",
-      "mediaType": "series",
-      "note": "S9E10 out Dec 14; next Jan 25, 2027",
-      "genre": "Crime, Action/Adventure",
-      "status": "now",
-      "statusText": "New episodes",
-      "score": "79",
-      "noteT": "S9E10 out {2026-12-14}; new episode {2027-01-25}",
-      "eps": [
-       [
-        9010,
-        "2026-12-14"
-       ],
-       [
-        9011,
-        "2027-01-25"
-       ]
-      ],
-      "statusT": "",
-      "poster": "https://image.tmdb.org/t/p/w342/ok7rk8ras6W2mLC4T3lSNFoOADD.jpg",
-      "backdrop": "https://image.tmdb.org/t/p/w1280/cMCOc06ByYiWH8AlYmVhZbqB20T.jpg",
-      "blurb": "The New York office of the FBI brings to bear all their talents, intellect and technical expertise on major cases in order to keep their city and…",
       "rank": "",
       "liked": false,
       "watching": false,
@@ -3297,16 +3449,20 @@
       "channelId": "593099",
       "contentId": "",
       "mediaType": "series",
-      "note": "S4E23 out Dec 16; season finale",
+      "note": "S4E26 out Dec 21; next Dec 22",
       "genre": "Action/Adventure, Crime",
       "status": "now",
       "statusText": "New episodes",
       "score": "76",
-      "noteT": "S4E23 out {2026-12-16}; season finale",
+      "noteT": "S4E26 out {2026-12-21}; new episode {2026-12-22}",
       "eps": [
        [
-        4023,
-        "2026-12-16"
+        4026,
+        "2026-12-21"
+       ],
+       [
+        4027,
+        "2026-12-22"
        ]
       ],
       "statusT": "",
@@ -3422,37 +3578,6 @@
       "whenGroup": ""
      },
      {
-      "id": "prime:de-viaje-con-los-derbez",
-      "t": "De viaje con los Derbez",
-      "appName": "Prime Video",
-      "color": "0x00A8E1FF",
-      "channelId": "13",
-      "contentId": "B0HFLZ49LN",
-      "mediaType": "series",
-      "note": "S6E7 out Dec 11; season finale",
-      "genre": "Documentary",
-      "status": "now",
-      "statusText": "New episodes",
-      "score": "75",
-      "noteT": "S6E7 out {2026-12-11}; season finale",
-      "eps": [
-       [
-        6007,
-        "2026-12-11"
-       ]
-      ],
-      "statusT": "",
-      "poster": "https://image.tmdb.org/t/p/w342/nS5uf4MujhmQCYvIiueeJbi7EVZ.jpg",
-      "backdrop": "https://image.tmdb.org/t/p/w1280/3G2a4w0oPl3fGfAAyws3YOdCggN.jpg",
-      "blurb": "The series follows the fun and endearing Derbez family as they discover new cultures in foreign lands and for the first time – all together and…",
-      "rank": "",
-      "liked": false,
-      "watching": false,
-      "coming": false,
-      "whenKey": 99999999,
-      "whenGroup": ""
-     },
-     {
       "id": "prime:unforgotten",
       "t": "Unforgotten",
       "appName": "Prime Video",
@@ -3511,6 +3636,41 @@
       "poster": "https://image.tmdb.org/t/p/w342/AiiQODMn4rRUOCrIYEABnKyqbnD.jpg",
       "backdrop": "https://image.tmdb.org/t/p/w1280/S4KxeAJ91j3PFZCQ2RYEs8BVQJ.jpg",
       "blurb": "Justin Timberlake looks back on three decades of fame and scrutiny.",
+      "rank": "",
+      "liked": false,
+      "watching": false,
+      "coming": false,
+      "whenKey": 99999999,
+      "whenGroup": ""
+     },
+     {
+      "id": "disney:recap",
+      "t": "Recap",
+      "appName": "Disney+",
+      "color": "0x1F6FFFFF",
+      "channelId": "291097",
+      "contentId": "",
+      "mediaType": "series",
+      "note": "S1E2 out Dec 15; next Dec 22",
+      "genre": "Drama",
+      "status": "now",
+      "statusText": "New episodes",
+      "score": "",
+      "noteT": "S1E2 out {2026-12-15}; new episode {2026-12-22}",
+      "eps": [
+       [
+        1002,
+        "2026-12-15"
+       ],
+       [
+        1003,
+        "2026-12-22"
+       ]
+      ],
+      "statusT": "",
+      "poster": "https://image.tmdb.org/t/p/w342/5TGqM00DZDIid21m4d8DvaG5Wg2.jpg",
+      "backdrop": "https://image.tmdb.org/t/p/w1280/5GiUyfZqNuXoaLv2HrqRjSQbO64.jpg",
+      "blurb": "A K Period Media indie series",
       "rank": "",
       "liked": false,
       "watching": false,
@@ -3662,20 +3822,20 @@
       "channelId": "61322",
       "contentId": "78fc952e-a0d2-47f8-9c62-35fa2c21037b",
       "mediaType": "series",
-      "note": "S1E1 out Dec 14; next Dec 21",
+      "note": "S1E2 out Dec 21; next Dec 28",
       "genre": "Series",
       "status": "now",
       "statusText": "New episodes",
       "score": "",
-      "noteT": "S1E1 out {2026-12-14}; new episode {2026-12-21}",
+      "noteT": "S1E2 out {2026-12-21}; new episode {2026-12-28}",
       "eps": [
-       [
-        1001,
-        "2026-12-14"
-       ],
        [
         1002,
         "2026-12-21"
+       ],
+       [
+        1003,
+        "2026-12-28"
        ]
       ],
       "statusT": "",
@@ -3892,68 +4052,6 @@
       "whenGroup": ""
      },
      {
-      "id": "netflix:mistletoe-murders",
-      "t": "Mistletoe Murders",
-      "appName": "Netflix",
-      "color": "0xE50914FF",
-      "channelId": "12",
-      "contentId": "83130704",
-      "mediaType": "series",
-      "note": "S3E6 out Dec 10; season finale",
-      "genre": "Drama, Mystery",
-      "status": "now",
-      "statusText": "New episodes",
-      "score": "",
-      "noteT": "S3E6 out {2026-12-10}; season finale",
-      "eps": [
-       [
-        3006,
-        "2026-12-10"
-       ]
-      ],
-      "statusT": "",
-      "poster": "https://image.tmdb.org/t/p/w342/8W9zyufl0IkIbOQchORIPqOPi69.jpg",
-      "backdrop": "https://image.tmdb.org/t/p/w1280/9nOTLXRPFcjI8fpCebRTfy6TPJZ.jpg",
-      "blurb": "Emily Lane is a good-natured Christmas shop owner with a secret past.",
-      "rank": "",
-      "liked": false,
-      "watching": false,
-      "coming": false,
-      "whenKey": 99999999,
-      "whenGroup": ""
-     },
-     {
-      "id": "netflix:the-murder-of-jonbene-t-ramsey",
-      "t": "The Murder of JonBenét Ramsey",
-      "appName": "Netflix",
-      "color": "0xE50914FF",
-      "channelId": "12",
-      "contentId": "82925778",
-      "mediaType": "series",
-      "note": "S1E6 out Dec 10; series finale",
-      "genre": "Drama, Crime",
-      "status": "now",
-      "statusText": "New episodes",
-      "score": "",
-      "noteT": "S1E6 out {2026-12-10}; series finale",
-      "eps": [
-       [
-        1006,
-        "2026-12-10"
-       ]
-      ],
-      "statusT": "",
-      "poster": "https://image.tmdb.org/t/p/w342/3kfAjdFEwozdlU341uDnyTpqmVh.jpg",
-      "backdrop": "https://image.tmdb.org/t/p/w1280/pcgNWjdkyTouK1Fm7RVS0O5rw11.jpg",
-      "blurb": "A dramatization of the Ramsey family's ordeal and the troubled investigation into their daughter's 1996 murder.",
-      "rank": "",
-      "liked": false,
-      "watching": false,
-      "coming": false,
-      "whenKey": 99999999,
-      "whenGroup": ""
-     },
-     {
       "id": "netflix:sunshine-girls",
       "t": "Sunshine Girls",
       "appName": "Netflix",
@@ -4082,72 +4180,6 @@
       "whenGroup": ""
      },
      {
-      "id": "paramount:eternally-yours",
-      "t": "Eternally Yours",
-      "appName": "Paramount+",
-      "color": "0x0064FFFF",
-      "channelId": "31440",
-      "contentId": "",
-      "mediaType": "series",
-      "note": "S1E9 out Dec 10; next Jan 25, 2027",
-      "genre": "Comedy, Sci-Fi/Fantasy",
-      "status": "now",
-      "statusText": "New episodes",
-      "score": "",
-      "noteT": "S1E9 out {2026-12-10}; new episode {2027-01-25}",
-      "eps": [
-       [
-        1009,
-        "2026-12-10"
-       ],
-       [
-        1010,
-        "2027-01-25"
-       ]
-      ],
-      "statusT": "",
-      "poster": "https://image.tmdb.org/t/p/w342/gMKJJtwOnTkhkbdQabyo7OKTosb.jpg",
-      "backdrop": "https://image.tmdb.org/t/p/w1280/gwCBpVEwXl21rTPr61MSG5L6nlX.jpg",
-      "blurb": "Charles and Liz are a charming, married 500-year-old vampire couple whose relationship has survived centuries because, as vampires, divorce isn’t…",
-      "rank": "",
-      "liked": false,
-      "watching": false,
-      "coming": false,
-      "whenKey": 99999999,
-      "whenGroup": ""
-     },
-     {
-      "id": "paramount:who-the-hell-is-hamish",
-      "t": "Who the Hell Is Hamish?",
-      "appName": "Paramount+",
-      "color": "0x0064FFFF",
-      "channelId": "31440",
-      "contentId": "",
-      "mediaType": "series",
-      "note": "S1E6 out Dec 10; season finale",
-      "genre": "Crime, Drama",
-      "status": "now",
-      "statusText": "New episodes",
-      "score": "",
-      "noteT": "S1E6 out {2026-12-10}; season finale",
-      "eps": [
-       [
-        1006,
-        "2026-12-10"
-       ]
-      ],
-      "statusT": "",
-      "poster": "https://image.tmdb.org/t/p/w342/eT2l6bIWCeovWd9DIOGr91m5hxN.jpg",
-      "backdrop": "https://image.tmdb.org/t/p/w1280/evOAQl8k7JbbyBo26odTf5eBJgE.jpg",
-      "blurb": "A charming con man swindles a string of victims until they band together to stop him.",
-      "rank": "",
-      "liked": false,
-      "watching": false,
-      "coming": false,
-      "whenKey": 99999999,
-      "whenGroup": ""
-     },
-     {
       "id": "peacock:ted-the-animated-series",
       "t": "Ted: The Animated Series",
       "appName": "Peacock",
@@ -4221,20 +4253,20 @@
       "channelId": "593099",
       "contentId": "",
       "mediaType": "series",
-      "note": "S2E6 out Dec 14; next Dec 21",
+      "note": "S2E7 out Dec 21; next Jan 4, 2027",
       "genre": "Comedy",
       "status": "now",
       "statusText": "New episodes",
       "score": "",
-      "noteT": "S2E6 out {2026-12-14}; new episode {2026-12-21}",
+      "noteT": "S2E7 out {2026-12-21}; new episode {2027-01-04}",
       "eps": [
-       [
-        2006,
-        "2026-12-14"
-       ],
        [
         2007,
         "2026-12-21"
+       ],
+       [
+        2008,
+        "2027-01-04"
        ]
       ],
       "statusT": "",
@@ -4276,37 +4308,6 @@
       "poster": "https://image.tmdb.org/t/p/w342/9ZAPU2IRSdI9xdVb42z2F1momJc.jpg",
       "backdrop": "https://image.tmdb.org/t/p/w1280/n0RJ41WxoROYkKOdJP0NU1hEktJ.jpg",
       "blurb": "A mature romance about a free-spirited woman and a reserved professor who marry quickly after a brief, passionate courtship.",
-      "rank": "",
-      "liked": false,
-      "watching": false,
-      "coming": false,
-      "whenKey": 99999999,
-      "whenGroup": ""
-     },
-     {
-      "id": "peacock:catfish-murders",
-      "t": "Catfish Murders",
-      "appName": "Peacock",
-      "color": "0xF5B700FF",
-      "channelId": "593099",
-      "contentId": "",
-      "mediaType": "series",
-      "note": "S1E9 out Dec 13; season finale",
-      "genre": "Documentary, Crime",
-      "status": "now",
-      "statusText": "New episodes",
-      "score": "",
-      "noteT": "S1E9 out {2026-12-13}; season finale",
-      "eps": [
-       [
-        1009,
-        "2026-12-13"
-       ]
-      ],
-      "statusT": "",
-      "poster": "https://image.tmdb.org/t/p/w342/aMM620x9juZDxT826MnoeYntF4Q.jpg",
-      "backdrop": "https://image.tmdb.org/t/p/w1280/t3aQIC1E39XvxVjcX9qKk63SOPq.jpg",
-      "blurb": "The series explores real-world true crime cases where online deception, false identities, and digital manipulation resulted in fatal violence",
       "rank": "",
       "liked": false,
       "watching": false,
@@ -5160,6 +5161,37 @@
       "whenGroup": "No date yet"
      },
      {
+      "id": "paramount:cia",
+      "t": "CIA",
+      "appName": "Paramount+",
+      "color": "0x0064FFFF",
+      "channelId": "31440",
+      "contentId": "",
+      "mediaType": "series",
+      "note": "Next episode Jan 25, 2027",
+      "genre": "Crime, Drama",
+      "status": "wait",
+      "statusText": "Jan 25, 2027",
+      "score": "83",
+      "noteT": "Next episode {2027-01-25}",
+      "eps": [
+       [
+        2010,
+        "2026-12-14"
+       ]
+      ],
+      "statusT": "{2027-01-25}",
+      "poster": "https://image.tmdb.org/t/p/w342/fEXauqIabKrMPQ2lVTHKdrkrR4Z.jpg",
+      "backdrop": "https://image.tmdb.org/t/p/w1280/faxI8ewOUkQRy4z4vwP6kci8Ilk.jpg",
+      "blurb": "When by-the-book FBI Special Agent Bill Goodman is loaned out to a clandestine CIA/FBI task force, he finds himself teamed up with secretive and…",
+      "rank": "",
+      "liked": false,
+      "watching": false,
+      "coming": true,
+      "whenKey": 20270025,
+      "whenGroup": "January 2027"
+     },
+     {
       "id": "prime:mr-mrs-smith",
       "t": "Mr. & Mrs. Smith",
       "appName": "Prime Video",
@@ -5399,6 +5431,37 @@
       "whenGroup": "No date yet"
      },
      {
+      "id": "paramount:fbi",
+      "t": "FBI",
+      "appName": "Paramount+",
+      "color": "0x0064FFFF",
+      "channelId": "31440",
+      "contentId": "",
+      "mediaType": "series",
+      "note": "Next episode Jan 25, 2027",
+      "genre": "Crime, Action/Adventure",
+      "status": "wait",
+      "statusText": "Jan 25, 2027",
+      "score": "79",
+      "noteT": "Next episode {2027-01-25}",
+      "eps": [
+       [
+        9010,
+        "2026-12-14"
+       ]
+      ],
+      "statusT": "{2027-01-25}",
+      "poster": "https://image.tmdb.org/t/p/w342/ok7rk8ras6W2mLC4T3lSNFoOADD.jpg",
+      "backdrop": "https://image.tmdb.org/t/p/w1280/cMCOc06ByYiWH8AlYmVhZbqB20T.jpg",
+      "blurb": "The New York office of the FBI brings to bear all their talents, intellect and technical expertise on major cases in order to keep their city and…",
+      "rank": "",
+      "liked": false,
+      "watching": false,
+      "coming": true,
+      "whenKey": 20270025,
+      "whenGroup": "January 2027"
+     },
+     {
       "id": "hulu:scrubs",
       "t": "Scrubs",
       "appName": "Hulu",
@@ -5422,6 +5485,37 @@
       "poster": "https://image.tmdb.org/t/p/w342/l1EzNg0WMaoAu7oPa2oMXLizc4W.jpg",
       "backdrop": "https://image.tmdb.org/t/p/w1280/qkxgja3V0eSjQYX8oLKidRVJ2Md.jpg",
       "blurb": "J.D.",
+      "rank": "",
+      "liked": false,
+      "watching": false,
+      "coming": false,
+      "whenKey": 99999999,
+      "whenGroup": "No date yet"
+     },
+     {
+      "id": "prime:de-viaje-con-los-derbez",
+      "t": "De viaje con los Derbez",
+      "appName": "Prime Video",
+      "color": "0x00A8E1FF",
+      "channelId": "13",
+      "contentId": "B0HFLZ49LN",
+      "mediaType": "series",
+      "note": "S6 finale aired Dec 11; next season TBA",
+      "genre": "Documentary",
+      "status": "wait",
+      "statusText": "Waiting",
+      "score": "75",
+      "noteT": "S6 finale aired {2026-12-11}; next season TBA",
+      "eps": [
+       [
+        6007,
+        "2026-12-11"
+       ]
+      ],
+      "statusT": "",
+      "poster": "https://image.tmdb.org/t/p/w342/nS5uf4MujhmQCYvIiueeJbi7EVZ.jpg",
+      "backdrop": "https://image.tmdb.org/t/p/w1280/3G2a4w0oPl3fGfAAyws3YOdCggN.jpg",
+      "blurb": "The series follows the fun and endearing Derbez family as they discover new cultures in foreign lands and for the first time – all together and…",
       "rank": "",
       "liked": false,
       "watching": false,
@@ -5484,6 +5578,37 @@
       "poster": "https://image.tmdb.org/t/p/w342/yOH3ZlaOSEGRlO0rLNR6TXuspNb.jpg",
       "backdrop": "https://image.tmdb.org/t/p/w1280/pjDr2YJR1XsfVTeiIKRpPqN9GHG.jpg",
       "blurb": "Follows the 101st Airborne's daring missions inside Nazi-occupied Europe, from D-Day to VE-Day, using colorized and previously unseen archival…",
+      "rank": "",
+      "liked": false,
+      "watching": false,
+      "coming": false,
+      "whenKey": 99999999,
+      "whenGroup": ""
+     },
+     {
+      "id": "netflix:the-murder-of-jonbene-t-ramsey",
+      "t": "The Murder of JonBenét Ramsey",
+      "appName": "Netflix",
+      "color": "0xE50914FF",
+      "channelId": "12",
+      "contentId": "82925778",
+      "mediaType": "series",
+      "note": "Complete; finale aired Dec 10",
+      "genre": "Drama, Crime",
+      "status": "done",
+      "statusText": "Ready to binge",
+      "score": "",
+      "noteT": "Complete; finale aired {2026-12-10}",
+      "eps": [
+       [
+        1006,
+        "2026-12-10"
+       ]
+      ],
+      "statusT": "",
+      "poster": "https://image.tmdb.org/t/p/w342/3kfAjdFEwozdlU341uDnyTpqmVh.jpg",
+      "backdrop": "https://image.tmdb.org/t/p/w1280/pcgNWjdkyTouK1Fm7RVS0O5rw11.jpg",
+      "blurb": "A dramatization of the Ramsey family's ordeal and the troubled investigation into their daughter's 1996 murder.",
       "rank": "",
       "liked": false,
       "watching": false,
@@ -6159,6 +6284,41 @@
       "coming": false,
       "whenKey": 99999999,
       "whenGroup": "No date yet"
+     },
+     {
+      "id": "disney:recap",
+      "t": "Recap",
+      "appName": "Disney+",
+      "color": "0x1F6FFFFF",
+      "channelId": "291097",
+      "contentId": "",
+      "mediaType": "series",
+      "note": "S1E2 out Dec 15; next Dec 22",
+      "genre": "Drama",
+      "status": "now",
+      "statusText": "New episodes",
+      "score": "",
+      "noteT": "S1E2 out {2026-12-15}; new episode {2026-12-22}",
+      "eps": [
+       [
+        1002,
+        "2026-12-15"
+       ],
+       [
+        1003,
+        "2026-12-22"
+       ]
+      ],
+      "statusT": "",
+      "poster": "https://image.tmdb.org/t/p/w342/5TGqM00DZDIid21m4d8DvaG5Wg2.jpg",
+      "backdrop": "https://image.tmdb.org/t/p/w1280/5GiUyfZqNuXoaLv2HrqRjSQbO64.jpg",
+      "blurb": "A K Period Media indie series",
+      "rank": "",
+      "liked": false,
+      "watching": false,
+      "coming": false,
+      "whenKey": 99999999,
+      "whenGroup": ""
      }
     ]
    },
@@ -6231,12 +6391,12 @@
       "channelId": "61322",
       "contentId": "c8f2532e-4477-41b5-b3f1-b64e024443dc",
       "mediaType": "series",
-      "note": "S2 premieres Feb 21, 2027 (reported)",
+      "note": "S2 premieres Feb 21, 2027",
       "genre": "Fantasy",
       "status": "wait",
       "statusText": "Feb 21, 2027",
       "score": "90",
-      "noteT": "S2 premieres {2027-02-21} (reported)",
+      "noteT": "S2 premieres {2027-02-21}",
       "eps": [
        [
         2001,
@@ -6366,13 +6526,18 @@
       "channelId": "61322",
       "contentId": "19e27bc8-fc2a-453d-8087-9ec09258603b",
       "mediaType": "series",
-      "note": "The Running Grave: final 3 eps out Dec 14; all 5 streaming",
+      "note": "S7E5 out Dec 14 (finale); next season TBA",
       "genre": "Crime drama",
-      "status": "now",
-      "statusText": "New episodes",
+      "status": "wait",
+      "statusText": "Waiting",
       "score": "85",
-      "noteT": "The Running Grave: final 3 eps out {2026-12-14}; all 5 streaming",
-      "eps": [],
+      "noteT": "S7E5 out {2026-12-14} (finale); next season TBA",
+      "eps": [
+       [
+        7005,
+        "2026-12-14"
+       ]
+      ],
       "statusT": "",
       "poster": "https://image.tmdb.org/t/p/w342/9IF5DMeUcEaPXclFAfyMGP8CRg5.jpg",
       "backdrop": "https://image.tmdb.org/t/p/w1280/x9yqsGeZjqmlCh5qVfhmFPp2kcH.jpg",
@@ -6382,7 +6547,7 @@
       "watching": true,
       "coming": false,
       "whenKey": 99999999,
-      "whenGroup": ""
+      "whenGroup": "No date yet"
      },
      {
       "id": "hbomax:peacemaker",
@@ -6496,12 +6661,12 @@
       "channelId": "61322",
       "contentId": "d598abd3-d30a-4f46-83a5-4c70b8048908",
       "mediaType": "series",
-      "note": "New eps weekly; S4E8 out Dec 20",
+      "note": "S4E8 out Dec 20; season finale; renewed for S5",
       "genre": "Drama",
       "status": "now",
       "statusText": "New episodes",
       "score": "77",
-      "noteT": "New eps weekly; S4E8 out {2026-12-20}",
+      "noteT": "S4E8 out {2026-12-20}; season finale; renewed for S5",
       "eps": [
        [
         4008,
@@ -6849,20 +7014,20 @@
       "channelId": "61322",
       "contentId": "78fc952e-a0d2-47f8-9c62-35fa2c21037b",
       "mediaType": "series",
-      "note": "S1E1 out Dec 14; next Dec 21",
+      "note": "S1E2 out Dec 21; next Dec 28",
       "genre": "Series",
       "status": "now",
       "statusText": "New episodes",
       "score": "",
-      "noteT": "S1E1 out {2026-12-14}; new episode {2026-12-21}",
+      "noteT": "S1E2 out {2026-12-21}; new episode {2026-12-28}",
       "eps": [
-       [
-        1001,
-        "2026-12-14"
-       ],
        [
         1002,
         "2026-12-21"
+       ],
+       [
+        1003,
+        "2026-12-28"
        ]
       ],
       "statusT": "",
@@ -7860,12 +8025,12 @@
       "channelId": "12",
       "contentId": "70264888",
       "mediaType": "series",
-      "note": "Standalone episodes",
+      "note": "S8 in production; date TBA",
       "genre": "Sci-fi anthology",
       "status": "wait",
       "statusText": "Waiting",
       "score": "84",
-      "noteT": "Standalone episodes",
+      "noteT": "S8 in production; date TBA",
       "eps": [],
       "statusT": "",
       "poster": "https://image.tmdb.org/t/p/w342/seN6rRfN0I6n8iDXjlSMk1QjNcq.jpg",
@@ -7886,12 +8051,12 @@
       "channelId": "12",
       "contentId": "81591296",
       "mediaType": "series",
-      "note": "Season 3 out Oct 22, 2026",
+      "note": "Renewed for S4; date TBA",
       "genre": "Rom-com",
       "status": "wait",
       "statusText": "Waiting",
       "score": "83",
-      "noteT": "Season 3 out {2026-10-22}",
+      "noteT": "Renewed for S4; date TBA",
       "eps": [],
       "statusT": "",
       "poster": "https://image.tmdb.org/t/p/w342/1RNtqMeSNNBkXqK8WPUMf72vGrt.jpg",
@@ -8014,6 +8179,37 @@
       "whenGroup": "Sometime in 2027"
      },
      {
+      "id": "netflix:ginny-georgia",
+      "t": "Ginny & Georgia",
+      "appName": "Netflix",
+      "color": "0xE50914FF",
+      "channelId": "12",
+      "contentId": "81025696",
+      "mediaType": "series",
+      "note": "S4 premieres Jan 21, 2027",
+      "genre": "Comedy, Drama",
+      "status": "soon",
+      "statusText": "Jan 21, 2027",
+      "score": "80",
+      "noteT": "S4 premieres {2027-01-21}",
+      "eps": [
+       [
+        4001,
+        "2027-01-21"
+       ]
+      ],
+      "statusT": "{2027-01-21}",
+      "poster": "https://image.tmdb.org/t/p/w342/vOwunzW4dx3n0J5mH40n9jTRSwY.jpg",
+      "backdrop": "https://image.tmdb.org/t/p/w1280/lPmUu3xkoksz3xsa1feIUoOBZrg.jpg",
+      "blurb": "Free-spirited Georgia and her two kids, Ginny and Austin, move north in search of a fresh start but find that the road to new beginnings can be bumpy.",
+      "rank": "12",
+      "liked": false,
+      "watching": false,
+      "coming": true,
+      "whenKey": 20270021,
+      "whenGroup": "January 2027"
+     },
+     {
       "id": "netflix:3-body-problem",
       "t": "3 Body Problem",
       "appName": "Netflix",
@@ -8037,7 +8233,7 @@
       "poster": "https://image.tmdb.org/t/p/w342/ykZ7hlShkdRQaL2aiieXdEMmrLb.jpg",
       "backdrop": "https://image.tmdb.org/t/p/w1280/ciizJ9Okzt9tBBGK7Q3T14LFT2j.jpg",
       "blurb": "Five scientist friends face an existential threat as the laws of physics start to unravel.",
-      "rank": "12",
+      "rank": "13",
       "liked": false,
       "watching": false,
       "coming": true,
@@ -8068,7 +8264,7 @@
       "poster": "https://image.tmdb.org/t/p/w342/c0bkO416OU7YGdOFktk45H8REgL.jpg",
       "backdrop": "https://image.tmdb.org/t/p/w1280/jXTZaHarR9TZiMoQwiQWsGYXqnS.jpg",
       "blurb": "New passions.",
-      "rank": "13",
+      "rank": "14",
       "liked": false,
       "watching": true,
       "coming": true,
@@ -8180,12 +8376,12 @@
       "channelId": "12",
       "contentId": "83130704",
       "mediaType": "series",
-      "note": "S3E6 out Dec 10; season finale",
+      "note": "S3 finale aired Dec 10; next season TBA",
       "genre": "Drama, Mystery",
-      "status": "now",
-      "statusText": "New episodes",
+      "status": "wait",
+      "statusText": "Waiting",
       "score": "",
-      "noteT": "S3E6 out {2026-12-10}; season finale",
+      "noteT": "S3 finale aired {2026-12-10}; next season TBA",
       "eps": [
        [
         3006,
@@ -8201,7 +8397,7 @@
       "watching": false,
       "coming": false,
       "whenKey": 99999999,
-      "whenGroup": ""
+      "whenGroup": "No date yet"
      },
      {
       "id": "netflix:collect-praise",
@@ -8242,12 +8438,12 @@
       "channelId": "12",
       "contentId": "82925778",
       "mediaType": "series",
-      "note": "S1E6 out Dec 10; series finale",
+      "note": "Complete; finale aired Dec 10",
       "genre": "Drama, Crime",
-      "status": "now",
-      "statusText": "New episodes",
+      "status": "done",
+      "statusText": "Ready to binge",
       "score": "",
-      "noteT": "S1E6 out {2026-12-10}; series finale",
+      "noteT": "Complete; finale aired {2026-12-10}",
       "eps": [
        [
         1006,
@@ -8520,32 +8716,28 @@
       "channelId": "31440",
       "contentId": "",
       "mediaType": "series",
-      "note": "S2E10 out Dec 14; next Jan 25, 2027",
+      "note": "Next episode Jan 25, 2027",
       "genre": "Crime, Drama",
-      "status": "now",
-      "statusText": "New episodes",
+      "status": "wait",
+      "statusText": "Jan 25, 2027",
       "score": "83",
-      "noteT": "S2E10 out {2026-12-14}; new episode {2027-01-25}",
+      "noteT": "Next episode {2027-01-25}",
       "eps": [
        [
         2010,
         "2026-12-14"
-       ],
-       [
-        2011,
-        "2027-01-25"
        ]
       ],
-      "statusT": "",
+      "statusT": "{2027-01-25}",
       "poster": "https://image.tmdb.org/t/p/w342/fEXauqIabKrMPQ2lVTHKdrkrR4Z.jpg",
       "backdrop": "https://image.tmdb.org/t/p/w1280/faxI8ewOUkQRy4z4vwP6kci8Ilk.jpg",
       "blurb": "When by-the-book FBI Special Agent Bill Goodman is loaned out to a clandestine CIA/FBI task force, he finds himself teamed up with secretive and…",
       "rank": "7",
       "liked": false,
       "watching": false,
-      "coming": false,
-      "whenKey": 99999999,
-      "whenGroup": ""
+      "coming": true,
+      "whenKey": 20270025,
+      "whenGroup": "January 2027"
      },
      {
       "id": "paramount:lioness",
@@ -8581,12 +8773,12 @@
       "channelId": "31440",
       "contentId": "",
       "mediaType": "series",
-      "note": "Season 2 aired Sep–Nov 2026",
+      "note": "Renewed for S3; date TBA",
       "genre": "Crime drama",
       "status": "wait",
       "statusText": "Waiting",
       "score": "81",
-      "noteT": "Season 2 aired Sep–Nov 2026",
+      "noteT": "Renewed for S3; date TBA",
       "eps": [],
       "statusT": "",
       "poster": "https://image.tmdb.org/t/p/w342/5Xc7WpWsgflfgEMoBlf9TmWhfbH.jpg",
@@ -8607,12 +8799,12 @@
       "channelId": "31440",
       "contentId": "",
       "mediaType": "series",
-      "note": "S6E4 out Dec 10; next Jan 21, 2027",
+      "note": "New eps weekly; S6E5 out Jan 21, 2027",
       "genre": "Comedy, Sci-Fi/Fantasy",
       "status": "now",
       "statusText": "New episodes",
       "score": "81",
-      "noteT": "S6E4 out {2026-12-10}; new episode {2027-01-21}",
+      "noteT": "New eps weekly; S6E5 out {2027-01-21}",
       "eps": [
        [
         6004,
@@ -8668,12 +8860,12 @@
       "channelId": "31440",
       "contentId": "",
       "mediaType": "series",
-      "note": "S4E10 out Dec 18; season finale",
+      "note": "S4E10 out Dec 18; season finale; renewed for S5",
       "genre": "Crime comedy",
       "status": "now",
       "statusText": "New episodes",
       "score": "80",
-      "noteT": "S4E10 out {2026-12-18}; season finale",
+      "noteT": "S4E10 out {2026-12-18}; season finale; renewed for S5",
       "eps": [
        [
         4010,
@@ -8861,32 +9053,28 @@
       "channelId": "31440",
       "contentId": "",
       "mediaType": "series",
-      "note": "S9E10 out Dec 14; next Jan 25, 2027",
+      "note": "Next episode Jan 25, 2027",
       "genre": "Crime, Action/Adventure",
-      "status": "now",
-      "statusText": "New episodes",
+      "status": "wait",
+      "statusText": "Jan 25, 2027",
       "score": "79",
-      "noteT": "S9E10 out {2026-12-14}; new episode {2027-01-25}",
+      "noteT": "Next episode {2027-01-25}",
       "eps": [
        [
         9010,
         "2026-12-14"
-       ],
-       [
-        9011,
-        "2027-01-25"
        ]
       ],
-      "statusT": "",
+      "statusT": "{2027-01-25}",
       "poster": "https://image.tmdb.org/t/p/w342/ok7rk8ras6W2mLC4T3lSNFoOADD.jpg",
       "backdrop": "https://image.tmdb.org/t/p/w1280/cMCOc06ByYiWH8AlYmVhZbqB20T.jpg",
       "blurb": "The New York office of the FBI brings to bear all their talents, intellect and technical expertise on major cases in order to keep their city and…",
       "rank": "18",
       "liked": false,
       "watching": false,
-      "coming": false,
-      "whenKey": 99999999,
-      "whenGroup": ""
+      "coming": true,
+      "whenKey": 20270025,
+      "whenGroup": "January 2027"
      },
      {
       "id": "paramount:mayor-of-kingstown",
@@ -9168,32 +9356,28 @@
       "channelId": "31440",
       "contentId": "",
       "mediaType": "series",
-      "note": "S1E9 out Dec 10; next Jan 25, 2027",
+      "note": "Next episode Jan 25, 2027",
       "genre": "Comedy, Sci-Fi/Fantasy",
-      "status": "now",
-      "statusText": "New episodes",
+      "status": "wait",
+      "statusText": "Jan 25, 2027",
       "score": "",
-      "noteT": "S1E9 out {2026-12-10}; new episode {2027-01-25}",
+      "noteT": "Next episode {2027-01-25}",
       "eps": [
        [
         1009,
         "2026-12-10"
-       ],
-       [
-        1010,
-        "2027-01-25"
        ]
       ],
-      "statusT": "",
+      "statusT": "{2027-01-25}",
       "poster": "https://image.tmdb.org/t/p/w342/gMKJJtwOnTkhkbdQabyo7OKTosb.jpg",
       "backdrop": "https://image.tmdb.org/t/p/w1280/gwCBpVEwXl21rTPr61MSG5L6nlX.jpg",
       "blurb": "Charles and Liz are a charming, married 500-year-old vampire couple whose relationship has survived centuries because, as vampires, divorce isn’t…",
       "rank": "",
       "liked": false,
       "watching": false,
-      "coming": false,
-      "whenKey": 99999999,
-      "whenGroup": ""
+      "coming": true,
+      "whenKey": 20270025,
+      "whenGroup": "January 2027"
      },
      {
       "id": "paramount:the-elite-army-rangers",
@@ -9234,12 +9418,12 @@
       "channelId": "31440",
       "contentId": "",
       "mediaType": "series",
-      "note": "S1E6 out Dec 10; season finale",
+      "note": "S1 finale aired Dec 10; next season TBA",
       "genre": "Crime, Drama",
-      "status": "now",
-      "statusText": "New episodes",
+      "status": "wait",
+      "statusText": "Waiting",
       "score": "",
-      "noteT": "S1E6 out {2026-12-10}; season finale",
+      "noteT": "S1 finale aired {2026-12-10}; next season TBA",
       "eps": [
        [
         1006,
@@ -9255,7 +9439,7 @@
       "watching": false,
       "coming": false,
       "whenKey": 99999999,
-      "whenGroup": ""
+      "whenGroup": "No date yet"
      },
      {
       "id": "paramount:the-ms-pat-show",
@@ -9286,6 +9470,37 @@
       "watching": false,
       "coming": true,
       "whenKey": 20270020,
+      "whenGroup": "January 2027"
+     },
+     {
+      "id": "paramount:tyler-perry-s-zatima",
+      "t": "Tyler Perry's Zatima",
+      "appName": "Paramount+",
+      "color": "0x0064FFFF",
+      "channelId": "31440",
+      "contentId": "",
+      "mediaType": "series",
+      "note": "S5 premieres Jan 5, 2027",
+      "genre": "Drama, Comedy",
+      "status": "soon",
+      "statusText": "Jan 5, 2027",
+      "score": "",
+      "noteT": "S5 premieres {2027-01-05}",
+      "eps": [
+       [
+        5001,
+        "2027-01-05"
+       ]
+      ],
+      "statusT": "{2027-01-05}",
+      "poster": "https://image.tmdb.org/t/p/w342/mccoy3vzuTHucJXkBL27SqcyAvv.jpg",
+      "backdrop": "https://image.tmdb.org/t/p/w1280/6Vtd3EMdOuoT3GIUKDbkDzSFp0Q.jpg",
+      "blurb": "Zac and Fatima take a huge step to strengthen their bond, but new friends and past actions interfere with their blossoming relationship.",
+      "rank": "",
+      "liked": false,
+      "watching": false,
+      "coming": true,
+      "whenKey": 20270005,
       "whenGroup": "January 2027"
      }
     ]
@@ -9603,16 +9818,20 @@
       "channelId": "593099",
       "contentId": "",
       "mediaType": "series",
-      "note": "S4E23 out Dec 16; season finale",
+      "note": "S4E26 out Dec 21; next Dec 22",
       "genre": "Action/Adventure, Crime",
       "status": "now",
       "statusText": "New episodes",
       "score": "76",
-      "noteT": "S4E23 out {2026-12-16}; season finale",
+      "noteT": "S4E26 out {2026-12-21}; new episode {2026-12-22}",
       "eps": [
        [
-        4023,
-        "2026-12-16"
+        4026,
+        "2026-12-21"
+       ],
+       [
+        4027,
+        "2026-12-22"
        ]
       ],
       "statusT": "",
@@ -9700,20 +9919,20 @@
       "channelId": "593099",
       "contentId": "",
       "mediaType": "series",
-      "note": "S2E6 out Dec 14; next Dec 21",
+      "note": "S2E7 out Dec 21; next Jan 4, 2027",
       "genre": "Comedy",
       "status": "now",
       "statusText": "New episodes",
       "score": "",
-      "noteT": "S2E6 out {2026-12-14}; new episode {2026-12-21}",
+      "noteT": "S2E7 out {2026-12-21}; new episode {2027-01-04}",
       "eps": [
-       [
-        2006,
-        "2026-12-14"
-       ],
        [
         2007,
         "2026-12-21"
+       ],
+       [
+        2008,
+        "2027-01-04"
        ]
       ],
       "statusT": "",
@@ -9770,12 +9989,12 @@
       "channelId": "593099",
       "contentId": "",
       "mediaType": "series",
-      "note": "S1E9 out Dec 13; season finale",
+      "note": "S1 finale aired Dec 13; next season TBA",
       "genre": "Documentary, Crime",
-      "status": "now",
-      "statusText": "New episodes",
+      "status": "wait",
+      "statusText": "Waiting",
       "score": "",
-      "noteT": "S1E9 out {2026-12-13}; season finale",
+      "noteT": "S1 finale aired {2026-12-13}; next season TBA",
       "eps": [
        [
         1009,
@@ -9791,7 +10010,7 @@
       "watching": false,
       "coming": false,
       "whenKey": 99999999,
-      "whenGroup": ""
+      "whenGroup": "No date yet"
      },
      {
       "id": "peacock:snapped-killer-moms",
@@ -10363,12 +10582,12 @@
       "channelId": "13",
       "contentId": "B0HFLZ49LN",
       "mediaType": "series",
-      "note": "S6E7 out Dec 11; season finale",
+      "note": "S6 finale aired Dec 11; next season TBA",
       "genre": "Documentary",
-      "status": "now",
-      "statusText": "New episodes",
+      "status": "wait",
+      "statusText": "Waiting",
       "score": "75",
-      "noteT": "S6E7 out {2026-12-11}; season finale",
+      "noteT": "S6 finale aired {2026-12-11}; next season TBA",
       "eps": [
        [
         6007,
@@ -10384,7 +10603,7 @@
       "watching": false,
       "coming": false,
       "whenKey": 99999999,
-      "whenGroup": ""
+      "whenGroup": "No date yet"
      },
      {
       "id": "prime:unforgotten",
