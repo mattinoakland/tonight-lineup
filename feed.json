@@ -1,6 +1,6 @@
 {
- "updated": "Tue 12:21 AM",
- "generatedAt": "2026-12-22T08:21:53.832Z",
+ "updated": "Wed 12:22 AM",
+ "generatedAt": "2026-12-23T08:22:11.696Z",
  "sections": [
   {
    "key": "now",
@@ -119,20 +119,20 @@
      "channelId": "2285",
      "contentId": "ef31c7e1-cd0f-4e07-848d-1cbfedb50ddf",
      "mediaType": "series",
-     "note": "S6E4 out Dec 15; next Dec 22",
+     "note": "S6E5 out Dec 22; next Dec 29",
      "genre": "Mystery comedy",
      "status": "now",
      "statusText": "New episodes",
      "score": "86",
-     "noteT": "S6E4 out {2026-12-15}; new episode {2026-12-22}",
+     "noteT": "S6E5 out {2026-12-22}; new episode {2026-12-29}",
      "eps": [
-      [
-       6004,
-       "2026-12-15"
-      ],
       [
        6005,
        "2026-12-22"
+      ],
+      [
+       6006,
+       "2026-12-29"
       ]
      ],
      "statusT": "",
@@ -154,19 +154,15 @@
      "channelId": "13",
      "contentId": "B0HG3ZDY3S",
      "mediaType": "series",
-     "note": "Final S3: eps 3–4 out Dec 16; finale Dec 23",
+     "note": "Final S3: eps 5–6 out Dec 23; series finale",
      "genre": "Romance drama",
      "status": "now",
      "statusText": "New episodes",
      "score": "83",
-     "noteT": "Final S3: eps 3–4 out {2026-12-16}; finale {2026-12-23}",
+     "noteT": "Final S3: eps 5–6 out {2026-12-23}; series finale",
      "eps": [
       [
-       3004,
-       "2026-12-16"
-      ],
-      [
-       3005,
+       3006,
        "2026-12-23"
       ]
      ],
@@ -189,20 +185,20 @@
      "channelId": "551012",
      "contentId": "https%3A%2F%2Ftv.apple.com%2Fus%2Fshow%2Fbad-monkey%2Fumc.cmc.2qoep59s6qukjonprttysfs8x",
      "mediaType": "series",
-     "note": "S2E3 out Dec 15; next Dec 22",
+     "note": "S2E4 out Dec 22; next Dec 29",
      "genre": "Crime comedy",
      "status": "now",
      "statusText": "New episodes",
      "score": "82",
-     "noteT": "S2E3 out {2026-12-15}; new episode {2026-12-22}",
+     "noteT": "S2E4 out {2026-12-22}; new episode {2026-12-29}",
      "eps": [
-      [
-       2003,
-       "2026-12-15"
-      ],
       [
        2004,
        "2026-12-22"
+      ],
+      [
+       2005,
+       "2026-12-29"
       ]
      ],
      "statusT": "",
@@ -259,12 +255,12 @@
      "channelId": "31440",
      "contentId": "",
      "mediaType": "series",
-     "note": "S4E10 out Dec 18; season finale; renewed for S5",
+     "note": "S4E10 out Dec 18; season finale",
      "genre": "Crime comedy",
      "status": "now",
      "statusText": "New episodes",
      "score": "80",
-     "noteT": "S4E10 out {2026-12-18}; season finale; renewed for S5",
+     "noteT": "S4E10 out {2026-12-18}; season finale",
      "eps": [
       [
        4010,
@@ -290,12 +286,12 @@
      "channelId": "61322",
      "contentId": "d598abd3-d30a-4f46-83a5-4c70b8048908",
      "mediaType": "series",
-     "note": "S4E8 out Dec 20; season finale; renewed for S5",
+     "note": "S4E8 out Dec 20; season finale",
      "genre": "Drama",
      "status": "now",
      "statusText": "New episodes",
      "score": "77",
-     "noteT": "S4E8 out {2026-12-20}; season finale; renewed for S5",
+     "noteT": "S4E8 out {2026-12-20}; season finale",
      "eps": [
       [
        4008,
@@ -442,6 +438,32 @@
      "poster": "https://image.tmdb.org/t/p/w342/sWgBv7LV2PRoQgkxwlibdGXKz1S.jpg",
      "backdrop": "https://image.tmdb.org/t/p/w1280/9zcbqSxdsRMZWHYtyCd1nXPr2xq.jpg",
      "blurb": "A bounty hunter and a very small Jedi.",
+     "rank": "",
+     "liked": false,
+     "watching": true,
+     "coming": false,
+     "whenKey": 99999999,
+     "whenGroup": ""
+    },
+    {
+     "id": "hbomax:euphoria",
+     "t": "Euphoria",
+     "appName": "HBO Max",
+     "color": "0x7B2CFFFF",
+     "channelId": "61322",
+     "contentId": "a4c77a14-d711-440f-9907-0afc17f0e2a9",
+     "mediaType": "series",
+     "note": "Complete, 3 seasons",
+     "genre": "Drama",
+     "status": "done",
+     "statusText": "Ready to binge",
+     "score": "80",
+     "noteT": "Complete, 3 seasons",
+     "eps": [],
+     "statusT": "",
+     "poster": "https://image.tmdb.org/t/p/w342/aJrG7OkoTMPWG5c8opz8a93AZPY.jpg",
+     "backdrop": "https://image.tmdb.org/t/p/w1280/aJN0VtMbtYndK0M0XoaoKBoAzPu.jpg",
+     "blurb": "Teens in freefall, shot like a fever dream.",
      "rank": "",
      "liked": false,
      "watching": true,
@@ -824,6 +846,41 @@
       "poster": "https://image.tmdb.org/t/p/w342/qG5O46gUxxYGImld03tl2zLhvrg.jpg",
       "backdrop": "https://image.tmdb.org/t/p/w1280/9pGzG5CYx2XM8JFFQvMk9Z3z9ze.jpg",
       "blurb": "Special Agent Will Trent was abandoned at birth and endured a harsh coming-of-age in Atlanta's overwhelmed foster care system.",
+      "rank": "",
+      "liked": false,
+      "watching": false,
+      "coming": true,
+      "whenKey": 20270005,
+      "whenGroup": "January 2027"
+     },
+     {
+      "id": "netflix:doc",
+      "t": "Doc",
+      "appName": "Netflix",
+      "color": "0xE50914FF",
+      "channelId": "12",
+      "contentId": "82146385",
+      "mediaType": "series",
+      "note": "S3E10 out Jan 5, 2027",
+      "genre": "Drama",
+      "status": "soon",
+      "statusText": "Jan 5, 2027",
+      "score": "73",
+      "noteT": "S3E10 out {2027-01-05}",
+      "eps": [
+       [
+        3010,
+        "2027-01-05"
+       ],
+       [
+        3009,
+        ""
+       ]
+      ],
+      "statusT": "{2027-01-05}",
+      "poster": "https://image.tmdb.org/t/p/w342/pG7oNCHSjuajUFXpqjJ76fac5J7.jpg",
+      "backdrop": "https://image.tmdb.org/t/p/w1280/iY96OP57eKDmsIRkUWwQnPZxLUu.jpg",
+      "blurb": "Dr.",
       "rank": "",
       "liked": false,
       "watching": false,
@@ -1980,6 +2037,32 @@
       "whenGroup": "Sometime in 2027"
      },
      {
+      "id": "netflix:black-mirror",
+      "t": "Black Mirror",
+      "appName": "Netflix",
+      "color": "0xE50914FF",
+      "channelId": "12",
+      "contentId": "70264888",
+      "mediaType": "series",
+      "note": "S8 filming; expected 2027 or early 2028",
+      "genre": "Sci-fi anthology",
+      "status": "wait",
+      "statusText": "2027",
+      "score": "84",
+      "noteT": "S8 filming; expected 2027 or early 2028",
+      "eps": [],
+      "statusT": "",
+      "poster": "https://image.tmdb.org/t/p/w342/seN6rRfN0I6n8iDXjlSMk1QjNcq.jpg",
+      "backdrop": "https://image.tmdb.org/t/p/w1280/dg3OindVAGZBjlT3xYKqIAdukPL.jpg",
+      "blurb": "Tech-gone-wrong stories; start anywhere.",
+      "rank": "",
+      "liked": false,
+      "watching": true,
+      "coming": true,
+      "whenKey": 20271132,
+      "whenGroup": "Sometime in 2027"
+     },
+     {
       "id": "apple:foundation",
       "t": "Foundation",
       "appName": "Apple TV",
@@ -2108,12 +2191,12 @@
       "channelId": "2285",
       "contentId": "2840c159-ed3f-4aa2-954e-7bedf79efa45",
       "mediaType": "series",
-      "note": "S1 finale aired Dec 1; next season TBA",
+      "note": "S1 finale aired Dec 1; S2 not yet decided",
       "genre": "Comedy, Drama",
       "status": "wait",
       "statusText": "Waiting",
       "score": "",
-      "noteT": "S1 finale aired {2026-12-01}; next season TBA",
+      "noteT": "S1 finale aired {2026-12-01}; S2 not yet decided",
       "eps": [
        [
         1008,
@@ -2191,12 +2274,12 @@
       "channelId": "551012",
       "contentId": "https%3A%2F%2Ftv.apple.com%2Fus%2Fshow%2Fted-lasso%2Fumc.cmc.vtoh0mn0xn7t3c643xqonfzy",
       "mediaType": "series",
-      "note": "Season 4 aired summer 2026",
+      "note": "Renewed for S5; date TBA",
       "genre": "Comedy",
       "status": "wait",
       "statusText": "Waiting",
       "score": "88",
-      "noteT": "Season 4 aired summer 2026",
+      "noteT": "Renewed for S5; date TBA",
       "eps": [],
       "statusT": "",
       "poster": "https://image.tmdb.org/t/p/w342/uRHsiw1wLxPHFXkkv4Ix1s0O6f4.jpg",
@@ -2217,12 +2300,12 @@
       "channelId": "2285",
       "contentId": "9ae53bdf-9248-41ac-83df-f5e93a1f04b0",
       "mediaType": "series",
-      "note": "Season 2 ended Nov 25",
+      "note": "S2 ended Nov 25; S3 not yet ordered",
       "genre": "Crime drama",
       "status": "wait",
       "statusText": "Waiting",
       "score": "87",
-      "noteT": "Season 2 ended {2026-11-25}",
+      "noteT": "S2 ended {2026-11-25}; S3 not yet ordered",
       "eps": [],
       "statusT": "",
       "poster": "https://image.tmdb.org/t/p/w342/jgfHT7oLJtBDlRABiTTEp2AEret.jpg",
@@ -2274,12 +2357,12 @@
       "channelId": "61322",
       "contentId": "62306060-46ac-4a4a-8522-291868e20310",
       "mediaType": "series",
-      "note": "Next season TBA",
+      "note": "Renewed for S2; date TBA",
       "genre": "Comedy",
       "status": "wait",
       "statusText": "Waiting",
       "score": "85",
-      "noteT": "Next season TBA",
+      "noteT": "Renewed for S2; date TBA",
       "eps": [],
       "statusT": "",
       "poster": "https://image.tmdb.org/t/p/w342/2VktdoGvR0Pv6qj9P7vDsTIfw1l.jpg",
@@ -2337,32 +2420,6 @@
       "poster": "https://image.tmdb.org/t/p/w342/5lcxWLVAEICkFpuAiV1aMy7ZZj3.jpg",
       "backdrop": "https://image.tmdb.org/t/p/w1280/yx0sfeYOoXol2fjT22SXo9YyviI.jpg",
       "blurb": "A small-town mayor and a very haunted island.",
-      "rank": "",
-      "liked": false,
-      "watching": true,
-      "coming": false,
-      "whenKey": 99999999,
-      "whenGroup": "No date yet"
-     },
-     {
-      "id": "netflix:black-mirror",
-      "t": "Black Mirror",
-      "appName": "Netflix",
-      "color": "0xE50914FF",
-      "channelId": "12",
-      "contentId": "70264888",
-      "mediaType": "series",
-      "note": "S8 in production; date TBA",
-      "genre": "Sci-fi anthology",
-      "status": "wait",
-      "statusText": "Waiting",
-      "score": "84",
-      "noteT": "S8 in production; date TBA",
-      "eps": [],
-      "statusT": "",
-      "poster": "https://image.tmdb.org/t/p/w342/seN6rRfN0I6n8iDXjlSMk1QjNcq.jpg",
-      "backdrop": "https://image.tmdb.org/t/p/w1280/dg3OindVAGZBjlT3xYKqIAdukPL.jpg",
-      "blurb": "Tech-gone-wrong stories; start anywhere.",
       "rank": "",
       "liked": false,
       "watching": true,
@@ -2435,12 +2492,12 @@
       "channelId": "31440",
       "contentId": "",
       "mediaType": "series",
-      "note": "Season 3 aired Aug–Sep 2026",
+      "note": "S3 ended Sep 20; S4 not yet confirmed",
       "genre": "Spy thriller",
       "status": "wait",
       "statusText": "Waiting",
       "score": "82",
-      "noteT": "Season 3 aired Aug–Sep 2026",
+      "noteT": "S3 ended {2027-09-20}; S4 not yet confirmed",
       "eps": [],
       "statusT": "",
       "poster": "https://image.tmdb.org/t/p/w342/rzpHPSEgPTpRs8EHbygwsOw7jC0.jpg",
@@ -2461,43 +2518,17 @@
       "channelId": "31440",
       "contentId": "",
       "mediaType": "series",
-      "note": "Renewed for S3; date TBA",
+      "note": "S3 filming; date TBA",
       "genre": "Crime drama",
       "status": "wait",
       "statusText": "Waiting",
       "score": "81",
-      "noteT": "Renewed for S3; date TBA",
+      "noteT": "S3 filming; date TBA",
       "eps": [],
       "statusT": "",
       "poster": "https://image.tmdb.org/t/p/w342/5Xc7WpWsgflfgEMoBlf9TmWhfbH.jpg",
       "backdrop": "https://image.tmdb.org/t/p/w1280/h0OC7ouop8YLwbAVfS3UUE2Lw4T.jpg",
       "blurb": "A fixer keeps a London crime family together.",
-      "rank": "",
-      "liked": false,
-      "watching": true,
-      "coming": false,
-      "whenKey": 99999999,
-      "whenGroup": "No date yet"
-     },
-     {
-      "id": "hbomax:euphoria",
-      "t": "Euphoria",
-      "appName": "HBO Max",
-      "color": "0x7B2CFFFF",
-      "channelId": "61322",
-      "contentId": "a4c77a14-d711-440f-9907-0afc17f0e2a9",
-      "mediaType": "series",
-      "note": "Season 3 aired 2026",
-      "genre": "Drama",
-      "status": "wait",
-      "statusText": "Waiting",
-      "score": "80",
-      "noteT": "Season 3 aired 2026",
-      "eps": [],
-      "statusT": "",
-      "poster": "https://image.tmdb.org/t/p/w342/aJrG7OkoTMPWG5c8opz8a93AZPY.jpg",
-      "backdrop": "https://image.tmdb.org/t/p/w1280/aJN0VtMbtYndK0M0XoaoKBoAzPu.jpg",
-      "blurb": "Teens in freefall, shot like a fever dream.",
       "rank": "",
       "liked": false,
       "watching": true,
@@ -3449,20 +3480,20 @@
       "channelId": "593099",
       "contentId": "",
       "mediaType": "series",
-      "note": "S4E26 out Dec 21; next Dec 22",
+      "note": "S4E27 out Dec 22; next Dec 23",
       "genre": "Action/Adventure, Crime",
       "status": "now",
       "statusText": "New episodes",
       "score": "76",
-      "noteT": "S4E26 out {2026-12-21}; new episode {2026-12-22}",
+      "noteT": "S4E27 out {2026-12-22}; new episode {2026-12-23}",
       "eps": [
-       [
-        4026,
-        "2026-12-21"
-       ],
        [
         4027,
         "2026-12-22"
+       ],
+       [
+        4028,
+        "2026-12-23"
        ]
       ],
       "statusT": "",
@@ -3616,17 +3647,13 @@
       "channelId": "551012",
       "contentId": "https%3A%2F%2Ftv.apple.com%2Fus%2Fshow%2Ftimberlake%2Fumc.cmc.4v3f5oodan8l5jvjcj6lo8j34",
       "mediaType": "series",
-      "note": "S1E3 out Dec 17; next Dec 22",
+      "note": "S1E4 out Dec 22; season finale",
       "genre": "Documentary",
       "status": "now",
       "statusText": "New episodes",
       "score": "",
-      "noteT": "S1E3 out {2026-12-17}; new episode {2026-12-22}",
+      "noteT": "S1E4 out {2026-12-22}; season finale",
       "eps": [
-       [
-        1003,
-        "2026-12-17"
-       ],
        [
         1004,
         "2026-12-22"
@@ -3636,41 +3663,6 @@
       "poster": "https://image.tmdb.org/t/p/w342/AiiQODMn4rRUOCrIYEABnKyqbnD.jpg",
       "backdrop": "https://image.tmdb.org/t/p/w1280/S4KxeAJ91j3PFZCQ2RYEs8BVQJ.jpg",
       "blurb": "Justin Timberlake looks back on three decades of fame and scrutiny.",
-      "rank": "",
-      "liked": false,
-      "watching": false,
-      "coming": false,
-      "whenKey": 99999999,
-      "whenGroup": ""
-     },
-     {
-      "id": "disney:recap",
-      "t": "Recap",
-      "appName": "Disney+",
-      "color": "0x1F6FFFFF",
-      "channelId": "291097",
-      "contentId": "",
-      "mediaType": "series",
-      "note": "S1E2 out Dec 15; next Dec 22",
-      "genre": "Drama",
-      "status": "now",
-      "statusText": "New episodes",
-      "score": "",
-      "noteT": "S1E2 out {2026-12-15}; new episode {2026-12-22}",
-      "eps": [
-       [
-        1002,
-        "2026-12-15"
-       ],
-       [
-        1003,
-        "2026-12-22"
-       ]
-      ],
-      "statusT": "",
-      "poster": "https://image.tmdb.org/t/p/w342/5TGqM00DZDIid21m4d8DvaG5Wg2.jpg",
-      "backdrop": "https://image.tmdb.org/t/p/w1280/5GiUyfZqNuXoaLv2HrqRjSQbO64.jpg",
-      "blurb": "A K Period Media indie series",
       "rank": "",
       "liked": false,
       "watching": false,
@@ -3752,20 +3744,20 @@
       "channelId": "61322",
       "contentId": "11868464-47e6-4884-88b3-f4c1e98340b9",
       "mediaType": "series",
-      "note": "S1E4 out Dec 15; next Dec 22",
+      "note": "S1E5 out Dec 22; next Dec 29",
       "genre": "Documentary",
       "status": "now",
       "statusText": "New episodes",
       "score": "",
-      "noteT": "S1E4 out {2026-12-15}; new episode {2026-12-22}",
+      "noteT": "S1E5 out {2026-12-22}; new episode {2026-12-29}",
       "eps": [
-       [
-        1004,
-        "2026-12-15"
-       ],
        [
         1005,
         "2026-12-22"
+       ],
+       [
+        1006,
+        "2026-12-29"
        ]
       ],
       "statusT": "",
@@ -3927,17 +3919,13 @@
       "channelId": "2285",
       "contentId": "4d905e87-fec1-400b-b039-bb6a893a4b30",
       "mediaType": "series",
-      "note": "S1E7 out Dec 15; next Dec 22",
+      "note": "S1E8 out Dec 22; season finale",
       "genre": "Crime",
       "status": "now",
       "statusText": "New episodes",
       "score": "",
-      "noteT": "S1E7 out {2026-12-15}; new episode {2026-12-22}",
+      "noteT": "S1E8 out {2026-12-22}; season finale",
       "eps": [
-       [
-        1007,
-        "2026-12-15"
-       ],
        [
         1008,
         "2026-12-22"
@@ -3947,37 +3935,6 @@
       "poster": "https://image.tmdb.org/t/p/w342/9Mua8NhzIjedcJhXA3bu0n5NGR5.jpg",
       "backdrop": "https://image.tmdb.org/t/p/w1280/3CttqwZMPDICm4aheq1PrLnrV3W.jpg",
       "blurb": "These are the real stories of life and death on the mean streets.",
-      "rank": "",
-      "liked": false,
-      "watching": false,
-      "coming": false,
-      "whenKey": 99999999,
-      "whenGroup": ""
-     },
-     {
-      "id": "hulu:mother-knows-murder-with-niecy-nash-betts-dia-la-ren",
-      "t": "Mother Knows Murder with Niecy Nash-Betts & Dia La Ren",
-      "appName": "Hulu",
-      "color": "0x1CE783FF",
-      "channelId": "2285",
-      "contentId": "",
-      "mediaType": "series",
-      "note": "S1E6 out Dec 15; season finale",
-      "genre": "Crime",
-      "status": "now",
-      "statusText": "New episodes",
-      "score": "",
-      "noteT": "S1E6 out {2026-12-15}; season finale",
-      "eps": [
-       [
-        1006,
-        "2026-12-15"
-       ]
-      ],
-      "statusT": "",
-      "poster": "https://image.tmdb.org/t/p/w342/blOAThUGMLYPjkSgTh2hT2z0PrK.jpg",
-      "backdrop": "https://image.tmdb.org/t/p/w1280/ruT89BEu84p67coW3iLQxgzxPgS.jpg",
-      "blurb": "A true-crime series and podcast hosted by actress Niecy Nash-Betts and her daughter, Dia La Ren Nash.",
       "rank": "",
       "liked": false,
       "watching": false,
@@ -4052,37 +4009,6 @@
       "whenGroup": ""
      },
      {
-      "id": "netflix:sunshine-girls",
-      "t": "Sunshine Girls",
-      "appName": "Netflix",
-      "color": "0xE50914FF",
-      "channelId": "12",
-      "contentId": "82010399",
-      "mediaType": "series",
-      "note": "S1E10 out Dec 15; season finale",
-      "genre": "Drama",
-      "status": "now",
-      "statusText": "New episodes",
-      "score": "",
-      "noteT": "S1E10 out {2026-12-15}; season finale",
-      "eps": [
-       [
-        1010,
-        "2026-12-15"
-       ]
-      ],
-      "statusT": "",
-      "poster": "https://image.tmdb.org/t/p/w342/kH9nmA3spXyBqJ6UaWtFL23sB8Y.jpg",
-      "backdrop": "https://image.tmdb.org/t/p/w1280/mb69g84NcQDeUCZi1twkas3XLi3.jpg",
-      "blurb": "A sudden move from NYC to California lands go-getter Olivia at Valley High, where influencer Riley and horse-loving Taylor shake up her freshman year.",
-      "rank": "",
-      "liked": false,
-      "watching": false,
-      "coming": false,
-      "whenKey": 99999999,
-      "whenGroup": ""
-     },
-     {
       "id": "netflix:living-the-dream",
       "t": "Living the Dream",
       "appName": "Netflix",
@@ -4121,16 +4047,16 @@
       "channelId": "31440",
       "contentId": "",
       "mediaType": "series",
-      "note": "S6E14 out Dec 15; season finale",
+      "note": "S6E15 out Dec 22; season finale",
       "genre": "Drama",
       "status": "now",
       "statusText": "New episodes",
       "score": "",
-      "noteT": "S6E14 out {2026-12-15}; season finale",
+      "noteT": "S6E15 out {2026-12-22}; season finale",
       "eps": [
        [
-        6014,
-        "2026-12-15"
+        6015,
+        "2026-12-22"
        ]
       ],
       "statusT": "",
@@ -4308,6 +4234,37 @@
       "poster": "https://image.tmdb.org/t/p/w342/9ZAPU2IRSdI9xdVb42z2F1momJc.jpg",
       "backdrop": "https://image.tmdb.org/t/p/w1280/n0RJ41WxoROYkKOdJP0NU1hEktJ.jpg",
       "blurb": "A mature romance about a free-spirited woman and a reserved professor who marry quickly after a brief, passionate courtship.",
+      "rank": "",
+      "liked": false,
+      "watching": false,
+      "coming": false,
+      "whenKey": 99999999,
+      "whenGroup": ""
+     },
+     {
+      "id": "peacock:catfish-murders",
+      "t": "Catfish Murders",
+      "appName": "Peacock",
+      "color": "0xF5B700FF",
+      "channelId": "593099",
+      "contentId": "",
+      "mediaType": "series",
+      "note": "S1E10 out Dec 20; season finale",
+      "genre": "Documentary, Crime",
+      "status": "now",
+      "statusText": "New episodes",
+      "score": "",
+      "noteT": "S1E10 out {2026-12-20}; season finale",
+      "eps": [
+       [
+        1010,
+        "2026-12-20"
+       ]
+      ],
+      "statusT": "",
+      "poster": "https://image.tmdb.org/t/p/w342/aMM620x9juZDxT826MnoeYntF4Q.jpg",
+      "backdrop": "https://image.tmdb.org/t/p/w1280/t3aQIC1E39XvxVjcX9qKk63SOPq.jpg",
+      "blurb": "The series explores real-world true crime cases where online deception, false identities, and digital manipulation resulted in fatal violence",
       "rank": "",
       "liked": false,
       "watching": false,
@@ -5746,12 +5703,12 @@
       "channelId": "551012",
       "contentId": "https%3A%2F%2Ftv.apple.com%2Fus%2Fshow%2Fted-lasso%2Fumc.cmc.vtoh0mn0xn7t3c643xqonfzy",
       "mediaType": "series",
-      "note": "Season 4 aired summer 2026",
+      "note": "Renewed for S5; date TBA",
       "genre": "Comedy",
       "status": "wait",
       "statusText": "Waiting",
       "score": "88",
-      "noteT": "Season 4 aired summer 2026",
+      "noteT": "Renewed for S5; date TBA",
       "eps": [],
       "statusT": "",
       "poster": "https://image.tmdb.org/t/p/w342/uRHsiw1wLxPHFXkkv4Ix1s0O6f4.jpg",
@@ -5881,20 +5838,20 @@
       "channelId": "551012",
       "contentId": "https%3A%2F%2Ftv.apple.com%2Fus%2Fshow%2Fbad-monkey%2Fumc.cmc.2qoep59s6qukjonprttysfs8x",
       "mediaType": "series",
-      "note": "S2E3 out Dec 15; next Dec 22",
+      "note": "S2E4 out Dec 22; next Dec 29",
       "genre": "Crime comedy",
       "status": "now",
       "statusText": "New episodes",
       "score": "82",
-      "noteT": "S2E3 out {2026-12-15}; new episode {2026-12-22}",
+      "noteT": "S2E4 out {2026-12-22}; new episode {2026-12-29}",
       "eps": [
-       [
-        2003,
-        "2026-12-15"
-       ],
        [
         2004,
         "2026-12-22"
+       ],
+       [
+        2005,
+        "2026-12-29"
        ]
       ],
       "statusT": "",
@@ -6034,17 +5991,13 @@
       "channelId": "551012",
       "contentId": "https%3A%2F%2Ftv.apple.com%2Fus%2Fshow%2Ftimberlake%2Fumc.cmc.4v3f5oodan8l5jvjcj6lo8j34",
       "mediaType": "series",
-      "note": "S1E3 out Dec 17; next Dec 22",
+      "note": "S1E4 out Dec 22; season finale",
       "genre": "Documentary",
       "status": "now",
       "statusText": "New episodes",
       "score": "",
-      "noteT": "S1E3 out {2026-12-17}; new episode {2026-12-22}",
+      "noteT": "S1E4 out {2026-12-22}; season finale",
       "eps": [
-       [
-        1003,
-        "2026-12-17"
-       ],
        [
         1004,
         "2026-12-22"
@@ -6284,41 +6237,6 @@
       "coming": false,
       "whenKey": 99999999,
       "whenGroup": "No date yet"
-     },
-     {
-      "id": "disney:recap",
-      "t": "Recap",
-      "appName": "Disney+",
-      "color": "0x1F6FFFFF",
-      "channelId": "291097",
-      "contentId": "",
-      "mediaType": "series",
-      "note": "S1E2 out Dec 15; next Dec 22",
-      "genre": "Drama",
-      "status": "now",
-      "statusText": "New episodes",
-      "score": "",
-      "noteT": "S1E2 out {2026-12-15}; new episode {2026-12-22}",
-      "eps": [
-       [
-        1002,
-        "2026-12-15"
-       ],
-       [
-        1003,
-        "2026-12-22"
-       ]
-      ],
-      "statusT": "",
-      "poster": "https://image.tmdb.org/t/p/w342/5TGqM00DZDIid21m4d8DvaG5Wg2.jpg",
-      "backdrop": "https://image.tmdb.org/t/p/w1280/5GiUyfZqNuXoaLv2HrqRjSQbO64.jpg",
-      "blurb": "A K Period Media indie series",
-      "rank": "",
-      "liked": false,
-      "watching": false,
-      "coming": false,
-      "whenKey": 99999999,
-      "whenGroup": ""
      }
     ]
    },
@@ -6583,12 +6501,12 @@
       "channelId": "61322",
       "contentId": "62306060-46ac-4a4a-8522-291868e20310",
       "mediaType": "series",
-      "note": "Next season TBA",
+      "note": "Renewed for S2; date TBA",
       "genre": "Comedy",
       "status": "wait",
       "statusText": "Waiting",
       "score": "85",
-      "noteT": "Next season TBA",
+      "noteT": "Renewed for S2; date TBA",
       "eps": [],
       "statusT": "",
       "poster": "https://image.tmdb.org/t/p/w342/2VktdoGvR0Pv6qj9P7vDsTIfw1l.jpg",
@@ -6635,12 +6553,12 @@
       "channelId": "61322",
       "contentId": "a4c77a14-d711-440f-9907-0afc17f0e2a9",
       "mediaType": "series",
-      "note": "Season 3 aired 2026",
+      "note": "Complete, 3 seasons",
       "genre": "Drama",
-      "status": "wait",
-      "statusText": "Waiting",
+      "status": "done",
+      "statusText": "Ready to binge",
       "score": "80",
-      "noteT": "Season 3 aired 2026",
+      "noteT": "Complete, 3 seasons",
       "eps": [],
       "statusT": "",
       "poster": "https://image.tmdb.org/t/p/w342/aJrG7OkoTMPWG5c8opz8a93AZPY.jpg",
@@ -6651,7 +6569,7 @@
       "watching": true,
       "coming": false,
       "whenKey": 99999999,
-      "whenGroup": "No date yet"
+      "whenGroup": ""
      },
      {
       "id": "hbomax:the-gilded-age",
@@ -6661,12 +6579,12 @@
       "channelId": "61322",
       "contentId": "d598abd3-d30a-4f46-83a5-4c70b8048908",
       "mediaType": "series",
-      "note": "S4E8 out Dec 20; season finale; renewed for S5",
+      "note": "S4E8 out Dec 20; season finale",
       "genre": "Drama",
       "status": "now",
       "statusText": "New episodes",
       "score": "77",
-      "noteT": "S4E8 out {2026-12-20}; season finale; renewed for S5",
+      "noteT": "S4E8 out {2026-12-20}; season finale",
       "eps": [
        [
         4008,
@@ -6851,20 +6769,20 @@
       "channelId": "61322",
       "contentId": "11868464-47e6-4884-88b3-f4c1e98340b9",
       "mediaType": "series",
-      "note": "S1E4 out Dec 15; next Dec 22",
+      "note": "S1E5 out Dec 22; next Dec 29",
       "genre": "Documentary",
       "status": "now",
       "statusText": "New episodes",
       "score": "",
-      "noteT": "S1E4 out {2026-12-15}; new episode {2026-12-22}",
+      "noteT": "S1E5 out {2026-12-22}; new episode {2026-12-29}",
       "eps": [
-       [
-        1004,
-        "2026-12-15"
-       ],
        [
         1005,
         "2026-12-22"
+       ],
+       [
+        1006,
+        "2026-12-29"
        ]
       ],
       "statusT": "",
@@ -7185,12 +7103,12 @@
       "channelId": "2285",
       "contentId": "9ae53bdf-9248-41ac-83df-f5e93a1f04b0",
       "mediaType": "series",
-      "note": "Season 2 ended Nov 25",
+      "note": "S2 ended Nov 25; S3 not yet ordered",
       "genre": "Crime drama",
       "status": "wait",
       "statusText": "Waiting",
       "score": "87",
-      "noteT": "Season 2 ended {2026-11-25}",
+      "noteT": "S2 ended {2026-11-25}; S3 not yet ordered",
       "eps": [],
       "statusT": "",
       "poster": "https://image.tmdb.org/t/p/w342/jgfHT7oLJtBDlRABiTTEp2AEret.jpg",
@@ -7211,20 +7129,20 @@
       "channelId": "2285",
       "contentId": "ef31c7e1-cd0f-4e07-848d-1cbfedb50ddf",
       "mediaType": "series",
-      "note": "S6E4 out Dec 15; next Dec 22",
+      "note": "S6E5 out Dec 22; next Dec 29",
       "genre": "Mystery comedy",
       "status": "now",
       "statusText": "New episodes",
       "score": "86",
-      "noteT": "S6E4 out {2026-12-15}; new episode {2026-12-22}",
+      "noteT": "S6E5 out {2026-12-22}; new episode {2026-12-29}",
       "eps": [
-       [
-        6004,
-        "2026-12-15"
-       ],
        [
         6005,
         "2026-12-22"
+       ],
+       [
+        6006,
+        "2026-12-29"
        ]
       ],
       "statusT": "",
@@ -7624,12 +7542,12 @@
       "channelId": "2285",
       "contentId": "2840c159-ed3f-4aa2-954e-7bedf79efa45",
       "mediaType": "series",
-      "note": "S1 finale aired Dec 1; next season TBA",
+      "note": "S1 finale aired Dec 1; S2 not yet decided",
       "genre": "Comedy, Drama",
       "status": "wait",
       "statusText": "Waiting",
       "score": "",
-      "noteT": "S1 finale aired {2026-12-01}; next season TBA",
+      "noteT": "S1 finale aired {2026-12-01}; S2 not yet decided",
       "eps": [
        [
         1008,
@@ -7756,17 +7674,13 @@
       "channelId": "2285",
       "contentId": "4d905e87-fec1-400b-b039-bb6a893a4b30",
       "mediaType": "series",
-      "note": "S1E7 out Dec 15; next Dec 22",
+      "note": "S1E8 out Dec 22; season finale",
       "genre": "Crime",
       "status": "now",
       "statusText": "New episodes",
       "score": "",
-      "noteT": "S1E7 out {2026-12-15}; new episode {2026-12-22}",
+      "noteT": "S1E8 out {2026-12-22}; season finale",
       "eps": [
-       [
-        1007,
-        "2026-12-15"
-       ],
        [
         1008,
         "2026-12-22"
@@ -7853,12 +7767,12 @@
       "channelId": "2285",
       "contentId": "",
       "mediaType": "series",
-      "note": "S1E6 out Dec 15; season finale",
+      "note": "S1 finale aired Dec 15; next season TBA",
       "genre": "Crime",
-      "status": "now",
-      "statusText": "New episodes",
+      "status": "wait",
+      "statusText": "Waiting",
       "score": "",
-      "noteT": "S1E6 out {2026-12-15}; season finale",
+      "noteT": "S1 finale aired {2026-12-15}; next season TBA",
       "eps": [
        [
         1006,
@@ -7874,7 +7788,7 @@
       "watching": false,
       "coming": false,
       "whenKey": 99999999,
-      "whenGroup": ""
+      "whenGroup": "No date yet"
      }
     ]
    },
@@ -8025,12 +7939,12 @@
       "channelId": "12",
       "contentId": "70264888",
       "mediaType": "series",
-      "note": "S8 in production; date TBA",
+      "note": "S8 filming; expected 2027 or early 2028",
       "genre": "Sci-fi anthology",
       "status": "wait",
-      "statusText": "Waiting",
+      "statusText": "2027",
       "score": "84",
-      "noteT": "S8 in production; date TBA",
+      "noteT": "S8 filming; expected 2027 or early 2028",
       "eps": [],
       "statusT": "",
       "poster": "https://image.tmdb.org/t/p/w342/seN6rRfN0I6n8iDXjlSMk1QjNcq.jpg",
@@ -8039,9 +7953,9 @@
       "rank": "6",
       "liked": false,
       "watching": true,
-      "coming": false,
-      "whenKey": 99999999,
-      "whenGroup": "No date yet"
+      "coming": true,
+      "whenKey": 20271132,
+      "whenGroup": "Sometime in 2027"
      },
      {
       "id": "netflix:nobody-wants-this",
@@ -8469,12 +8383,12 @@
       "channelId": "12",
       "contentId": "82010399",
       "mediaType": "series",
-      "note": "S1E10 out Dec 15; season finale",
+      "note": "S1 finale aired Dec 15; next season TBA",
       "genre": "Drama",
-      "status": "now",
-      "statusText": "New episodes",
+      "status": "wait",
+      "statusText": "Waiting",
       "score": "",
-      "noteT": "S1E10 out {2026-12-15}; season finale",
+      "noteT": "S1 finale aired {2026-12-15}; next season TBA",
       "eps": [
        [
         1010,
@@ -8490,7 +8404,7 @@
       "watching": false,
       "coming": false,
       "whenKey": 99999999,
-      "whenGroup": ""
+      "whenGroup": "No date yet"
      },
      {
       "id": "netflix:living-the-dream",
@@ -8747,12 +8661,12 @@
       "channelId": "31440",
       "contentId": "",
       "mediaType": "series",
-      "note": "Season 3 aired Aug–Sep 2026",
+      "note": "S3 ended Sep 20; S4 not yet confirmed",
       "genre": "Spy thriller",
       "status": "wait",
       "statusText": "Waiting",
       "score": "82",
-      "noteT": "Season 3 aired Aug–Sep 2026",
+      "noteT": "S3 ended {2027-09-20}; S4 not yet confirmed",
       "eps": [],
       "statusT": "",
       "poster": "https://image.tmdb.org/t/p/w342/rzpHPSEgPTpRs8EHbygwsOw7jC0.jpg",
@@ -8773,12 +8687,12 @@
       "channelId": "31440",
       "contentId": "",
       "mediaType": "series",
-      "note": "Renewed for S3; date TBA",
+      "note": "S3 filming; date TBA",
       "genre": "Crime drama",
       "status": "wait",
       "statusText": "Waiting",
       "score": "81",
-      "noteT": "Renewed for S3; date TBA",
+      "noteT": "S3 filming; date TBA",
       "eps": [],
       "statusT": "",
       "poster": "https://image.tmdb.org/t/p/w342/5Xc7WpWsgflfgEMoBlf9TmWhfbH.jpg",
@@ -8860,12 +8774,12 @@
       "channelId": "31440",
       "contentId": "",
       "mediaType": "series",
-      "note": "S4E10 out Dec 18; season finale; renewed for S5",
+      "note": "S4E10 out Dec 18; season finale",
       "genre": "Crime comedy",
       "status": "now",
       "statusText": "New episodes",
       "score": "80",
-      "noteT": "S4E10 out {2026-12-18}; season finale; renewed for S5",
+      "noteT": "S4E10 out {2026-12-18}; season finale",
       "eps": [
        [
         4010,
@@ -9255,16 +9169,16 @@
       "channelId": "31440",
       "contentId": "",
       "mediaType": "series",
-      "note": "S6E14 out Dec 15; season finale",
+      "note": "S6E15 out Dec 22; season finale",
       "genre": "Drama",
       "status": "now",
       "statusText": "New episodes",
       "score": "",
-      "noteT": "S6E14 out {2026-12-15}; season finale",
+      "noteT": "S6E15 out {2026-12-22}; season finale",
       "eps": [
        [
-        6014,
-        "2026-12-15"
+        6015,
+        "2026-12-22"
        ]
       ],
       "statusT": "",
@@ -9818,20 +9732,20 @@
       "channelId": "593099",
       "contentId": "",
       "mediaType": "series",
-      "note": "S4E26 out Dec 21; next Dec 22",
+      "note": "S4E27 out Dec 22; next Dec 23",
       "genre": "Action/Adventure, Crime",
       "status": "now",
       "statusText": "New episodes",
       "score": "76",
-      "noteT": "S4E26 out {2026-12-21}; new episode {2026-12-22}",
+      "noteT": "S4E27 out {2026-12-22}; new episode {2026-12-23}",
       "eps": [
-       [
-        4026,
-        "2026-12-21"
-       ],
        [
         4027,
         "2026-12-22"
+       ],
+       [
+        4028,
+        "2026-12-23"
        ]
       ],
       "statusT": "",
@@ -9989,16 +9903,16 @@
       "channelId": "593099",
       "contentId": "",
       "mediaType": "series",
-      "note": "S1 finale aired Dec 13; next season TBA",
+      "note": "S1E10 out Dec 20; season finale",
       "genre": "Documentary, Crime",
-      "status": "wait",
-      "statusText": "Waiting",
+      "status": "now",
+      "statusText": "New episodes",
       "score": "",
-      "noteT": "S1 finale aired {2026-12-13}; next season TBA",
+      "noteT": "S1E10 out {2026-12-20}; season finale",
       "eps": [
        [
-        1009,
-        "2026-12-13"
+        1010,
+        "2026-12-20"
        ]
       ],
       "statusT": "",
@@ -10010,7 +9924,7 @@
       "watching": false,
       "coming": false,
       "whenKey": 99999999,
-      "whenGroup": "No date yet"
+      "whenGroup": ""
      },
      {
       "id": "peacock:snapped-killer-moms",
@@ -10367,19 +10281,15 @@
       "channelId": "13",
       "contentId": "B0HG3ZDY3S",
       "mediaType": "series",
-      "note": "Final S3: eps 3–4 out Dec 16; finale Dec 23",
+      "note": "Final S3: eps 5–6 out Dec 23; series finale",
       "genre": "Romance drama",
       "status": "now",
       "statusText": "New episodes",
       "score": "83",
-      "noteT": "Final S3: eps 3–4 out {2026-12-16}; finale {2026-12-23}",
+      "noteT": "Final S3: eps 5–6 out {2026-12-23}; series finale",
       "eps": [
        [
-        3004,
-        "2026-12-16"
-       ],
-       [
-        3005,
+        3006,
         "2026-12-23"
        ]
       ],
