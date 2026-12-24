@@ -1,6 +1,6 @@
 {
- "updated": "Wed 12:22 AM",
- "generatedAt": "2026-12-23T16:11:10.388Z",
+ "updated": "Thu 12:22 AM",
+ "generatedAt": "2026-12-24T08:22:43.061Z",
  "sections": [
   {
    "key": "now",
@@ -255,12 +255,12 @@
      "channelId": "31440",
      "contentId": "",
      "mediaType": "series",
-     "note": "S4E10 out Dec 18; season finale",
+     "note": "S4E10 out Dec 18; season finale; S5 filming",
      "genre": "Crime comedy",
      "status": "now",
      "statusText": "New episodes",
      "score": "80",
-     "noteT": "S4E10 out {2026-12-18}; season finale",
+     "noteT": "S4E10 out {2026-12-18}; season finale; S5 filming",
      "eps": [
       [
        4010,
@@ -286,12 +286,12 @@
      "channelId": "61322",
      "contentId": "d598abd3-d30a-4f46-83a5-4c70b8048908",
      "mediaType": "series",
-     "note": "S4E8 out Dec 20; season finale",
+     "note": "S4E8 out Dec 20; season finale; renewed for S5",
      "genre": "Drama",
      "status": "now",
      "statusText": "New episodes",
      "score": "77",
-     "noteT": "S4E8 out {2026-12-20}; season finale",
+     "noteT": "S4E8 out {2026-12-20}; season finale; renewed for S5",
      "eps": [
       [
        4008,
@@ -302,6 +302,37 @@
      "poster": "https://image.tmdb.org/t/p/w342/tdsuFe0JVLqjxfptElRA9YFJcUE.jpg",
      "backdrop": "https://image.tmdb.org/t/p/w1280/afUVsProh46h31w2EvL7qyHXrqj.jpg",
      "blurb": "It's 1882 and the Gilded Age is in full swing when Marian Brook moves in with her rigidly conventional aunts in New York City.",
+     "rank": "",
+     "liked": false,
+     "watching": true,
+     "coming": false,
+     "whenKey": 99999999,
+     "whenGroup": ""
+    },
+    {
+     "id": "netflix:emily-in-paris",
+     "t": "Emily in Paris",
+     "appName": "Netflix",
+     "color": "0xE50914FF",
+     "channelId": "12",
+     "contentId": "81037371",
+     "mediaType": "series",
+     "note": "Final S6: eps 1–10 out Dec 24; series finale",
+     "genre": "Drama, Comedy",
+     "status": "now",
+     "statusText": "New episodes",
+     "score": "75",
+     "noteT": "Final S6: eps 1–10 out {2026-12-24}; series finale",
+     "eps": [
+      [
+       6010,
+       "2026-12-24"
+      ]
+     ],
+     "statusT": "",
+     "poster": "https://image.tmdb.org/t/p/w342/c0bkO416OU7YGdOFktk45H8REgL.jpg",
+     "backdrop": "https://image.tmdb.org/t/p/w1280/jXTZaHarR9TZiMoQwiQWsGYXqnS.jpg",
+     "blurb": "New passions.",
      "rank": "",
      "liked": false,
      "watching": true,
@@ -512,37 +543,6 @@
     "title": "December",
     "items": [
      {
-      "id": "netflix:emily-in-paris",
-      "t": "Emily in Paris",
-      "appName": "Netflix",
-      "color": "0xE50914FF",
-      "channelId": "12",
-      "contentId": "81037371",
-      "mediaType": "series",
-      "note": "S6 premieres Dec 24",
-      "genre": "Drama, Comedy",
-      "status": "soon",
-      "statusText": "Dec 24",
-      "score": "75",
-      "noteT": "S6 premieres {2026-12-24}",
-      "eps": [
-       [
-        6001,
-        "2026-12-24"
-       ]
-      ],
-      "statusT": "{2026-12-24}",
-      "poster": "https://image.tmdb.org/t/p/w342/c0bkO416OU7YGdOFktk45H8REgL.jpg",
-      "backdrop": "https://image.tmdb.org/t/p/w1280/jXTZaHarR9TZiMoQwiQWsGYXqnS.jpg",
-      "blurb": "New passions.",
-      "rank": "",
-      "liked": false,
-      "watching": true,
-      "coming": true,
-      "whenKey": 20261124,
-      "whenGroup": "December"
-     },
-     {
       "id": "hbomax:harry-potter",
       "t": "Harry Potter",
       "appName": "HBO Max",
@@ -571,6 +571,37 @@
       "watching": true,
       "coming": true,
       "whenKey": 20261125,
+      "whenGroup": "December"
+     },
+     {
+      "id": "prime:one-night-in-idaho",
+      "t": "One Night in Idaho",
+      "appName": "Prime Video",
+      "color": "0x00A8E1FF",
+      "channelId": "13",
+      "contentId": "B0FC2M1GZN",
+      "mediaType": "series",
+      "note": "S2 premieres Dec 28",
+      "genre": "Documentary, Crime",
+      "status": "soon",
+      "statusText": "Dec 28",
+      "score": "",
+      "noteT": "S2 premieres {2026-12-28}",
+      "eps": [
+       [
+        2001,
+        "2026-12-28"
+       ]
+      ],
+      "statusT": "{2026-12-28}",
+      "poster": "https://image.tmdb.org/t/p/w342/b4D6AVcZoE45c6JAKmdpicU0zCc.jpg",
+      "backdrop": "https://image.tmdb.org/t/p/w1280/rJpRytNyCwXZz2kzMp2U3TEb5Wa.jpg",
+      "blurb": "Those closest to the 2022 Idaho student murders tell their story.",
+      "rank": "",
+      "liked": false,
+      "watching": false,
+      "coming": true,
+      "whenKey": 20261128,
       "whenGroup": "December"
      },
      {
@@ -605,6 +636,37 @@
       "whenGroup": "December"
      },
      {
+      "id": "paramount:the-day",
+      "t": "The Day",
+      "appName": "Paramount+",
+      "color": "0x0064FFFF",
+      "channelId": "31440",
+      "contentId": "",
+      "mediaType": "series",
+      "note": "S1 premieres Dec 31",
+      "genre": "Drama, Crime",
+      "status": "soon",
+      "statusText": "Dec 31",
+      "score": "",
+      "noteT": "S1 premieres {2026-12-31}",
+      "eps": [
+       [
+        1001,
+        "2026-12-31"
+       ]
+      ],
+      "statusT": "{2026-12-31}",
+      "poster": "https://image.tmdb.org/t/p/w342/hufdi1NnrWe64GZTx9CdKNuTjax.jpg",
+      "backdrop": "https://image.tmdb.org/t/p/w1280/eZwajFwwsEK8PyntRm6x1VMjZw4.jpg",
+      "blurb": "A hostage negotiator races to end a bank robbery siege.",
+      "rank": "",
+      "liked": false,
+      "watching": false,
+      "coming": true,
+      "whenKey": 20261131,
+      "whenGroup": "December"
+     },
+     {
       "id": "prime:reacher",
       "t": "Reacher",
       "appName": "Prime Video",
@@ -636,6 +698,37 @@
     "key": "up-january-2027",
     "title": "January 2027",
     "items": [
+     {
+      "id": "netflix:the-twin",
+      "t": "The Twin",
+      "appName": "Netflix",
+      "color": "0xE50914FF",
+      "channelId": "12",
+      "contentId": "",
+      "mediaType": "series",
+      "note": "S1 premieres Jan 1, 2027",
+      "genre": "Crime",
+      "status": "soon",
+      "statusText": "Jan 1, 2027",
+      "score": "",
+      "noteT": "S1 premieres {2027-01-01}",
+      "eps": [
+       [
+        1001,
+        "2027-01-01"
+       ]
+      ],
+      "statusT": "{2027-01-01}",
+      "poster": "https://image.tmdb.org/t/p/w342/3CLcxocShDRiUk2X2HXzjLd7XYF.jpg",
+      "backdrop": "https://image.tmdb.org/t/p/w1280/9l76F6xKDf9YQPaHGy24BOtDxdv.jpg",
+      "blurb": "A desperate man turns to his estranged twin brother after a tragic accident.",
+      "rank": "",
+      "liked": false,
+      "watching": false,
+      "coming": true,
+      "whenKey": 20270001,
+      "whenGroup": "January 2027"
+     },
      {
       "id": "prime:black-snow",
       "t": "Black Snow",
@@ -696,6 +789,37 @@
       "watching": false,
       "coming": true,
       "whenKey": 20270001,
+      "whenGroup": "January 2027"
+     },
+     {
+      "id": "prime:holey-moley-uk",
+      "t": "Holey Moley (UK)",
+      "appName": "Prime Video",
+      "color": "0x00A8E1FF",
+      "channelId": "13",
+      "contentId": "B0HS5SKT2H",
+      "mediaType": "series",
+      "note": "S1 premieres Jan 2, 2027",
+      "genre": "Comedy",
+      "status": "soon",
+      "statusText": "Jan 2, 2027",
+      "score": "",
+      "noteT": "S1 premieres {2027-01-02}",
+      "eps": [
+       [
+        1001,
+        "2027-01-02"
+       ]
+      ],
+      "statusT": "{2027-01-02}",
+      "poster": "https://image.tmdb.org/t/p/w342/yN4VLlFQ9CZcVibWCGA8Cn3nfI2.jpg",
+      "backdrop": "https://image.tmdb.org/t/p/w1280/o4jEFikgu9ARSAQjfOUQFa3Or22.jpg",
+      "blurb": "Bringing together the UK’s most passionate crazy golfers - from top class professionals to keen amateurs - who are fearless everyday…",
+      "rank": "",
+      "liked": false,
+      "watching": false,
+      "coming": true,
+      "whenKey": 20270002,
       "whenGroup": "January 2027"
      },
      {
@@ -889,6 +1013,68 @@
       "whenGroup": "January 2027"
      },
      {
+      "id": "apple:the-wanted-man",
+      "t": "The Wanted Man",
+      "appName": "Apple TV",
+      "color": "0x8E8E93FF",
+      "channelId": "551012",
+      "contentId": "",
+      "mediaType": "series",
+      "note": "S1 premieres Jan 6, 2027 (2 eps)",
+      "genre": "Crime, Drama",
+      "status": "soon",
+      "statusText": "Jan 6, 2027",
+      "score": "",
+      "noteT": "S1 premieres {2027-01-06} (2 eps)",
+      "eps": [
+       [
+        1002,
+        "2027-01-06"
+       ]
+      ],
+      "statusT": "{2027-01-06}",
+      "poster": "https://image.tmdb.org/t/p/w342/ag6ubP0UPEFMGsPdRasu4r1O0dT.jpg",
+      "backdrop": "https://image.tmdb.org/t/p/w1280/k5BvMQBxjpm2QwU9Ddaj9kExna4.jpg",
+      "blurb": "Hugh Laurie plays a jailed British crime boss out for revenge after a betrayal.",
+      "rank": "",
+      "liked": false,
+      "watching": false,
+      "coming": true,
+      "whenKey": 20270006,
+      "whenGroup": "January 2027"
+     },
+     {
+      "id": "netflix:the-body-at-the-mansion",
+      "t": "The Body at the Mansion",
+      "appName": "Netflix",
+      "color": "0xE50914FF",
+      "channelId": "12",
+      "contentId": "",
+      "mediaType": "series",
+      "note": "S1 premieres Jan 6, 2027",
+      "genre": "Documentary, Crime",
+      "status": "soon",
+      "statusText": "Jan 6, 2027",
+      "score": "",
+      "noteT": "S1 premieres {2027-01-06}",
+      "eps": [
+       [
+        1001,
+        "2027-01-06"
+       ]
+      ],
+      "statusT": "{2027-01-06}",
+      "poster": "https://image.tmdb.org/t/p/w342/gvUH2cxXjXzAKPviXr7tHfD4n2N.jpg",
+      "backdrop": "https://image.tmdb.org/t/p/w1280/iRh77kBK9cxi7RBjkSKC1HPEJmL.jpg",
+      "blurb": "A look at the 2011 death of Rebecca Zahau at a Coronado mansion.",
+      "rank": "",
+      "liked": false,
+      "watching": false,
+      "coming": true,
+      "whenKey": 20270006,
+      "whenGroup": "January 2027"
+     },
+     {
       "id": "prime:baywatch",
       "t": "Baywatch",
       "appName": "Prime Video",
@@ -1044,6 +1230,37 @@
       "whenGroup": "January 2027"
      },
      {
+      "id": "netflix:poser",
+      "t": "Poser",
+      "appName": "Netflix",
+      "color": "0xE50914FF",
+      "channelId": "12",
+      "contentId": "",
+      "mediaType": "series",
+      "note": "S1 premieres Jan 7, 2027 (8 eps)",
+      "genre": "Drama",
+      "status": "soon",
+      "statusText": "Jan 7, 2027",
+      "score": "",
+      "noteT": "S1 premieres {2027-01-07} (8 eps)",
+      "eps": [
+       [
+        1008,
+        "2027-01-07"
+       ]
+      ],
+      "statusT": "{2027-01-07}",
+      "poster": "https://image.tmdb.org/t/p/w342/dVOuIujcy4jQwlpKjWKniempVzy.jpg",
+      "backdrop": "https://image.tmdb.org/t/p/w1280/A75QxqzTEx6DU9xraxX5OHUq5dO.jpg",
+      "blurb": "Former best friends reunite senior year for a psychological game of betrayal.",
+      "rank": "",
+      "liked": false,
+      "watching": false,
+      "coming": true,
+      "whenKey": 20270007,
+      "whenGroup": "January 2027"
+     },
+     {
       "id": "hbomax:the-pitt",
       "t": "The Pitt",
       "appName": "HBO Max",
@@ -1180,6 +1397,68 @@
       "whenGroup": "January 2027"
      },
      {
+      "id": "netflix:dad-s-house",
+      "t": "Dad's House",
+      "appName": "Netflix",
+      "color": "0xE50914FF",
+      "channelId": "12",
+      "contentId": "",
+      "mediaType": "series",
+      "note": "S1 premieres Jan 8, 2027",
+      "genre": "Animation, Comedy",
+      "status": "soon",
+      "statusText": "Jan 8, 2027",
+      "score": "",
+      "noteT": "S1 premieres {2027-01-08}",
+      "eps": [
+       [
+        1001,
+        "2027-01-08"
+       ]
+      ],
+      "statusT": "{2027-01-08}",
+      "poster": "https://image.tmdb.org/t/p/w342/oyZIOyaOSjH5am5Qy7dpD2LrJ0g.jpg",
+      "backdrop": "https://image.tmdb.org/t/p/w1280/labHeM2SKq1LpFqETuLzfFHeMMT.jpg",
+      "blurb": "A 13-year-old Australian spends every second weekend with his laid-back dad.",
+      "rank": "",
+      "liked": false,
+      "watching": false,
+      "coming": true,
+      "whenKey": 20270008,
+      "whenGroup": "January 2027"
+     },
+     {
+      "id": "prime:kaleb-off-the-farm",
+      "t": "Kaleb Off the Farm",
+      "appName": "Prime Video",
+      "color": "0x00A8E1FF",
+      "channelId": "13",
+      "contentId": "",
+      "mediaType": "series",
+      "note": "S1 premieres Jan 8, 2027",
+      "genre": "Documentary",
+      "status": "soon",
+      "statusText": "Jan 8, 2027",
+      "score": "",
+      "noteT": "S1 premieres {2027-01-08}",
+      "eps": [
+       [
+        1001,
+        "2027-01-08"
+       ]
+      ],
+      "statusT": "{2027-01-08}",
+      "poster": "https://image.tmdb.org/t/p/w342/bezR4xJzBIEbLfnX6YfL1AGodXZ.jpg",
+      "backdrop": "https://image.tmdb.org/t/p/w1280/tNKOlFDO83UzPaB9dCbX346AZrp.jpg",
+      "blurb": "Clarkson's Farm's Kaleb Cooper tries his hand at farming in Australia.",
+      "rank": "",
+      "liked": false,
+      "watching": false,
+      "coming": true,
+      "whenKey": 20270008,
+      "whenGroup": "January 2027"
+     },
+     {
       "id": "prime:would-i-lie-to-you",
       "t": "Would I Lie to You?",
       "appName": "Prime Video",
@@ -1242,6 +1521,68 @@
       "whenGroup": "January 2027"
      },
      {
+      "id": "hulu:the-spot",
+      "t": "The Spot",
+      "appName": "Hulu",
+      "color": "0x1CE783FF",
+      "channelId": "2285",
+      "contentId": "",
+      "mediaType": "series",
+      "note": "S1 premieres Jan 13, 2027",
+      "genre": "Drama, Mystery",
+      "status": "soon",
+      "statusText": "Jan 13, 2027",
+      "score": "",
+      "noteT": "S1 premieres {2027-01-13}",
+      "eps": [
+       [
+        1001,
+        "2027-01-13"
+       ]
+      ],
+      "statusT": "{2027-01-13}",
+      "poster": "https://image.tmdb.org/t/p/w342/9SD9JaE2acmPCB30q29In2vvWtm.jpg",
+      "backdrop": "https://image.tmdb.org/t/p/w1280/3qOsGD4kswJTNIyOwYgsfV20YYd.jpg",
+      "blurb": "A surgeon and her husband suspect she may be behind a fatal hit-and-run.",
+      "rank": "",
+      "liked": false,
+      "watching": false,
+      "coming": true,
+      "whenKey": 20270013,
+      "whenGroup": "January 2027"
+     },
+     {
+      "id": "prime:criminal",
+      "t": "Criminal",
+      "appName": "Prime Video",
+      "color": "0x00A8E1FF",
+      "channelId": "13",
+      "contentId": "",
+      "mediaType": "series",
+      "note": "S1 premieres Jan 13, 2027 (4 eps); Part Two Jan 27, 2027",
+      "genre": "Crime, Drama",
+      "status": "soon",
+      "statusText": "Jan 13, 2027",
+      "score": "",
+      "noteT": "S1 premieres {2027-01-13} (4 eps); Part Two {2027-01-27}",
+      "eps": [
+       [
+        1004,
+        "2027-01-13"
+       ]
+      ],
+      "statusT": "{2027-01-13}",
+      "poster": "https://image.tmdb.org/t/p/w342/6MutvhkYmlBgvW5Vss2PBXwH32f.jpg",
+      "backdrop": "https://image.tmdb.org/t/p/w1280/qIvxKwp8H0jPcEeXs2H0vZTX6af.jpg",
+      "blurb": "Interlocking crime stories from the Ed Brubaker and Sean Phillips comics.",
+      "rank": "",
+      "liked": false,
+      "watching": false,
+      "coming": true,
+      "whenKey": 20270013,
+      "whenGroup": "January 2027"
+     },
+     {
       "id": "disney:your-friendly-neighborhood-spider-man",
       "t": "Your Friendly Neighborhood Spider-Man",
       "appName": "Disney+",
@@ -1270,6 +1611,68 @@
       "watching": false,
       "coming": true,
       "whenKey": 20270013,
+      "whenGroup": "January 2027"
+     },
+     {
+      "id": "hbomax:the-palladino-files-with-ronan-farrow",
+      "t": "The Palladino Files with Ronan Farrow",
+      "appName": "HBO Max",
+      "color": "0x7B2CFFFF",
+      "channelId": "61322",
+      "contentId": "",
+      "mediaType": "series",
+      "note": "S1 premieres Jan 14, 2027 (2 eps), then Thursdays",
+      "genre": "Documentary, Crime",
+      "status": "soon",
+      "statusText": "Jan 14, 2027",
+      "score": "",
+      "noteT": "S1 premieres {2027-01-14} (2 eps), then Thursdays",
+      "eps": [
+       [
+        1002,
+        "2027-01-14"
+       ]
+      ],
+      "statusT": "{2027-01-14}",
+      "poster": "",
+      "backdrop": "https://image.tmdb.org/t/p/w1280/2dzpcwDLFJpAQuevloLElv1OtX0.jpg",
+      "blurb": "Ronan Farrow investigates the murder of private investigator Jack Palladino.",
+      "rank": "",
+      "liked": false,
+      "watching": false,
+      "coming": true,
+      "whenKey": 20270014,
+      "whenGroup": "January 2027"
+     },
+     {
+      "id": "netflix:grown-ups",
+      "t": "Grown Ups",
+      "appName": "Netflix",
+      "color": "0xE50914FF",
+      "channelId": "12",
+      "contentId": "",
+      "mediaType": "series",
+      "note": "S1 premieres Jan 14, 2027",
+      "genre": "Drama",
+      "status": "soon",
+      "statusText": "Jan 14, 2027",
+      "score": "",
+      "noteT": "S1 premieres {2027-01-14}",
+      "eps": [
+       [
+        1001,
+        "2027-01-14"
+       ]
+      ],
+      "statusT": "{2027-01-14}",
+      "poster": "https://image.tmdb.org/t/p/w342/xwZvDrnVEar2KevOZeBBQItCWzM.jpg",
+      "backdrop": "https://image.tmdb.org/t/p/w1280/6Vgd2v9QKxhNQ42fqPVnWHjXxXx.jpg",
+      "blurb": "A Dublin family's secrets spill out over a year of celebrations.",
+      "rank": "",
+      "liked": false,
+      "watching": false,
+      "coming": true,
+      "whenKey": 20270014,
       "whenGroup": "January 2027"
      },
      {
@@ -1432,6 +1835,37 @@
       "whenGroup": "January 2027"
      },
      {
+      "id": "prime:bloodaxe",
+      "t": "Bloodaxe",
+      "appName": "Prime Video",
+      "color": "0x00A8E1FF",
+      "channelId": "13",
+      "contentId": "",
+      "mediaType": "series",
+      "note": "S1 premieres Jan 20, 2027",
+      "genre": "Drama",
+      "status": "soon",
+      "statusText": "Jan 20, 2027",
+      "score": "",
+      "noteT": "S1 premieres {2027-01-20}",
+      "eps": [
+       [
+        1001,
+        "2027-01-20"
+       ]
+      ],
+      "statusT": "{2027-01-20}",
+      "poster": "https://image.tmdb.org/t/p/w342/UWmlJdJ32eOr1eNx05qbXznlMd.jpg",
+      "backdrop": "https://image.tmdb.org/t/p/w1280/sbnnmS60oFEI9PlEfydc9I89HON.jpg",
+      "blurb": "The sons of Norway's ailing king go to war over the throne in 927 AD.",
+      "rank": "",
+      "liked": false,
+      "watching": false,
+      "coming": true,
+      "whenKey": 20270020,
+      "whenGroup": "January 2027"
+     },
+     {
       "id": "disney:ahsoka",
       "t": "Ahsoka",
       "appName": "Disney+",
@@ -1455,6 +1889,37 @@
       "poster": "https://image.tmdb.org/t/p/w342/eiJeWeCAEZAmRppnXHiTWDcCd3Q.jpg",
       "backdrop": "https://image.tmdb.org/t/p/w1280/31GIcUUcdQPRkVtmdqgQWJMhXj1.jpg",
       "blurb": "Former Jedi Knight Ahsoka Tano investigates an emerging threat to a vulnerable galaxy.",
+      "rank": "",
+      "liked": false,
+      "watching": false,
+      "coming": true,
+      "whenKey": 20270020,
+      "whenGroup": "January 2027"
+     },
+     {
+      "id": "prime:nova",
+      "t": "NOVA",
+      "appName": "Prime Video",
+      "color": "0x00A8E1FF",
+      "channelId": "13",
+      "contentId": "B0FPYWF6HN",
+      "mediaType": "series",
+      "note": "S54 premieres Jan 20, 2027",
+      "genre": "Documentary",
+      "status": "soon",
+      "statusText": "Jan 20, 2027",
+      "score": "71",
+      "noteT": "S54 premieres {2027-01-20}",
+      "eps": [
+       [
+        54001,
+        "2027-01-20"
+       ]
+      ],
+      "statusT": "{2027-01-20}",
+      "poster": "https://image.tmdb.org/t/p/w342/giUBXYnDAaJgNqA6iE3BMVE2EHp.jpg",
+      "backdrop": "https://image.tmdb.org/t/p/w1280/6tIHF6spOHL5rQ5HoQ3EVyL5uag.jpg",
+      "blurb": "PBS' premier science series helps viewers of all ages explore the science behind the headlines.",
       "rank": "",
       "liked": false,
       "watching": false,
@@ -1522,6 +1987,37 @@
       "watching": false,
       "coming": true,
       "whenKey": 20270021,
+      "whenGroup": "January 2027"
+     },
+     {
+      "id": "apple:neuromancer",
+      "t": "Neuromancer",
+      "appName": "Apple TV",
+      "color": "0x8E8E93FF",
+      "channelId": "551012",
+      "contentId": "",
+      "mediaType": "series",
+      "note": "S1 premieres Jan 22, 2027 (2 eps), then Fridays",
+      "genre": "Sci-Fi, Mystery",
+      "status": "soon",
+      "statusText": "Jan 22, 2027",
+      "score": "",
+      "noteT": "S1 premieres {2027-01-22} (2 eps), then Fridays",
+      "eps": [
+       [
+        1002,
+        "2027-01-22"
+       ]
+      ],
+      "statusT": "{2027-01-22}",
+      "poster": "https://image.tmdb.org/t/p/w342/iqgZcf5g0KfyAXqyANNun9k2Asg.jpg",
+      "backdrop": "https://image.tmdb.org/t/p/w1280/spJlfBUUFHaaJCpTSYEpf8wx79p.jpg",
+      "blurb": "A disgraced hacker and an assassin take on a high-stakes heist, from William Gibson's novel.",
+      "rank": "",
+      "liked": false,
+      "watching": false,
+      "coming": true,
+      "whenKey": 20270022,
       "whenGroup": "January 2027"
      },
      {
@@ -1966,12 +2462,12 @@
       "channelId": "551012",
       "contentId": "https%3A%2F%2Ftv.apple.com%2Fus%2Fshow%2Fshrinking%2Fumc.cmc.apzybj6eqf6pzccd97kev7bs",
       "mediaType": "series",
-      "note": "S4 wrapped; expected early 2027, date TBA",
+      "note": "S4 wrapped; expected early-to-spring 2027, date TBA",
       "genre": "Comedy-drama",
       "status": "wait",
       "statusText": "2027",
       "score": "87",
-      "noteT": "S4 wrapped; expected early 2027, date TBA",
+      "noteT": "S4 wrapped; expected early-to-spring 2027, date TBA",
       "eps": [],
       "statusT": "",
       "poster": "https://image.tmdb.org/t/p/w342/zEFKMNPBKq6JG7uuDkzTQ9WwErn.jpg",
@@ -2222,12 +2718,12 @@
       "channelId": "2285",
       "contentId": "203cda1b-7919-40fb-ab36-1e45b3ed2a50",
       "mediaType": "series",
-      "note": "Each season stands alone",
+      "note": "S6 in talks, not yet ordered; each season stands alone",
       "genre": "Crime anthology",
       "status": "wait",
       "statusText": "Waiting",
       "score": "90",
-      "noteT": "Each season stands alone",
+      "noteT": "S6 in talks, not yet ordered; each season stands alone",
       "eps": [],
       "statusT": "",
       "poster": "https://image.tmdb.org/t/p/w342/a3VW6khsyUVKrG0GBCWFG3NzWPX.jpg",
@@ -2640,37 +3136,6 @@
       "coming": true,
       "whenKey": 20270019,
       "whenGroup": "January 2027"
-     },
-     {
-      "id": "hulu:tyler-perry-s-sistas",
-      "t": "Tyler Perry's Sistas",
-      "appName": "Hulu",
-      "color": "0x1CE783FF",
-      "channelId": "2285",
-      "contentId": "30789749-f0b8-4ad0-ac7d-3641d024b0bd",
-      "mediaType": "series",
-      "note": "S10E22 out Dec 16; season finale",
-      "genre": "Comedy, Drama",
-      "status": "now",
-      "statusText": "New episodes",
-      "score": "84",
-      "noteT": "S10E22 out {2026-12-16}; season finale",
-      "eps": [
-       [
-        10022,
-        "2026-12-16"
-       ]
-      ],
-      "statusT": "",
-      "poster": "https://image.tmdb.org/t/p/w342/9UtwdSXDkDMvqAdMJsbB8JLlBEH.jpg",
-      "backdrop": "https://image.tmdb.org/t/p/w1280/ehLvLgBKq5mK5qYBNMmhLtg8dO9.jpg",
-      "blurb": "There's nothing that bonds a group of single black women together more than sidestepping the land mines of living, working and dating in Atlanta.",
-      "rank": "",
-      "liked": false,
-      "watching": false,
-      "coming": false,
-      "whenKey": 99999999,
-      "whenGroup": ""
      },
      {
       "id": "peacock:chicago-p-d",
@@ -3151,37 +3616,6 @@
       "whenGroup": "January 2027"
      },
      {
-      "id": "paramount:mike-judge-s-beavis-and-butt-head",
-      "t": "Mike Judge's Beavis and Butt-Head",
-      "appName": "Paramount+",
-      "color": "0x0064FFFF",
-      "channelId": "31440",
-      "contentId": "",
-      "mediaType": "series",
-      "note": "S4E24 out Dec 16; season finale",
-      "genre": "Animation, Comedy",
-      "status": "now",
-      "statusText": "New episodes",
-      "score": "79",
-      "noteT": "S4E24 out {2026-12-16}; season finale",
-      "eps": [
-       [
-        4024,
-        "2026-12-16"
-       ]
-      ],
-      "statusT": "",
-      "poster": "https://image.tmdb.org/t/p/w342/75am8jsmRHHcpIPkm4RyrMn851A.jpg",
-      "backdrop": "https://image.tmdb.org/t/p/w1280/j9K1F7lWLHk0BsdDYRgP9V68HUm.jpg",
-      "blurb": "Two teenage heavy-metal music fans occasionally do idiotic things because they're bored.",
-      "rank": "",
-      "liked": false,
-      "watching": false,
-      "coming": false,
-      "whenKey": 99999999,
-      "whenGroup": ""
-     },
-     {
       "id": "paramount:mayor-of-kingstown",
       "t": "Mayor of Kingstown",
       "appName": "Paramount+",
@@ -3473,41 +3907,6 @@
       "whenGroup": ""
      },
      {
-      "id": "peacock:sin-senos-si-hay-parai-so",
-      "t": "Sin senos sí hay paraíso",
-      "appName": "Peacock",
-      "color": "0xF5B700FF",
-      "channelId": "593099",
-      "contentId": "",
-      "mediaType": "series",
-      "note": "S4E27 out Dec 22; next Dec 23",
-      "genre": "Action/Adventure, Crime",
-      "status": "now",
-      "statusText": "New episodes",
-      "score": "76",
-      "noteT": "S4E27 out {2026-12-22}; new episode {2026-12-23}",
-      "eps": [
-       [
-        4027,
-        "2026-12-22"
-       ],
-       [
-        4028,
-        "2026-12-23"
-       ]
-      ],
-      "statusT": "",
-      "poster": "https://image.tmdb.org/t/p/w342/7lBJ6lOS0uQqsH13U9iMTikawQS.jpg",
-      "backdrop": "https://image.tmdb.org/t/p/w1280/oAkpvVvoyZWMo9cpNk3aQoVKsjM.jpg",
-      "blurb": "A young woman born in a mafia-controlled town seeks revenge on those who wrongfully harmed and imprisoned her family.",
-      "rank": "",
-      "liked": false,
-      "watching": false,
-      "coming": false,
-      "whenKey": 99999999,
-      "whenGroup": ""
-     },
-     {
       "id": "prime:p-valley",
       "t": "P-Valley",
       "appName": "Prime Video",
@@ -3647,12 +4046,12 @@
       "channelId": "551012",
       "contentId": "https%3A%2F%2Ftv.apple.com%2Fus%2Fshow%2Ftimberlake%2Fumc.cmc.4v3f5oodan8l5jvjcj6lo8j34",
       "mediaType": "series",
-      "note": "S1E4 out Dec 22; season finale",
+      "note": "S1E4 out Dec 22; series finale",
       "genre": "Documentary",
       "status": "now",
       "statusText": "New episodes",
       "score": "",
-      "noteT": "S1E4 out {2026-12-22}; season finale",
+      "noteT": "S1E4 out {2026-12-22}; series finale",
       "eps": [
        [
         1004,
@@ -3772,6 +4171,37 @@
       "whenGroup": ""
      },
      {
+      "id": "hbomax:deadly-women-2-0",
+      "t": "Deadly Women 2.0",
+      "appName": "HBO Max",
+      "color": "0x7B2CFFFF",
+      "channelId": "61322",
+      "contentId": "b7fbf86d-3e39-40c6-97c1-5ea75ffe7797",
+      "mediaType": "series",
+      "note": "S1E7 out Dec 22; season finale",
+      "genre": "Series",
+      "status": "now",
+      "statusText": "New episodes",
+      "score": "",
+      "noteT": "S1E7 out {2026-12-22}; season finale",
+      "eps": [
+       [
+        1007,
+        "2026-12-22"
+       ]
+      ],
+      "statusT": "",
+      "poster": "https://image.tmdb.org/t/p/w342/kpDNvCWvWGnaCE5yYLpuIJ1OUQD.jpg",
+      "backdrop": "https://image.tmdb.org/t/p/w1280/rjnc9guLqVYrTf3BDyoiO8JjrUe.jpg",
+      "blurb": "Real police footage unveils the twisted motives and dark desires that drive ordinary women to murder.",
+      "rank": "",
+      "liked": false,
+      "watching": false,
+      "coming": false,
+      "whenKey": 99999999,
+      "whenGroup": ""
+     },
+     {
       "id": "hbomax:my-favorite-murder",
       "t": "My Favorite Murder",
       "appName": "HBO Max",
@@ -3834,6 +4264,37 @@
       "poster": "",
       "backdrop": "",
       "blurb": "Fan-favorite 90 Day couples navigate love and friendship in Florida, where overlapping social circles bring relationship troubles, rumors and…",
+      "rank": "",
+      "liked": false,
+      "watching": false,
+      "coming": false,
+      "whenKey": 99999999,
+      "whenGroup": ""
+     },
+     {
+      "id": "hbomax:breaking-alcatraz-new-evidence",
+      "t": "Breaking Alcatraz: New Evidence",
+      "appName": "HBO Max",
+      "color": "0x7B2CFFFF",
+      "channelId": "61322",
+      "contentId": "8c139e2b-8688-4419-a291-1084efe5b0e9",
+      "mediaType": "series",
+      "note": "S1E3 out Dec 18; series finale",
+      "genre": "Documentary, Crime",
+      "status": "now",
+      "statusText": "New episodes",
+      "score": "",
+      "noteT": "S1E3 out {2026-12-18}; series finale",
+      "eps": [
+       [
+        1003,
+        "2026-12-18"
+       ]
+      ],
+      "statusT": "",
+      "poster": "https://image.tmdb.org/t/p/w342/pFJNWOb4IsdSkAJfMejtI3BtVwF.jpg",
+      "backdrop": "https://image.tmdb.org/t/p/w1280/3mS61NuI20LPcZlbBju4FAFNK6O.jpg",
+      "blurb": "A three-part look at new evidence in the famous 1962 Alcatraz escape.",
       "rank": "",
       "liked": false,
       "watching": false,
@@ -4952,6 +5413,37 @@
       "whenGroup": ""
      },
      {
+      "id": "hulu:tyler-perry-s-sistas",
+      "t": "Tyler Perry's Sistas",
+      "appName": "Hulu",
+      "color": "0x1CE783FF",
+      "channelId": "2285",
+      "contentId": "30789749-f0b8-4ad0-ac7d-3641d024b0bd",
+      "mediaType": "series",
+      "note": "S10 finale aired Dec 16; next season TBA",
+      "genre": "Comedy, Drama",
+      "status": "wait",
+      "statusText": "Waiting",
+      "score": "84",
+      "noteT": "S10 finale aired {2026-12-16}; next season TBA",
+      "eps": [
+       [
+        10022,
+        "2026-12-16"
+       ]
+      ],
+      "statusT": "",
+      "poster": "https://image.tmdb.org/t/p/w342/9UtwdSXDkDMvqAdMJsbB8JLlBEH.jpg",
+      "backdrop": "https://image.tmdb.org/t/p/w1280/ehLvLgBKq5mK5qYBNMmhLtg8dO9.jpg",
+      "blurb": "There's nothing that bonds a group of single black women together more than sidestepping the land mines of living, working and dating in Atlanta.",
+      "rank": "",
+      "liked": false,
+      "watching": false,
+      "coming": false,
+      "whenKey": 99999999,
+      "whenGroup": "No date yet"
+     },
+     {
       "id": "paramount:all-the-queen-s-men",
       "t": "All the Queen's Men",
       "appName": "Paramount+",
@@ -5388,6 +5880,37 @@
       "whenGroup": "No date yet"
      },
      {
+      "id": "paramount:mike-judge-s-beavis-and-butt-head",
+      "t": "Mike Judge's Beavis and Butt-Head",
+      "appName": "Paramount+",
+      "color": "0x0064FFFF",
+      "channelId": "31440",
+      "contentId": "",
+      "mediaType": "series",
+      "note": "S4 finale aired Dec 16; next season TBA",
+      "genre": "Animation, Comedy",
+      "status": "wait",
+      "statusText": "Waiting",
+      "score": "79",
+      "noteT": "S4 finale aired {2026-12-16}; next season TBA",
+      "eps": [
+       [
+        4024,
+        "2026-12-16"
+       ]
+      ],
+      "statusT": "",
+      "poster": "https://image.tmdb.org/t/p/w342/75am8jsmRHHcpIPkm4RyrMn851A.jpg",
+      "backdrop": "https://image.tmdb.org/t/p/w1280/j9K1F7lWLHk0BsdDYRgP9V68HUm.jpg",
+      "blurb": "Two teenage heavy-metal music fans occasionally do idiotic things because they're bored.",
+      "rank": "",
+      "liked": false,
+      "watching": false,
+      "coming": false,
+      "whenKey": 99999999,
+      "whenGroup": "No date yet"
+     },
+     {
       "id": "paramount:fbi",
       "t": "FBI",
       "appName": "Paramount+",
@@ -5442,6 +5965,37 @@
       "poster": "https://image.tmdb.org/t/p/w342/l1EzNg0WMaoAu7oPa2oMXLizc4W.jpg",
       "backdrop": "https://image.tmdb.org/t/p/w1280/qkxgja3V0eSjQYX8oLKidRVJ2Md.jpg",
       "blurb": "J.D.",
+      "rank": "",
+      "liked": false,
+      "watching": false,
+      "coming": false,
+      "whenKey": 99999999,
+      "whenGroup": "No date yet"
+     },
+     {
+      "id": "peacock:sin-senos-si-hay-parai-so",
+      "t": "Sin senos sí hay paraíso",
+      "appName": "Peacock",
+      "color": "0xF5B700FF",
+      "channelId": "593099",
+      "contentId": "",
+      "mediaType": "series",
+      "note": "S4 finale aired Dec 16; next season TBA",
+      "genre": "Action/Adventure, Crime",
+      "status": "wait",
+      "statusText": "Waiting",
+      "score": "76",
+      "noteT": "S4 finale aired {2026-12-16}; next season TBA",
+      "eps": [
+       [
+        4028,
+        "2026-12-23"
+       ]
+      ],
+      "statusT": "",
+      "poster": "https://image.tmdb.org/t/p/w342/7lBJ6lOS0uQqsH13U9iMTikawQS.jpg",
+      "backdrop": "https://image.tmdb.org/t/p/w1280/oAkpvVvoyZWMo9cpNk3aQoVKsjM.jpg",
+      "blurb": "A young woman born in a mafia-controlled town seeks revenge on those who wrongfully harmed and imprisoned her family.",
       "rank": "",
       "liked": false,
       "watching": false,
@@ -5755,12 +6309,12 @@
       "channelId": "551012",
       "contentId": "https%3A%2F%2Ftv.apple.com%2Fus%2Fshow%2Fshrinking%2Fumc.cmc.apzybj6eqf6pzccd97kev7bs",
       "mediaType": "series",
-      "note": "S4 wrapped; expected early 2027, date TBA",
+      "note": "S4 wrapped; expected early-to-spring 2027, date TBA",
       "genre": "Comedy-drama",
       "status": "wait",
       "statusText": "2027",
       "score": "87",
-      "noteT": "S4 wrapped; expected early 2027, date TBA",
+      "noteT": "S4 wrapped; expected early-to-spring 2027, date TBA",
       "eps": [],
       "statusT": "",
       "poster": "https://image.tmdb.org/t/p/w342/zEFKMNPBKq6JG7uuDkzTQ9WwErn.jpg",
@@ -5991,12 +6545,12 @@
       "channelId": "551012",
       "contentId": "https%3A%2F%2Ftv.apple.com%2Fus%2Fshow%2Ftimberlake%2Fumc.cmc.4v3f5oodan8l5jvjcj6lo8j34",
       "mediaType": "series",
-      "note": "S1E4 out Dec 22; season finale",
+      "note": "S1E4 out Dec 22; series finale",
       "genre": "Documentary",
       "status": "now",
       "statusText": "New episodes",
       "score": "",
-      "noteT": "S1E4 out {2026-12-22}; season finale",
+      "noteT": "S1E4 out {2026-12-22}; series finale",
       "eps": [
        [
         1004,
@@ -6013,6 +6567,68 @@
       "coming": false,
       "whenKey": 99999999,
       "whenGroup": ""
+     },
+     {
+      "id": "apple:the-wanted-man",
+      "t": "The Wanted Man",
+      "appName": "Apple TV",
+      "color": "0x8E8E93FF",
+      "channelId": "551012",
+      "contentId": "",
+      "mediaType": "series",
+      "note": "S1 premieres Jan 6, 2027 (2 eps)",
+      "genre": "Crime, Drama",
+      "status": "soon",
+      "statusText": "Jan 6, 2027",
+      "score": "",
+      "noteT": "S1 premieres {2027-01-06} (2 eps)",
+      "eps": [
+       [
+        1002,
+        "2027-01-06"
+       ]
+      ],
+      "statusT": "{2027-01-06}",
+      "poster": "https://image.tmdb.org/t/p/w342/ag6ubP0UPEFMGsPdRasu4r1O0dT.jpg",
+      "backdrop": "https://image.tmdb.org/t/p/w1280/k5BvMQBxjpm2QwU9Ddaj9kExna4.jpg",
+      "blurb": "Hugh Laurie plays a jailed British crime boss out for revenge after a betrayal.",
+      "rank": "",
+      "liked": false,
+      "watching": false,
+      "coming": true,
+      "whenKey": 20270006,
+      "whenGroup": "January 2027"
+     },
+     {
+      "id": "apple:neuromancer",
+      "t": "Neuromancer",
+      "appName": "Apple TV",
+      "color": "0x8E8E93FF",
+      "channelId": "551012",
+      "contentId": "",
+      "mediaType": "series",
+      "note": "S1 premieres Jan 22, 2027 (2 eps), then Fridays",
+      "genre": "Sci-Fi, Mystery",
+      "status": "soon",
+      "statusText": "Jan 22, 2027",
+      "score": "",
+      "noteT": "S1 premieres {2027-01-22} (2 eps), then Fridays",
+      "eps": [
+       [
+        1002,
+        "2027-01-22"
+       ]
+      ],
+      "statusT": "{2027-01-22}",
+      "poster": "https://image.tmdb.org/t/p/w342/iqgZcf5g0KfyAXqyANNun9k2Asg.jpg",
+      "backdrop": "https://image.tmdb.org/t/p/w1280/spJlfBUUFHaaJCpTSYEpf8wx79p.jpg",
+      "blurb": "A disgraced hacker and an assassin take on a high-stakes heist, from William Gibson's novel.",
+      "rank": "",
+      "liked": false,
+      "watching": false,
+      "coming": true,
+      "whenKey": 20270022,
+      "whenGroup": "January 2027"
      }
     ]
    },
@@ -6579,12 +7195,12 @@
       "channelId": "61322",
       "contentId": "d598abd3-d30a-4f46-83a5-4c70b8048908",
       "mediaType": "series",
-      "note": "S4E8 out Dec 20; season finale",
+      "note": "S4E8 out Dec 20; season finale; renewed for S5",
       "genre": "Drama",
       "status": "now",
       "statusText": "New episodes",
       "score": "77",
-      "noteT": "S4E8 out {2026-12-20}; season finale",
+      "noteT": "S4E8 out {2026-12-20}; season finale; renewed for S5",
       "eps": [
        [
         4008,
@@ -6804,16 +7420,16 @@
       "channelId": "61322",
       "contentId": "b7fbf86d-3e39-40c6-97c1-5ea75ffe7797",
       "mediaType": "series",
-      "note": "S1 finale aired Dec 8; next season TBA",
+      "note": "S1E7 out Dec 22; season finale",
       "genre": "Series",
-      "status": "wait",
-      "statusText": "Waiting",
+      "status": "now",
+      "statusText": "New episodes",
       "score": "",
-      "noteT": "S1 finale aired {2026-12-08}; next season TBA",
+      "noteT": "S1E7 out {2026-12-22}; season finale",
       "eps": [
        [
-        1005,
-        "2026-12-08"
+        1007,
+        "2026-12-22"
        ]
       ],
       "statusT": "",
@@ -6825,7 +7441,7 @@
       "watching": false,
       "coming": false,
       "whenKey": 99999999,
-      "whenGroup": "No date yet"
+      "whenGroup": ""
      },
      {
       "id": "hbomax:my-favorite-murder",
@@ -6958,6 +7574,68 @@
       "coming": false,
       "whenKey": 99999999,
       "whenGroup": ""
+     },
+     {
+      "id": "hbomax:breaking-alcatraz-new-evidence",
+      "t": "Breaking Alcatraz: New Evidence",
+      "appName": "HBO Max",
+      "color": "0x7B2CFFFF",
+      "channelId": "61322",
+      "contentId": "8c139e2b-8688-4419-a291-1084efe5b0e9",
+      "mediaType": "series",
+      "note": "S1E3 out Dec 18; series finale",
+      "genre": "Documentary, Crime",
+      "status": "now",
+      "statusText": "New episodes",
+      "score": "",
+      "noteT": "S1E3 out {2026-12-18}; series finale",
+      "eps": [
+       [
+        1003,
+        "2026-12-18"
+       ]
+      ],
+      "statusT": "",
+      "poster": "https://image.tmdb.org/t/p/w342/pFJNWOb4IsdSkAJfMejtI3BtVwF.jpg",
+      "backdrop": "https://image.tmdb.org/t/p/w1280/3mS61NuI20LPcZlbBju4FAFNK6O.jpg",
+      "blurb": "A three-part look at new evidence in the famous 1962 Alcatraz escape.",
+      "rank": "",
+      "liked": false,
+      "watching": false,
+      "coming": false,
+      "whenKey": 99999999,
+      "whenGroup": ""
+     },
+     {
+      "id": "hbomax:the-palladino-files-with-ronan-farrow",
+      "t": "The Palladino Files with Ronan Farrow",
+      "appName": "HBO Max",
+      "color": "0x7B2CFFFF",
+      "channelId": "61322",
+      "contentId": "",
+      "mediaType": "series",
+      "note": "S1 premieres Jan 14, 2027 (2 eps), then Thursdays",
+      "genre": "Documentary, Crime",
+      "status": "soon",
+      "statusText": "Jan 14, 2027",
+      "score": "",
+      "noteT": "S1 premieres {2027-01-14} (2 eps), then Thursdays",
+      "eps": [
+       [
+        1002,
+        "2027-01-14"
+       ]
+      ],
+      "statusT": "{2027-01-14}",
+      "poster": "",
+      "backdrop": "https://image.tmdb.org/t/p/w1280/2dzpcwDLFJpAQuevloLElv1OtX0.jpg",
+      "blurb": "Ronan Farrow investigates the murder of private investigator Jack Palladino.",
+      "rank": "",
+      "liked": false,
+      "watching": false,
+      "coming": true,
+      "whenKey": 20270014,
+      "whenGroup": "January 2027"
      }
     ]
    },
@@ -7025,12 +7703,12 @@
       "channelId": "2285",
       "contentId": "203cda1b-7919-40fb-ab36-1e45b3ed2a50",
       "mediaType": "series",
-      "note": "Each season stands alone",
+      "note": "S6 in talks, not yet ordered; each season stands alone",
       "genre": "Crime anthology",
       "status": "wait",
       "statusText": "Waiting",
       "score": "90",
-      "noteT": "Each season stands alone",
+      "noteT": "S6 in talks, not yet ordered; each season stands alone",
       "eps": [],
       "statusT": "",
       "poster": "https://image.tmdb.org/t/p/w342/a3VW6khsyUVKrG0GBCWFG3NzWPX.jpg",
@@ -7247,12 +7925,12 @@
       "channelId": "2285",
       "contentId": "30789749-f0b8-4ad0-ac7d-3641d024b0bd",
       "mediaType": "series",
-      "note": "S10E22 out Dec 16; season finale",
+      "note": "S10 finale aired Dec 16; next season TBA",
       "genre": "Comedy, Drama",
-      "status": "now",
-      "statusText": "New episodes",
+      "status": "wait",
+      "statusText": "Waiting",
       "score": "84",
-      "noteT": "S10E22 out {2026-12-16}; season finale",
+      "noteT": "S10 finale aired {2026-12-16}; next season TBA",
       "eps": [
        [
         10022,
@@ -7268,7 +7946,7 @@
       "watching": false,
       "coming": false,
       "whenKey": 99999999,
-      "whenGroup": ""
+      "whenGroup": "No date yet"
      },
      {
       "id": "hulu:rivals",
@@ -7789,6 +8467,37 @@
       "coming": false,
       "whenKey": 99999999,
       "whenGroup": "No date yet"
+     },
+     {
+      "id": "hulu:the-spot",
+      "t": "The Spot",
+      "appName": "Hulu",
+      "color": "0x1CE783FF",
+      "channelId": "2285",
+      "contentId": "",
+      "mediaType": "series",
+      "note": "S1 premieres Jan 13, 2027",
+      "genre": "Drama, Mystery",
+      "status": "soon",
+      "statusText": "Jan 13, 2027",
+      "score": "",
+      "noteT": "S1 premieres {2027-01-13}",
+      "eps": [
+       [
+        1001,
+        "2027-01-13"
+       ]
+      ],
+      "statusT": "{2027-01-13}",
+      "poster": "https://image.tmdb.org/t/p/w342/9SD9JaE2acmPCB30q29In2vvWtm.jpg",
+      "backdrop": "https://image.tmdb.org/t/p/w1280/3qOsGD4kswJTNIyOwYgsfV20YYd.jpg",
+      "blurb": "A surgeon and her husband suspect she may be behind a fatal hit-and-run.",
+      "rank": "",
+      "liked": false,
+      "watching": false,
+      "coming": true,
+      "whenKey": 20270013,
+      "whenGroup": "January 2027"
      }
     ]
    },
@@ -8162,28 +8871,28 @@
       "channelId": "12",
       "contentId": "81037371",
       "mediaType": "series",
-      "note": "S6 premieres Dec 24",
+      "note": "Final S6: eps 1–10 out Dec 24; series finale",
       "genre": "Drama, Comedy",
-      "status": "soon",
-      "statusText": "Dec 24",
+      "status": "now",
+      "statusText": "New episodes",
       "score": "75",
-      "noteT": "S6 premieres {2026-12-24}",
+      "noteT": "Final S6: eps 1–10 out {2026-12-24}; series finale",
       "eps": [
        [
-        6001,
+        6010,
         "2026-12-24"
        ]
       ],
-      "statusT": "{2026-12-24}",
+      "statusT": "",
       "poster": "https://image.tmdb.org/t/p/w342/c0bkO416OU7YGdOFktk45H8REgL.jpg",
       "backdrop": "https://image.tmdb.org/t/p/w1280/jXTZaHarR9TZiMoQwiQWsGYXqnS.jpg",
       "blurb": "New passions.",
       "rank": "14",
       "liked": false,
       "watching": true,
-      "coming": true,
-      "whenKey": 20261124,
-      "whenGroup": "December"
+      "coming": false,
+      "whenKey": 99999999,
+      "whenGroup": ""
      },
      {
       "id": "netflix:unaccustomed-earth",
@@ -8436,6 +9145,161 @@
       "coming": false,
       "whenKey": 99999999,
       "whenGroup": ""
+     },
+     {
+      "id": "netflix:the-twin",
+      "t": "The Twin",
+      "appName": "Netflix",
+      "color": "0xE50914FF",
+      "channelId": "12",
+      "contentId": "",
+      "mediaType": "series",
+      "note": "S1 premieres Jan 1, 2027",
+      "genre": "Crime",
+      "status": "soon",
+      "statusText": "Jan 1, 2027",
+      "score": "",
+      "noteT": "S1 premieres {2027-01-01}",
+      "eps": [
+       [
+        1001,
+        "2027-01-01"
+       ]
+      ],
+      "statusT": "{2027-01-01}",
+      "poster": "https://image.tmdb.org/t/p/w342/3CLcxocShDRiUk2X2HXzjLd7XYF.jpg",
+      "backdrop": "https://image.tmdb.org/t/p/w1280/9l76F6xKDf9YQPaHGy24BOtDxdv.jpg",
+      "blurb": "A desperate man turns to his estranged twin brother after a tragic accident.",
+      "rank": "",
+      "liked": false,
+      "watching": false,
+      "coming": true,
+      "whenKey": 20270001,
+      "whenGroup": "January 2027"
+     },
+     {
+      "id": "netflix:poser",
+      "t": "Poser",
+      "appName": "Netflix",
+      "color": "0xE50914FF",
+      "channelId": "12",
+      "contentId": "",
+      "mediaType": "series",
+      "note": "S1 premieres Jan 7, 2027 (8 eps)",
+      "genre": "Drama",
+      "status": "soon",
+      "statusText": "Jan 7, 2027",
+      "score": "",
+      "noteT": "S1 premieres {2027-01-07} (8 eps)",
+      "eps": [
+       [
+        1008,
+        "2027-01-07"
+       ]
+      ],
+      "statusT": "{2027-01-07}",
+      "poster": "https://image.tmdb.org/t/p/w342/dVOuIujcy4jQwlpKjWKniempVzy.jpg",
+      "backdrop": "https://image.tmdb.org/t/p/w1280/A75QxqzTEx6DU9xraxX5OHUq5dO.jpg",
+      "blurb": "Former best friends reunite senior year for a psychological game of betrayal.",
+      "rank": "",
+      "liked": false,
+      "watching": false,
+      "coming": true,
+      "whenKey": 20270007,
+      "whenGroup": "January 2027"
+     },
+     {
+      "id": "netflix:grown-ups",
+      "t": "Grown Ups",
+      "appName": "Netflix",
+      "color": "0xE50914FF",
+      "channelId": "12",
+      "contentId": "",
+      "mediaType": "series",
+      "note": "S1 premieres Jan 14, 2027",
+      "genre": "Drama",
+      "status": "soon",
+      "statusText": "Jan 14, 2027",
+      "score": "",
+      "noteT": "S1 premieres {2027-01-14}",
+      "eps": [
+       [
+        1001,
+        "2027-01-14"
+       ]
+      ],
+      "statusT": "{2027-01-14}",
+      "poster": "https://image.tmdb.org/t/p/w342/xwZvDrnVEar2KevOZeBBQItCWzM.jpg",
+      "backdrop": "https://image.tmdb.org/t/p/w1280/6Vgd2v9QKxhNQ42fqPVnWHjXxXx.jpg",
+      "blurb": "A Dublin family's secrets spill out over a year of celebrations.",
+      "rank": "",
+      "liked": false,
+      "watching": false,
+      "coming": true,
+      "whenKey": 20270014,
+      "whenGroup": "January 2027"
+     },
+     {
+      "id": "netflix:dad-s-house",
+      "t": "Dad's House",
+      "appName": "Netflix",
+      "color": "0xE50914FF",
+      "channelId": "12",
+      "contentId": "",
+      "mediaType": "series",
+      "note": "S1 premieres Jan 8, 2027",
+      "genre": "Animation, Comedy",
+      "status": "soon",
+      "statusText": "Jan 8, 2027",
+      "score": "",
+      "noteT": "S1 premieres {2027-01-08}",
+      "eps": [
+       [
+        1001,
+        "2027-01-08"
+       ]
+      ],
+      "statusT": "{2027-01-08}",
+      "poster": "https://image.tmdb.org/t/p/w342/oyZIOyaOSjH5am5Qy7dpD2LrJ0g.jpg",
+      "backdrop": "https://image.tmdb.org/t/p/w1280/labHeM2SKq1LpFqETuLzfFHeMMT.jpg",
+      "blurb": "A 13-year-old Australian spends every second weekend with his laid-back dad.",
+      "rank": "",
+      "liked": false,
+      "watching": false,
+      "coming": true,
+      "whenKey": 20270008,
+      "whenGroup": "January 2027"
+     },
+     {
+      "id": "netflix:the-body-at-the-mansion",
+      "t": "The Body at the Mansion",
+      "appName": "Netflix",
+      "color": "0xE50914FF",
+      "channelId": "12",
+      "contentId": "",
+      "mediaType": "series",
+      "note": "S1 premieres Jan 6, 2027",
+      "genre": "Documentary, Crime",
+      "status": "soon",
+      "statusText": "Jan 6, 2027",
+      "score": "",
+      "noteT": "S1 premieres {2027-01-06}",
+      "eps": [
+       [
+        1001,
+        "2027-01-06"
+       ]
+      ],
+      "statusT": "{2027-01-06}",
+      "poster": "https://image.tmdb.org/t/p/w342/gvUH2cxXjXzAKPviXr7tHfD4n2N.jpg",
+      "backdrop": "https://image.tmdb.org/t/p/w1280/iRh77kBK9cxi7RBjkSKC1HPEJmL.jpg",
+      "blurb": "A look at the 2011 death of Rebecca Zahau at a Coronado mansion.",
+      "rank": "",
+      "liked": false,
+      "watching": false,
+      "coming": true,
+      "whenKey": 20270006,
+      "whenGroup": "January 2027"
      }
     ]
    },
@@ -8774,12 +9638,12 @@
       "channelId": "31440",
       "contentId": "",
       "mediaType": "series",
-      "note": "S4E10 out Dec 18; season finale",
+      "note": "S4E10 out Dec 18; season finale; S5 filming",
       "genre": "Crime comedy",
       "status": "now",
       "statusText": "New episodes",
       "score": "80",
-      "noteT": "S4E10 out {2026-12-18}; season finale",
+      "noteT": "S4E10 out {2026-12-18}; season finale; S5 filming",
       "eps": [
        [
         4010,
@@ -8936,12 +9800,12 @@
       "channelId": "31440",
       "contentId": "",
       "mediaType": "series",
-      "note": "S4E24 out Dec 16; season finale",
+      "note": "S4 finale aired Dec 16; next season TBA",
       "genre": "Animation, Comedy",
-      "status": "now",
-      "statusText": "New episodes",
+      "status": "wait",
+      "statusText": "Waiting",
       "score": "79",
-      "noteT": "S4E24 out {2026-12-16}; season finale",
+      "noteT": "S4 finale aired {2026-12-16}; next season TBA",
       "eps": [
        [
         4024,
@@ -8957,7 +9821,7 @@
       "watching": false,
       "coming": false,
       "whenKey": 99999999,
-      "whenGroup": ""
+      "whenGroup": "No date yet"
      },
      {
       "id": "paramount:fbi",
@@ -9416,6 +10280,37 @@
       "coming": true,
       "whenKey": 20270005,
       "whenGroup": "January 2027"
+     },
+     {
+      "id": "paramount:the-day",
+      "t": "The Day",
+      "appName": "Paramount+",
+      "color": "0x0064FFFF",
+      "channelId": "31440",
+      "contentId": "",
+      "mediaType": "series",
+      "note": "S1 premieres Dec 31",
+      "genre": "Drama, Crime",
+      "status": "soon",
+      "statusText": "Dec 31",
+      "score": "",
+      "noteT": "S1 premieres {2026-12-31}",
+      "eps": [
+       [
+        1001,
+        "2026-12-31"
+       ]
+      ],
+      "statusT": "{2026-12-31}",
+      "poster": "https://image.tmdb.org/t/p/w342/hufdi1NnrWe64GZTx9CdKNuTjax.jpg",
+      "backdrop": "https://image.tmdb.org/t/p/w1280/eZwajFwwsEK8PyntRm6x1VMjZw4.jpg",
+      "blurb": "A hostage negotiator races to end a bank robbery siege.",
+      "rank": "",
+      "liked": false,
+      "watching": false,
+      "coming": true,
+      "whenKey": 20261131,
+      "whenGroup": "December"
      }
     ]
    },
@@ -9732,17 +10627,13 @@
       "channelId": "593099",
       "contentId": "",
       "mediaType": "series",
-      "note": "S4E27 out Dec 22; next Dec 23",
+      "note": "S4 finale aired Dec 16; next season TBA",
       "genre": "Action/Adventure, Crime",
-      "status": "now",
-      "statusText": "New episodes",
+      "status": "wait",
+      "statusText": "Waiting",
       "score": "76",
-      "noteT": "S4E27 out {2026-12-22}; new episode {2026-12-23}",
+      "noteT": "S4 finale aired {2026-12-16}; next season TBA",
       "eps": [
-       [
-        4027,
-        "2026-12-22"
-       ],
        [
         4028,
         "2026-12-23"
@@ -9757,7 +10648,7 @@
       "watching": false,
       "coming": false,
       "whenKey": 99999999,
-      "whenGroup": ""
+      "whenGroup": "No date yet"
      },
      {
       "id": "peacock:ted-the-animated-series",
@@ -10673,6 +11564,161 @@
       "coming": true,
       "whenKey": 20270006,
       "whenGroup": "January 2027"
+     },
+     {
+      "id": "prime:holey-moley-uk",
+      "t": "Holey Moley (UK)",
+      "appName": "Prime Video",
+      "color": "0x00A8E1FF",
+      "channelId": "13",
+      "contentId": "B0HS5SKT2H",
+      "mediaType": "series",
+      "note": "S1 premieres Jan 2, 2027",
+      "genre": "Comedy",
+      "status": "soon",
+      "statusText": "Jan 2, 2027",
+      "score": "",
+      "noteT": "S1 premieres {2027-01-02}",
+      "eps": [
+       [
+        1001,
+        "2027-01-02"
+       ]
+      ],
+      "statusT": "{2027-01-02}",
+      "poster": "https://image.tmdb.org/t/p/w342/yN4VLlFQ9CZcVibWCGA8Cn3nfI2.jpg",
+      "backdrop": "https://image.tmdb.org/t/p/w1280/o4jEFikgu9ARSAQjfOUQFa3Or22.jpg",
+      "blurb": "Bringing together the UK’s most passionate crazy golfers - from top class professionals to keen amateurs - who are fearless everyday…",
+      "rank": "",
+      "liked": false,
+      "watching": false,
+      "coming": true,
+      "whenKey": 20270002,
+      "whenGroup": "January 2027"
+     },
+     {
+      "id": "prime:criminal",
+      "t": "Criminal",
+      "appName": "Prime Video",
+      "color": "0x00A8E1FF",
+      "channelId": "13",
+      "contentId": "",
+      "mediaType": "series",
+      "note": "S1 premieres Jan 13, 2027 (4 eps); Part Two Jan 27, 2027",
+      "genre": "Crime, Drama",
+      "status": "soon",
+      "statusText": "Jan 13, 2027",
+      "score": "",
+      "noteT": "S1 premieres {2027-01-13} (4 eps); Part Two {2027-01-27}",
+      "eps": [
+       [
+        1004,
+        "2027-01-13"
+       ]
+      ],
+      "statusT": "{2027-01-13}",
+      "poster": "https://image.tmdb.org/t/p/w342/6MutvhkYmlBgvW5Vss2PBXwH32f.jpg",
+      "backdrop": "https://image.tmdb.org/t/p/w1280/qIvxKwp8H0jPcEeXs2H0vZTX6af.jpg",
+      "blurb": "Interlocking crime stories from the Ed Brubaker and Sean Phillips comics.",
+      "rank": "",
+      "liked": false,
+      "watching": false,
+      "coming": true,
+      "whenKey": 20270013,
+      "whenGroup": "January 2027"
+     },
+     {
+      "id": "prime:bloodaxe",
+      "t": "Bloodaxe",
+      "appName": "Prime Video",
+      "color": "0x00A8E1FF",
+      "channelId": "13",
+      "contentId": "",
+      "mediaType": "series",
+      "note": "S1 premieres Jan 20, 2027",
+      "genre": "Drama",
+      "status": "soon",
+      "statusText": "Jan 20, 2027",
+      "score": "",
+      "noteT": "S1 premieres {2027-01-20}",
+      "eps": [
+       [
+        1001,
+        "2027-01-20"
+       ]
+      ],
+      "statusT": "{2027-01-20}",
+      "poster": "https://image.tmdb.org/t/p/w342/UWmlJdJ32eOr1eNx05qbXznlMd.jpg",
+      "backdrop": "https://image.tmdb.org/t/p/w1280/sbnnmS60oFEI9PlEfydc9I89HON.jpg",
+      "blurb": "The sons of Norway's ailing king go to war over the throne in 927 AD.",
+      "rank": "",
+      "liked": false,
+      "watching": false,
+      "coming": true,
+      "whenKey": 20270020,
+      "whenGroup": "January 2027"
+     },
+     {
+      "id": "prime:kaleb-off-the-farm",
+      "t": "Kaleb Off the Farm",
+      "appName": "Prime Video",
+      "color": "0x00A8E1FF",
+      "channelId": "13",
+      "contentId": "",
+      "mediaType": "series",
+      "note": "S1 premieres Jan 8, 2027",
+      "genre": "Documentary",
+      "status": "soon",
+      "statusText": "Jan 8, 2027",
+      "score": "",
+      "noteT": "S1 premieres {2027-01-08}",
+      "eps": [
+       [
+        1001,
+        "2027-01-08"
+       ]
+      ],
+      "statusT": "{2027-01-08}",
+      "poster": "https://image.tmdb.org/t/p/w342/bezR4xJzBIEbLfnX6YfL1AGodXZ.jpg",
+      "backdrop": "https://image.tmdb.org/t/p/w1280/tNKOlFDO83UzPaB9dCbX346AZrp.jpg",
+      "blurb": "Clarkson's Farm's Kaleb Cooper tries his hand at farming in Australia.",
+      "rank": "",
+      "liked": false,
+      "watching": false,
+      "coming": true,
+      "whenKey": 20270008,
+      "whenGroup": "January 2027"
+     },
+     {
+      "id": "prime:one-night-in-idaho",
+      "t": "One Night in Idaho",
+      "appName": "Prime Video",
+      "color": "0x00A8E1FF",
+      "channelId": "13",
+      "contentId": "B0FC2M1GZN",
+      "mediaType": "series",
+      "note": "S2 premieres Dec 28",
+      "genre": "Documentary, Crime",
+      "status": "soon",
+      "statusText": "Dec 28",
+      "score": "",
+      "noteT": "S2 premieres {2026-12-28}",
+      "eps": [
+       [
+        2001,
+        "2026-12-28"
+       ]
+      ],
+      "statusT": "{2026-12-28}",
+      "poster": "https://image.tmdb.org/t/p/w342/b4D6AVcZoE45c6JAKmdpicU0zCc.jpg",
+      "backdrop": "https://image.tmdb.org/t/p/w1280/rJpRytNyCwXZz2kzMp2U3TEb5Wa.jpg",
+      "blurb": "Those closest to the 2022 Idaho student murders tell their story.",
+      "rank": "",
+      "liked": false,
+      "watching": false,
+      "coming": true,
+      "whenKey": 20261128,
+      "whenGroup": "December"
      }
     ]
    }
