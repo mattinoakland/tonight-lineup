@@ -1,6 +1,6 @@
 {
- "updated": "Fri 12:21 AM",
- "generatedAt": "2026-12-25T16:11:00.380Z",
+ "updated": "Sat 12:22 AM",
+ "generatedAt": "2026-12-26T08:22:26.331Z",
  "sections": [
   {
    "key": "now",
@@ -42,41 +42,6 @@
      "whenGroup": ""
     },
     {
-     "id": "paramount:frisco-king",
-     "t": "Frisco King",
-     "appName": "Paramount+",
-     "color": "0x0064FFFF",
-     "channelId": "31440",
-     "contentId": "",
-     "mediaType": "series",
-     "note": "S1E2 out Dec 18; next Dec 25",
-     "genre": "Crime drama",
-     "status": "now",
-     "statusText": "New episodes",
-     "score": "",
-     "noteT": "S1E2 out {2026-12-18}; new episode {2026-12-25}",
-     "eps": [
-      [
-       1002,
-       "2026-12-18"
-      ],
-      [
-       1003,
-       "2026-12-25"
-      ]
-     ],
-     "statusT": "",
-     "poster": "https://image.tmdb.org/t/p/w342/9wNdTWthGpTZZaOBKlO07pK77pU.jpg",
-     "backdrop": "https://image.tmdb.org/t/p/w1280/4rBugdmBu7ZgrWnh5Gp5qgwvdQ.jpg",
-     "blurb": "Samuel L. Jackson's Tulsa King fixer sets up shop in Texas.",
-     "rank": "",
-     "liked": false,
-     "watching": true,
-     "coming": false,
-     "whenKey": 99999999,
-     "whenGroup": ""
-    },
-    {
      "id": "paramount:dexter-resurrection",
      "t": "Dexter: Resurrection",
      "appName": "Paramount+",
@@ -84,20 +49,20 @@
      "channelId": "31440",
      "contentId": "",
      "mediaType": "series",
-     "note": "S2E8 out Dec 20; next Dec 27",
+     "note": "S2E9 out Dec 25; next Jan 1, 2027 (season finale)",
      "genre": "Crime",
      "status": "now",
      "statusText": "New episodes",
      "score": "87",
-     "noteT": "S2E8 out {2026-12-18}; new episode {2026-12-25}",
+     "noteT": "S2E9 out {2026-12-25}; new episode {2027-01-01} (season finale)",
      "eps": [
-      [
-       2008,
-       "2026-12-18"
-      ],
       [
        2009,
        "2026-12-25"
+      ],
+      [
+       2010,
+       "2027-01-01"
       ]
      ],
      "statusT": "",
@@ -220,16 +185,16 @@
      "channelId": "551012",
      "contentId": "https%3A%2F%2Ftv.apple.com%2Fus%2Fshow%2Fnocturne%2Fumc.cmc.4cfsq1juke72zutv5xp0pw3rj",
      "mediaType": "series",
-     "note": "S1E10 out Dec 24; season finale; renewed for S2",
+     "note": "S1E10 out Dec 22; season finale; renewed for S2",
      "genre": "Crime thriller",
      "status": "now",
      "statusText": "New episodes",
      "score": "80",
-     "noteT": "S1E10 out {2026-12-24}; season finale; renewed for S2",
+     "noteT": "S1E10 out {2026-12-22}; season finale; renewed for S2",
      "eps": [
       [
        1010,
-       "2026-12-24"
+       "2026-12-22"
       ]
      ],
      "statusT": "",
@@ -329,6 +294,41 @@
      "poster": "https://image.tmdb.org/t/p/w342/c0bkO416OU7YGdOFktk45H8REgL.jpg",
      "backdrop": "https://image.tmdb.org/t/p/w1280/jXTZaHarR9TZiMoQwiQWsGYXqnS.jpg",
      "blurb": "New passions.",
+     "rank": "",
+     "liked": false,
+     "watching": true,
+     "coming": false,
+     "whenKey": 99999999,
+     "whenGroup": ""
+    },
+    {
+     "id": "paramount:frisco-king",
+     "t": "Frisco King",
+     "appName": "Paramount+",
+     "color": "0x0064FFFF",
+     "channelId": "31440",
+     "contentId": "",
+     "mediaType": "series",
+     "note": "S1E3 out Dec 25; next Jan 1, 2027",
+     "genre": "Crime drama",
+     "status": "now",
+     "statusText": "New episodes",
+     "score": "56",
+     "noteT": "S1E3 out {2026-12-25}; new episode {2027-01-01}",
+     "eps": [
+      [
+       1003,
+       "2026-12-25"
+      ],
+      [
+       1004,
+       "2027-01-01"
+      ]
+     ],
+     "statusT": "",
+     "poster": "https://image.tmdb.org/t/p/w342/9wNdTWthGpTZZaOBKlO07pK77pU.jpg",
+     "backdrop": "https://image.tmdb.org/t/p/w1280/4rBugdmBu7ZgrWnh5Gp5qgwvdQ.jpg",
+     "blurb": "Samuel L. Jackson's Tulsa King fixer sets up shop in Texas.",
      "rank": "",
      "liked": false,
      "watching": true,
@@ -728,6 +728,37 @@
       "watching": false,
       "coming": true,
       "whenKey": 20270001,
+      "whenGroup": "January 2027"
+     },
+     {
+      "id": "peacock:the-rockford-files",
+      "t": "The Rockford Files",
+      "appName": "Peacock",
+      "color": "0xF5B700FF",
+      "channelId": "593099",
+      "contentId": "",
+      "mediaType": "series",
+      "note": "S1 premieres Jan 2, 2027 on NBC; next day on Peacock",
+      "genre": "Crime drama",
+      "status": "soon",
+      "statusText": "Jan 2, 2027",
+      "score": "",
+      "noteT": "S1 premieres {2027-01-02} on NBC; next day on Peacock",
+      "eps": [
+       [
+        1001,
+        "2027-01-02"
+       ]
+      ],
+      "statusT": "{2027-01-02}",
+      "poster": "https://image.tmdb.org/t/p/w342/65aJu6Su1qIqcDc204suFPsrEBQ.jpg",
+      "backdrop": "https://image.tmdb.org/t/p/w1280/mhhVRO0YsYjsrqgOO5kdmqBlwjt.jpg",
+      "blurb": "David Boreanaz plays private eye Jim Rockford in a reboot of the 1970s classic.",
+      "rank": "",
+      "liked": false,
+      "watching": false,
+      "coming": true,
+      "whenKey": 20270002,
       "whenGroup": "January 2027"
      },
      {
@@ -1716,6 +1747,76 @@
       "whenGroup": "January 2027"
      },
      {
+      "id": "peacock:happy-s-place",
+      "t": "Happy's Place",
+      "appName": "Peacock",
+      "color": "0xF5B700FF",
+      "channelId": "593099",
+      "contentId": "",
+      "mediaType": "series",
+      "note": "S3E7 out Jan 15, 2027",
+      "genre": "Comedy",
+      "status": "soon",
+      "statusText": "Jan 15, 2027",
+      "score": "",
+      "noteT": "S3E7 out {2027-01-15}",
+      "eps": [
+       [
+        3006,
+        "2026-12-04"
+       ],
+       [
+        3007,
+        "2027-01-15"
+       ]
+      ],
+      "statusT": "{2027-01-15}",
+      "poster": "https://image.tmdb.org/t/p/w342/3dehoKPCwLwKTWATfzGqoJ2Psdl.jpg",
+      "backdrop": "https://image.tmdb.org/t/p/w1280/lQ9Yun6lMNNcQWFM0r2iKReKQeO.jpg",
+      "blurb": "Bobbie inherits her father's restaurant, along with a half-sister she never knew about.",
+      "rank": "",
+      "liked": false,
+      "watching": false,
+      "coming": true,
+      "whenKey": 20270015,
+      "whenGroup": "January 2027"
+     },
+     {
+      "id": "peacock:newlyweds",
+      "t": "Newlyweds",
+      "appName": "Peacock",
+      "color": "0xF5B700FF",
+      "channelId": "593099",
+      "contentId": "",
+      "mediaType": "series",
+      "note": "S1E7 out Jan 15, 2027",
+      "genre": "Comedy",
+      "status": "soon",
+      "statusText": "Jan 15, 2027",
+      "score": "",
+      "noteT": "S1E7 out {2027-01-15}",
+      "eps": [
+       [
+        1006,
+        "2026-12-04"
+       ],
+       [
+        1007,
+        "2027-01-15"
+       ]
+      ],
+      "statusT": "{2027-01-15}",
+      "poster": "https://image.tmdb.org/t/p/w342/9ZAPU2IRSdI9xdVb42z2F1momJc.jpg",
+      "backdrop": "https://image.tmdb.org/t/p/w1280/n0RJ41WxoROYkKOdJP0NU1hEktJ.jpg",
+      "blurb": "A mature romance about a free-spirited woman and a reserved professor who marry quickly after a brief, passionate courtship.",
+      "rank": "",
+      "liked": false,
+      "watching": false,
+      "coming": true,
+      "whenKey": 20270015,
+      "whenGroup": "January 2027"
+     },
+     {
       "id": "paramount:mayor-of-kingstown",
       "t": "Mayor of Kingstown",
       "appName": "Paramount+",
@@ -1793,7 +1894,7 @@
       "genre": "Legal drama",
       "status": "soon",
       "statusText": "Jan 17, 2027",
-      "score": "",
+      "score": "88",
       "noteT": "S1E10 out {2027-01-17}",
       "eps": [
        [
@@ -2093,99 +2194,6 @@
       "watching": false,
       "coming": true,
       "whenKey": 20270024,
-      "whenGroup": "January 2027"
-     },
-     {
-      "id": "paramount:eternally-yours",
-      "t": "Eternally Yours",
-      "appName": "Paramount+",
-      "color": "0x0064FFFF",
-      "channelId": "31440",
-      "contentId": "",
-      "mediaType": "series",
-      "note": "Next episode Jan 25, 2027",
-      "genre": "Comedy, Sci-Fi/Fantasy",
-      "status": "wait",
-      "statusText": "Jan 25, 2027",
-      "score": "",
-      "noteT": "Next episode {2027-01-25}",
-      "eps": [
-       [
-        1009,
-        "2026-12-10"
-       ]
-      ],
-      "statusT": "{2027-01-25}",
-      "poster": "https://image.tmdb.org/t/p/w342/gMKJJtwOnTkhkbdQabyo7OKTosb.jpg",
-      "backdrop": "https://image.tmdb.org/t/p/w1280/gwCBpVEwXl21rTPr61MSG5L6nlX.jpg",
-      "blurb": "Charles and Liz are a charming, married 500-year-old vampire couple whose relationship has survived centuries because, as vampires, divorce isn’t…",
-      "rank": "",
-      "liked": false,
-      "watching": false,
-      "coming": true,
-      "whenKey": 20270025,
-      "whenGroup": "January 2027"
-     },
-     {
-      "id": "paramount:cia",
-      "t": "CIA",
-      "appName": "Paramount+",
-      "color": "0x0064FFFF",
-      "channelId": "31440",
-      "contentId": "",
-      "mediaType": "series",
-      "note": "Next episode Jan 25, 2027",
-      "genre": "Crime, Drama",
-      "status": "wait",
-      "statusText": "Jan 25, 2027",
-      "score": "83",
-      "noteT": "Next episode {2027-01-25}",
-      "eps": [
-       [
-        2010,
-        "2026-12-14"
-       ]
-      ],
-      "statusT": "{2027-01-25}",
-      "poster": "https://image.tmdb.org/t/p/w342/fEXauqIabKrMPQ2lVTHKdrkrR4Z.jpg",
-      "backdrop": "https://image.tmdb.org/t/p/w1280/faxI8ewOUkQRy4z4vwP6kci8Ilk.jpg",
-      "blurb": "When by-the-book FBI Special Agent Bill Goodman is loaned out to a clandestine CIA/FBI task force, he finds himself teamed up with secretive and…",
-      "rank": "",
-      "liked": false,
-      "watching": false,
-      "coming": true,
-      "whenKey": 20270025,
-      "whenGroup": "January 2027"
-     },
-     {
-      "id": "paramount:fbi",
-      "t": "FBI",
-      "appName": "Paramount+",
-      "color": "0x0064FFFF",
-      "channelId": "31440",
-      "contentId": "",
-      "mediaType": "series",
-      "note": "Next episode Jan 25, 2027",
-      "genre": "Crime, Action/Adventure",
-      "status": "wait",
-      "statusText": "Jan 25, 2027",
-      "score": "79",
-      "noteT": "Next episode {2027-01-25}",
-      "eps": [
-       [
-        9010,
-        "2026-12-14"
-       ]
-      ],
-      "statusT": "{2027-01-25}",
-      "poster": "https://image.tmdb.org/t/p/w342/ok7rk8ras6W2mLC4T3lSNFoOADD.jpg",
-      "backdrop": "https://image.tmdb.org/t/p/w1280/cMCOc06ByYiWH8AlYmVhZbqB20T.jpg",
-      "blurb": "The New York office of the FBI brings to bear all their talents, intellect and technical expertise on major cases in order to keep their city and…",
-      "rank": "",
-      "liked": false,
-      "watching": false,
-      "coming": true,
-      "whenKey": 20270025,
       "whenGroup": "January 2027"
      }
     ]
@@ -3149,20 +3157,20 @@
       "channelId": "31440",
       "contentId": "",
       "mediaType": "series",
-      "note": "S4E5 out Dec 20; next Dec 27",
+      "note": "S4E6 out Dec 25; next Jan 1, 2027",
       "genre": "Thriller",
       "status": "now",
       "statusText": "New episodes",
       "score": "87",
-      "noteT": "S4E5 out {2026-12-20}; new episode {2026-12-27}",
+      "noteT": "S4E6 out {2026-12-25}; new episode {2027-01-01}",
       "eps": [
        [
-        4005,
-        "2026-12-20"
+        4006,
+        "2026-12-25"
        ],
        [
-        4006,
-        "2026-12-27"
+        4007,
+        "2027-01-01"
        ]
       ],
       "statusT": "",
@@ -3332,6 +3340,41 @@
       "poster": "https://image.tmdb.org/t/p/w342/mqwUwexSSiBGC9qGgu38tKczFn.jpg",
       "backdrop": "https://image.tmdb.org/t/p/w1280/otaBZzLIqrKdXcovbAvVONJCnb4.jpg",
       "blurb": "An edge-of-your-seat view into the lives of everyday heroes committed to one of America's noblest professions.",
+      "rank": "",
+      "liked": false,
+      "watching": false,
+      "coming": false,
+      "whenKey": 99999999,
+      "whenGroup": ""
+     },
+     {
+      "id": "paramount:cia",
+      "t": "CIA",
+      "appName": "Paramount+",
+      "color": "0x0064FFFF",
+      "channelId": "31440",
+      "contentId": "",
+      "mediaType": "series",
+      "note": "New eps weekly; S2E11 out Jan 25, 2027",
+      "genre": "Crime, Drama",
+      "status": "now",
+      "statusText": "New episodes",
+      "score": "83",
+      "noteT": "New eps weekly; S2E11 out {2027-01-25}",
+      "eps": [
+       [
+        2010,
+        "2026-12-14"
+       ],
+       [
+        2011,
+        "2027-01-25"
+       ]
+      ],
+      "statusT": "",
+      "poster": "https://image.tmdb.org/t/p/w342/fEXauqIabKrMPQ2lVTHKdrkrR4Z.jpg",
+      "backdrop": "https://image.tmdb.org/t/p/w1280/faxI8ewOUkQRy4z4vwP6kci8Ilk.jpg",
+      "blurb": "When by-the-book FBI Special Agent Bill Goodman is loaned out to a clandestine CIA/FBI task force, he finds himself teamed up with secretive and…",
       "rank": "",
       "liked": false,
       "watching": false,
@@ -3584,12 +3627,12 @@
       "channelId": "31440",
       "contentId": "",
       "mediaType": "series",
-      "note": "S5E8 out Dec 18; next Jan 8, 2027",
+      "note": "New eps weekly; S5E9 out Jan 8, 2027",
       "genre": "Drama, Crime",
       "status": "now",
       "statusText": "New episodes",
       "score": "80",
-      "noteT": "S5E8 out {2026-12-18}; new episode {2027-01-08}",
+      "noteT": "New eps weekly; S5E9 out {2027-01-08}",
       "eps": [
        [
         5008,
@@ -3746,6 +3789,41 @@
       "coming": true,
       "whenKey": 20270012,
       "whenGroup": "January 2027"
+     },
+     {
+      "id": "paramount:fbi",
+      "t": "FBI",
+      "appName": "Paramount+",
+      "color": "0x0064FFFF",
+      "channelId": "31440",
+      "contentId": "",
+      "mediaType": "series",
+      "note": "New eps weekly; S9E11 out Jan 25, 2027",
+      "genre": "Crime, Action/Adventure",
+      "status": "now",
+      "statusText": "New episodes",
+      "score": "79",
+      "noteT": "New eps weekly; S9E11 out {2027-01-25}",
+      "eps": [
+       [
+        9010,
+        "2026-12-14"
+       ],
+       [
+        9011,
+        "2027-01-25"
+       ]
+      ],
+      "statusT": "",
+      "poster": "https://image.tmdb.org/t/p/w342/ok7rk8ras6W2mLC4T3lSNFoOADD.jpg",
+      "backdrop": "https://image.tmdb.org/t/p/w1280/cMCOc06ByYiWH8AlYmVhZbqB20T.jpg",
+      "blurb": "The New York office of the FBI brings to bear all their talents, intellect and technical expertise on major cases in order to keep their city and…",
+      "rank": "",
+      "liked": false,
+      "watching": false,
+      "coming": false,
+      "whenKey": 99999999,
+      "whenGroup": ""
      },
      {
       "id": "paramount:mayor-of-kingstown",
@@ -4046,20 +4124,20 @@
       "channelId": "13",
       "contentId": "B08CCDBW9L",
       "mediaType": "series",
-      "note": "S3E4 out Dec 18; next Dec 25",
+      "note": "S3E5 out Dec 25; next Jan 1, 2027",
       "genre": "Drama, Crime",
       "status": "now",
       "statusText": "New episodes",
       "score": "76",
-      "noteT": "S3E4 out {2026-12-18}; new episode {2026-12-25}",
+      "noteT": "S3E5 out {2026-12-25}; new episode {2027-01-01}",
       "eps": [
-       [
-        3004,
-        "2026-12-18"
-       ],
        [
         3005,
         "2026-12-25"
+       ],
+       [
+        3006,
+        "2027-01-01"
        ]
       ],
       "statusT": "",
@@ -4178,20 +4256,20 @@
       "channelId": "61322",
       "contentId": "2d954a71-4093-4b2c-acd6-3efc0fcee259",
       "mediaType": "series",
-      "note": "S3E3 out Dec 18; next Dec 25",
+      "note": "S3E4 out Dec 25; next Jan 1, 2027",
       "genre": "Comedy",
       "status": "now",
       "statusText": "New episodes",
       "score": "",
-      "noteT": "S3E3 out {2026-12-18}; new episode {2026-12-25}",
+      "noteT": "S3E4 out {2026-12-25}; new episode {2027-01-01}",
       "eps": [
-       [
-        3003,
-        "2026-12-18"
-       ],
        [
         3004,
         "2026-12-25"
+       ],
+       [
+        3005,
+        "2027-01-01"
        ]
       ],
       "statusT": "",
@@ -4442,12 +4520,12 @@
       "channelId": "2285",
       "contentId": "1c95aa89-ab5f-441c-a9f2-1662e37642f5",
       "mediaType": "series",
-      "note": "S4E11 out Dec 18; next Jan 1, 2027",
+      "note": "New eps weekly; S4E12 out Jan 1, 2027",
       "genre": "Documentary",
       "status": "now",
       "statusText": "New episodes",
       "score": "",
-      "noteT": "S4E11 out {2026-12-18}; new episode {2027-01-01}",
+      "noteT": "New eps weekly; S4E12 out {2027-01-01}",
       "eps": [
        [
         4011,
@@ -4527,7 +4605,7 @@
       "statusT": "",
       "poster": "https://image.tmdb.org/t/p/w342/gRf2g2iR8j2uMlClrNTaiHbrZ6c.jpg",
       "backdrop": "https://image.tmdb.org/t/p/w1280/fRi1Qf51rtFzrYM3gvl9ihGjT5Q.jpg",
-      "blurb": "Martin Best is a brilliant surgeon who abruptly leaves his illustrious career in Boston to become the general practitioner in a quaint East Coast…",
+      "blurb": "A brilliant but brusque Boston surgeon becomes the doctor in a small East Coast town.",
       "rank": "",
       "liked": false,
       "watching": false,
@@ -4624,7 +4702,7 @@
       "statusT": "",
       "poster": "https://image.tmdb.org/t/p/w342/ifmi1Rr9v2qckSsxhNiQIVLE51p.jpg",
       "backdrop": "https://image.tmdb.org/t/p/w1280/wLL8oRsz9XGFQpnCpgi8S0Pj6sO.jpg",
-      "blurb": "Special Agent Sam Hanna returns to his hometown of New York City to the NCIS field office and partners with a roguish agent, Nick Schaeffer, to…",
+      "blurb": "Sam Hanna returns home to the New York field office and teams with a roguish new partner.",
       "rank": "",
       "liked": false,
       "watching": false,
@@ -4633,33 +4711,33 @@
       "whenGroup": ""
      },
      {
-      "id": "peacock:happy-s-place",
-      "t": "Happy's Place",
-      "appName": "Peacock",
-      "color": "0xF5B700FF",
-      "channelId": "593099",
+      "id": "paramount:eternally-yours",
+      "t": "Eternally Yours",
+      "appName": "Paramount+",
+      "color": "0x0064FFFF",
+      "channelId": "31440",
       "contentId": "",
       "mediaType": "series",
-      "note": "New eps weekly; S3E7 out Jan 15, 2027",
-      "genre": "Comedy",
+      "note": "New eps weekly; S1E10 out Jan 25, 2027",
+      "genre": "Comedy, Sci-Fi/Fantasy",
       "status": "now",
       "statusText": "New episodes",
       "score": "",
-      "noteT": "New eps weekly; S3E7 out {2027-01-15}",
+      "noteT": "New eps weekly; S1E10 out {2027-01-25}",
       "eps": [
        [
-        3006,
-        "2026-12-04"
+        1009,
+        "2026-12-10"
        ],
        [
-        3007,
-        "2027-01-15"
+        1010,
+        "2027-01-25"
        ]
       ],
       "statusT": "",
-      "poster": "https://image.tmdb.org/t/p/w342/3dehoKPCwLwKTWATfzGqoJ2Psdl.jpg",
-      "backdrop": "https://image.tmdb.org/t/p/w1280/lQ9Yun6lMNNcQWFM0r2iKReKQeO.jpg",
-      "blurb": "Bobbie inherits her father's restaurant and is less than thrilled to discover that she has a new business partner in the half-sister she never…",
+      "poster": "https://image.tmdb.org/t/p/w342/gMKJJtwOnTkhkbdQabyo7OKTosb.jpg",
+      "backdrop": "https://image.tmdb.org/t/p/w1280/gwCBpVEwXl21rTPr61MSG5L6nlX.jpg",
+      "blurb": "A charming vampire couple tries to keep a 500-year marriage alive.",
       "rank": "",
       "liked": false,
       "watching": false,
@@ -4695,41 +4773,6 @@
       "poster": "https://image.tmdb.org/t/p/w342/tqWQdIdzDj9gBgVg5Sd50mpcx65.jpg",
       "backdrop": "https://image.tmdb.org/t/p/w1280/a3wwjBj06LtkUuWsiLU1W8VIIIY.jpg",
       "blurb": "A disgraced former football player is on a mission to rehabilitate his image.",
-      "rank": "",
-      "liked": false,
-      "watching": false,
-      "coming": false,
-      "whenKey": 99999999,
-      "whenGroup": ""
-     },
-     {
-      "id": "peacock:newlyweds",
-      "t": "Newlyweds",
-      "appName": "Peacock",
-      "color": "0xF5B700FF",
-      "channelId": "593099",
-      "contentId": "",
-      "mediaType": "series",
-      "note": "New eps weekly; S1E7 out Jan 15, 2027",
-      "genre": "Comedy",
-      "status": "now",
-      "statusText": "New episodes",
-      "score": "",
-      "noteT": "New eps weekly; S1E7 out {2027-01-15}",
-      "eps": [
-       [
-        1006,
-        "2026-12-04"
-       ],
-       [
-        1007,
-        "2027-01-15"
-       ]
-      ],
-      "statusT": "",
-      "poster": "https://image.tmdb.org/t/p/w342/9ZAPU2IRSdI9xdVb42z2F1momJc.jpg",
-      "backdrop": "https://image.tmdb.org/t/p/w1280/n0RJ41WxoROYkKOdJP0NU1hEktJ.jpg",
-      "blurb": "A mature romance about a free-spirited woman and a reserved professor who marry quickly after a brief, passionate courtship.",
       "rank": "",
       "liked": false,
       "watching": false,
@@ -5645,37 +5688,6 @@
       "whenGroup": "No date yet"
      },
      {
-      "id": "paramount:cia",
-      "t": "CIA",
-      "appName": "Paramount+",
-      "color": "0x0064FFFF",
-      "channelId": "31440",
-      "contentId": "",
-      "mediaType": "series",
-      "note": "Next episode Jan 25, 2027",
-      "genre": "Crime, Drama",
-      "status": "wait",
-      "statusText": "Jan 25, 2027",
-      "score": "83",
-      "noteT": "Next episode {2027-01-25}",
-      "eps": [
-       [
-        2010,
-        "2026-12-14"
-       ]
-      ],
-      "statusT": "{2027-01-25}",
-      "poster": "https://image.tmdb.org/t/p/w342/fEXauqIabKrMPQ2lVTHKdrkrR4Z.jpg",
-      "backdrop": "https://image.tmdb.org/t/p/w1280/faxI8ewOUkQRy4z4vwP6kci8Ilk.jpg",
-      "blurb": "When by-the-book FBI Special Agent Bill Goodman is loaned out to a clandestine CIA/FBI task force, he finds himself teamed up with secretive and…",
-      "rank": "",
-      "liked": false,
-      "watching": false,
-      "coming": true,
-      "whenKey": 20270025,
-      "whenGroup": "January 2027"
-     },
-     {
       "id": "prime:mr-mrs-smith",
       "t": "Mr. & Mrs. Smith",
       "appName": "Prime Video",
@@ -5944,37 +5956,6 @@
       "coming": false,
       "whenKey": 99999999,
       "whenGroup": "No date yet"
-     },
-     {
-      "id": "paramount:fbi",
-      "t": "FBI",
-      "appName": "Paramount+",
-      "color": "0x0064FFFF",
-      "channelId": "31440",
-      "contentId": "",
-      "mediaType": "series",
-      "note": "Next episode Jan 25, 2027",
-      "genre": "Crime, Action/Adventure",
-      "status": "wait",
-      "statusText": "Jan 25, 2027",
-      "score": "79",
-      "noteT": "Next episode {2027-01-25}",
-      "eps": [
-       [
-        9010,
-        "2026-12-14"
-       ]
-      ],
-      "statusT": "{2027-01-25}",
-      "poster": "https://image.tmdb.org/t/p/w342/ok7rk8ras6W2mLC4T3lSNFoOADD.jpg",
-      "backdrop": "https://image.tmdb.org/t/p/w1280/cMCOc06ByYiWH8AlYmVhZbqB20T.jpg",
-      "blurb": "The New York office of the FBI brings to bear all their talents, intellect and technical expertise on major cases in order to keep their city and…",
-      "rank": "",
-      "liked": false,
-      "watching": false,
-      "coming": true,
-      "whenKey": 20270025,
-      "whenGroup": "January 2027"
      },
      {
       "id": "hulu:scrubs",
@@ -6519,16 +6500,16 @@
       "channelId": "551012",
       "contentId": "https%3A%2F%2Ftv.apple.com%2Fus%2Fshow%2Fnocturne%2Fumc.cmc.4cfsq1juke72zutv5xp0pw3rj",
       "mediaType": "series",
-      "note": "S1E10 out Dec 24; season finale; renewed for S2",
+      "note": "S1E10 out Dec 22; season finale; renewed for S2",
       "genre": "Crime thriller",
       "status": "now",
       "statusText": "New episodes",
       "score": "80",
-      "noteT": "S1E10 out {2026-12-24}; season finale; renewed for S2",
+      "noteT": "S1E10 out {2026-12-22}; season finale; renewed for S2",
       "eps": [
        [
         1010,
-        "2026-12-24"
+        "2026-12-22"
        ]
       ],
       "statusT": "",
@@ -7350,20 +7331,20 @@
       "channelId": "61322",
       "contentId": "2d954a71-4093-4b2c-acd6-3efc0fcee259",
       "mediaType": "series",
-      "note": "S3E3 out Dec 18; next Dec 25",
+      "note": "S3E4 out Dec 25; next Jan 1, 2027",
       "genre": "Comedy",
       "status": "now",
       "statusText": "New episodes",
       "score": "",
-      "noteT": "S3E3 out {2026-12-18}; new episode {2026-12-25}",
+      "noteT": "S3E4 out {2026-12-25}; new episode {2027-01-01}",
       "eps": [
-       [
-        3003,
-        "2026-12-18"
-       ],
        [
         3004,
         "2026-12-25"
+       ],
+       [
+        3005,
+        "2027-01-01"
        ]
       ],
       "statusT": "",
@@ -8379,12 +8360,12 @@
       "channelId": "2285",
       "contentId": "1c95aa89-ab5f-441c-a9f2-1662e37642f5",
       "mediaType": "series",
-      "note": "S4E11 out Dec 18; next Jan 1, 2027",
+      "note": "New eps weekly; S4E12 out Jan 1, 2027",
       "genre": "Documentary",
       "status": "now",
       "statusText": "New episodes",
       "score": "",
-      "noteT": "S4E11 out {2026-12-18}; new episode {2027-01-01}",
+      "noteT": "New eps weekly; S4E12 out {2027-01-01}",
       "eps": [
        [
         4011,
@@ -9045,7 +9026,7 @@
       "statusT": "",
       "poster": "https://image.tmdb.org/t/p/w342/gRf2g2iR8j2uMlClrNTaiHbrZ6c.jpg",
       "backdrop": "https://image.tmdb.org/t/p/w1280/fRi1Qf51rtFzrYM3gvl9ihGjT5Q.jpg",
-      "blurb": "Martin Best is a brilliant surgeon who abruptly leaves his illustrious career in Boston to become the general practitioner in a quaint East Coast…",
+      "blurb": "A brilliant but brusque Boston surgeon becomes the doctor in a small East Coast town.",
       "rank": "",
       "liked": false,
       "watching": false,
@@ -9453,6 +9434,41 @@
       "whenGroup": ""
      },
      {
+      "id": "paramount:cupertino",
+      "t": "Cupertino",
+      "appName": "Paramount+",
+      "color": "0x0064FFFF",
+      "channelId": "31440",
+      "contentId": "",
+      "mediaType": "series",
+      "note": "S1E10 out Jan 17, 2027",
+      "genre": "Legal drama",
+      "status": "soon",
+      "statusText": "Jan 17, 2027",
+      "score": "88",
+      "noteT": "S1E10 out {2027-01-17}",
+      "eps": [
+       [
+        1009,
+        "2026-12-03"
+       ],
+       [
+        1010,
+        "2027-01-17"
+       ]
+      ],
+      "statusT": "{2027-01-17}",
+      "poster": "https://image.tmdb.org/t/p/w342/70AhJpOqU2oKyQF2paJA764CSje.jpg",
+      "backdrop": "https://image.tmdb.org/t/p/w1280/f9BMWxAWzFqXtqayrAyNbDFg9cK.jpg",
+      "blurb": "A scrappy lawyer takes on a Silicon Valley tech giant, from the creators of The Good Wife.",
+      "rank": "3",
+      "liked": false,
+      "watching": true,
+      "coming": true,
+      "whenKey": 20270017,
+      "whenGroup": "January 2027"
+     },
+     {
       "id": "paramount:yellowjackets",
       "t": "Yellowjackets",
       "appName": "Paramount+",
@@ -9460,27 +9476,27 @@
       "channelId": "31440",
       "contentId": "",
       "mediaType": "series",
-      "note": "S4E5 out Dec 20; next Dec 27",
+      "note": "S4E6 out Dec 25; next Jan 1, 2027",
       "genre": "Thriller",
       "status": "now",
       "statusText": "New episodes",
       "score": "87",
-      "noteT": "S4E5 out {2026-12-20}; new episode {2026-12-27}",
+      "noteT": "S4E6 out {2026-12-25}; new episode {2027-01-01}",
       "eps": [
        [
-        4005,
-        "2026-12-20"
+        4006,
+        "2026-12-25"
        ],
        [
-        4006,
-        "2026-12-27"
+        4007,
+        "2027-01-01"
        ]
       ],
       "statusT": "",
       "poster": "https://image.tmdb.org/t/p/w342/xRnGrn7Z7SC0KIBodocoU1QgDZF.jpg",
       "backdrop": "https://image.tmdb.org/t/p/w1280/ibFWJDWS8cTO6s2vZVd2uKDm8p.jpg",
       "blurb": "A girls' soccer team, a plane crash, and what came after.",
-      "rank": "3",
+      "rank": "4",
       "liked": false,
       "watching": false,
       "coming": false,
@@ -9495,27 +9511,27 @@
       "channelId": "31440",
       "contentId": "",
       "mediaType": "series",
-      "note": "S2E8 out Dec 20; next Dec 27",
+      "note": "S2E9 out Dec 25; next Jan 1, 2027 (season finale)",
       "genre": "Crime",
       "status": "now",
       "statusText": "New episodes",
       "score": "87",
-      "noteT": "S2E8 out {2026-12-18}; new episode {2026-12-25}",
+      "noteT": "S2E9 out {2026-12-25}; new episode {2027-01-01} (season finale)",
       "eps": [
-       [
-        2008,
-        "2026-12-18"
-       ],
        [
         2009,
         "2026-12-25"
+       ],
+       [
+        2010,
+        "2027-01-01"
        ]
       ],
       "statusT": "",
       "poster": "https://image.tmdb.org/t/p/w342/o2Oyi3boT100bY5kCP4MBiTeetO.jpg",
       "backdrop": "https://image.tmdb.org/t/p/w1280/vcpj6rRDS93ImHCLPY8bwBuFGjR.jpg",
       "blurb": "Dexter Morgan, alive and hunting in New York.",
-      "rank": "4",
+      "rank": "5",
       "liked": false,
       "watching": true,
       "coming": false,
@@ -9541,7 +9557,7 @@
       "poster": "https://image.tmdb.org/t/p/w342/k7n2EVge7G77eMr3brztRGG1fFU.jpg",
       "backdrop": "https://image.tmdb.org/t/p/w1280/3UviYOlhn8EgXMBuiT6MnUuo1w9.jpg",
       "blurb": "Still the sharpest satire on TV.",
-      "rank": "5",
+      "rank": "6",
       "liked": false,
       "watching": false,
       "coming": false,
@@ -9572,7 +9588,7 @@
       "poster": "https://image.tmdb.org/t/p/w342/99ld1qIW343tT9RTjmlQ5CJubsa.jpg",
       "backdrop": "https://image.tmdb.org/t/p/w1280/8cRV6nGfJGbqcqUwh1ZpTigqCzU.jpg",
       "blurb": "Marilyn \"Madam\" DeVille is at the top of her game in the Atlanta nightclub industry, and she won't let anyone or anything stand her in way as she…",
-      "rank": "6",
+      "rank": "7",
       "liked": false,
       "watching": false,
       "coming": false,
@@ -9587,28 +9603,32 @@
       "channelId": "31440",
       "contentId": "",
       "mediaType": "series",
-      "note": "Next episode Jan 25, 2027",
+      "note": "New eps weekly; S2E11 out Jan 25, 2027",
       "genre": "Crime, Drama",
-      "status": "wait",
-      "statusText": "Jan 25, 2027",
+      "status": "now",
+      "statusText": "New episodes",
       "score": "83",
-      "noteT": "Next episode {2027-01-25}",
+      "noteT": "New eps weekly; S2E11 out {2027-01-25}",
       "eps": [
        [
         2010,
         "2026-12-14"
+       ],
+       [
+        2011,
+        "2027-01-25"
        ]
       ],
-      "statusT": "{2027-01-25}",
+      "statusT": "",
       "poster": "https://image.tmdb.org/t/p/w342/fEXauqIabKrMPQ2lVTHKdrkrR4Z.jpg",
       "backdrop": "https://image.tmdb.org/t/p/w1280/faxI8ewOUkQRy4z4vwP6kci8Ilk.jpg",
       "blurb": "When by-the-book FBI Special Agent Bill Goodman is loaned out to a clandestine CIA/FBI task force, he finds himself teamed up with secretive and…",
-      "rank": "7",
+      "rank": "8",
       "liked": false,
       "watching": false,
-      "coming": true,
-      "whenKey": 20270025,
-      "whenGroup": "January 2027"
+      "coming": false,
+      "whenKey": 99999999,
+      "whenGroup": ""
      },
      {
       "id": "paramount:lioness",
@@ -9629,7 +9649,7 @@
       "poster": "https://image.tmdb.org/t/p/w342/rzpHPSEgPTpRs8EHbygwsOw7jC0.jpg",
       "backdrop": "https://image.tmdb.org/t/p/w1280/mU7l9UaEItxHbg2YBNs0sHjoFVY.jpg",
       "blurb": "A Marine goes undercover inside a terror family.",
-      "rank": "8",
+      "rank": "9",
       "liked": false,
       "watching": true,
       "coming": false,
@@ -9655,7 +9675,7 @@
       "poster": "https://image.tmdb.org/t/p/w342/5Xc7WpWsgflfgEMoBlf9TmWhfbH.jpg",
       "backdrop": "https://image.tmdb.org/t/p/w1280/h0OC7ouop8YLwbAVfS3UUE2Lw4T.jpg",
       "blurb": "A fixer keeps a London crime family together.",
-      "rank": "9",
+      "rank": "10",
       "liked": false,
       "watching": true,
       "coming": false,
@@ -9690,7 +9710,7 @@
       "poster": "https://image.tmdb.org/t/p/w342/okiqzoGfBiBSsz1nqGDlwUGGWUT.jpg",
       "backdrop": "https://image.tmdb.org/t/p/w1280/yL1vGzRTkpbWCwnC30ujUFxH8eo.jpg",
       "blurb": "Samantha and Jay throw caution to the wind when they convert their recently inherited country estate into a bed-and-breakfast.",
-      "rank": "10",
+      "rank": "11",
       "liked": false,
       "watching": false,
       "coming": false,
@@ -9716,7 +9736,7 @@
       "poster": "https://image.tmdb.org/t/p/w342/hYthRgS1nvQkGILn9YmqsF8kSk6.jpg",
       "backdrop": "https://image.tmdb.org/t/p/w1280/mh2UczqEXJJVgqohbyZbHTuxwhL.jpg",
       "blurb": "Billy Bob Thornton runs crisis control in the Texas oil fields.",
-      "rank": "11",
+      "rank": "12",
       "liked": false,
       "watching": true,
       "coming": true,
@@ -9747,7 +9767,7 @@
       "poster": "https://image.tmdb.org/t/p/w342/y13WOeZ2rz2Ezpws0RJ0I8sQpG4.jpg",
       "backdrop": "https://image.tmdb.org/t/p/w1280/v1d3baYqMfyQKxBHXu5Pmu6vTZ3.jpg",
       "blurb": "Stallone's mafia capo builds an empire in Oklahoma.",
-      "rank": "12",
+      "rank": "13",
       "liked": false,
       "watching": true,
       "coming": false,
@@ -9773,7 +9793,7 @@
       "poster": "https://image.tmdb.org/t/p/w342/zoLZbm5gtTQurjMxp5VOdHIpMmz.jpg",
       "backdrop": "https://image.tmdb.org/t/p/w1280/o9gr7EoGPDU1IIv8Buzm2neklUM.jpg",
       "blurb": "A CIA officer called home from deep cover.",
-      "rank": "13",
+      "rank": "14",
       "liked": false,
       "watching": false,
       "coming": false,
@@ -9788,12 +9808,12 @@
       "channelId": "31440",
       "contentId": "",
       "mediaType": "series",
-      "note": "S5E8 out Dec 18; next Jan 8, 2027",
+      "note": "New eps weekly; S5E9 out Jan 8, 2027",
       "genre": "Drama, Crime",
       "status": "now",
       "statusText": "New episodes",
       "score": "80",
-      "noteT": "S5E8 out {2026-12-18}; new episode {2027-01-08}",
+      "noteT": "New eps weekly; S5E9 out {2027-01-08}",
       "eps": [
        [
         5008,
@@ -9808,7 +9828,7 @@
       "poster": "https://image.tmdb.org/t/p/w342/6XnA02VRG4dhBpTZWGZuXQdYGDW.jpg",
       "backdrop": "https://image.tmdb.org/t/p/w1280/r6jUY6q3ObYOeFFWxM7jemS7IWE.jpg",
       "blurb": "A young convict joins a wildfire crew in his Northern California hometown for a shot at early release.",
-      "rank": "14",
+      "rank": "15",
       "liked": false,
       "watching": false,
       "coming": false,
@@ -9843,7 +9863,7 @@
       "poster": "https://image.tmdb.org/t/p/w342/3z2mYFxUkzanb2eeIcVyfJq0G3q.jpg",
       "backdrop": "https://image.tmdb.org/t/p/w1280/h927CLfeAjiy0MNKRxWZgEq7bHR.jpg",
       "blurb": "Georgie and Mandy raise their young family in Texas while navigating the challenges of adulthood, parenting, and marriage.",
-      "rank": "15",
+      "rank": "16",
       "liked": false,
       "watching": false,
       "coming": false,
@@ -9878,7 +9898,7 @@
       "poster": "https://image.tmdb.org/t/p/w342/zV1MRb6eqx6Uj3NSXquZFfz75pa.jpg",
       "backdrop": "https://image.tmdb.org/t/p/w1280/yGJGwt7DdIWTUXuahLfhcH1gi7G.jpg",
       "blurb": "With the Yellowstone Ranch behind him, Kayce Dutton joins an elite unit of U.S.",
-      "rank": "16",
+      "rank": "17",
       "liked": false,
       "watching": false,
       "coming": false,
@@ -9909,7 +9929,7 @@
       "poster": "https://image.tmdb.org/t/p/w342/75am8jsmRHHcpIPkm4RyrMn851A.jpg",
       "backdrop": "https://image.tmdb.org/t/p/w1280/j9K1F7lWLHk0BsdDYRgP9V68HUm.jpg",
       "blurb": "Two teenage heavy-metal music fans occasionally do idiotic things because they're bored.",
-      "rank": "17",
+      "rank": "18",
       "liked": false,
       "watching": false,
       "coming": false,
@@ -9924,28 +9944,32 @@
       "channelId": "31440",
       "contentId": "",
       "mediaType": "series",
-      "note": "Next episode Jan 25, 2027",
+      "note": "New eps weekly; S9E11 out Jan 25, 2027",
       "genre": "Crime, Action/Adventure",
-      "status": "wait",
-      "statusText": "Jan 25, 2027",
+      "status": "now",
+      "statusText": "New episodes",
       "score": "79",
-      "noteT": "Next episode {2027-01-25}",
+      "noteT": "New eps weekly; S9E11 out {2027-01-25}",
       "eps": [
        [
         9010,
         "2026-12-14"
+       ],
+       [
+        9011,
+        "2027-01-25"
        ]
       ],
-      "statusT": "{2027-01-25}",
+      "statusT": "",
       "poster": "https://image.tmdb.org/t/p/w342/ok7rk8ras6W2mLC4T3lSNFoOADD.jpg",
       "backdrop": "https://image.tmdb.org/t/p/w1280/cMCOc06ByYiWH8AlYmVhZbqB20T.jpg",
       "blurb": "The New York office of the FBI brings to bear all their talents, intellect and technical expertise on major cases in order to keep their city and…",
-      "rank": "18",
+      "rank": "19",
       "liked": false,
       "watching": false,
-      "coming": true,
-      "whenKey": 20270025,
-      "whenGroup": "January 2027"
+      "coming": false,
+      "whenKey": 99999999,
+      "whenGroup": ""
      },
      {
       "id": "paramount:mayor-of-kingstown",
@@ -9971,7 +9995,7 @@
       "poster": "https://image.tmdb.org/t/p/w342/6rWIip9MZELAA0SKii5WqsBDCYW.jpg",
       "backdrop": "https://image.tmdb.org/t/p/w1280/39bifj2FNytJ2m1cqOBcWMTKgmV.jpg",
       "blurb": "In a small Michigan town where the business of incarceration is the only thriving industry, the McClusky family are the power brokers between the…",
-      "rank": "19",
+      "rank": "20",
       "liked": false,
       "watching": false,
       "coming": true,
@@ -10006,7 +10030,7 @@
       "poster": "https://image.tmdb.org/t/p/w342/y4fGncqELtnvRQuwSpuH8LncZqU.jpg",
       "backdrop": "https://image.tmdb.org/t/p/w1280/rHKRZCBpDFSNc45kzyf665LJYp3.jpg",
       "blurb": "From murder and espionage to terrorism and stolen submarines, a team of special agents investigates any crime that has any connection to Navy and…",
-      "rank": "20",
+      "rank": "21",
       "liked": false,
       "watching": false,
       "coming": false,
@@ -10041,7 +10065,7 @@
       "poster": "https://image.tmdb.org/t/p/w342/otula4h1ITZ0eV84eg7Lb8u614C.jpg",
       "backdrop": "https://image.tmdb.org/t/p/w1280/5C5cMYUlmX6BU5YxBqhp7ZpSd3Q.jpg",
       "blurb": "Lone-wolf survivalist Colter Shaw roams the country as a “reward seeker,” using his expert tracking skills to help private citizens and law…",
-      "rank": "21",
+      "rank": "22",
       "liked": false,
       "watching": false,
       "coming": false,
@@ -10076,44 +10100,9 @@
       "poster": "https://image.tmdb.org/t/p/w342/rntvbFEFReEHTkFwbSHhsLwilpO.jpg",
       "backdrop": "https://image.tmdb.org/t/p/w1280/mxq7PO5QCIqBEeU09xfthxx7wGY.jpg",
       "blurb": "In 1991, years prior to the events of NCIS, Leroy Jethro Gibbs starts his career as a newly minted special agent at the fledgling NCIS Camp…",
-      "rank": "22",
+      "rank": "23",
       "liked": false,
       "watching": false,
-      "coming": false,
-      "whenKey": 99999999,
-      "whenGroup": ""
-     },
-     {
-      "id": "paramount:frisco-king",
-      "t": "Frisco King",
-      "appName": "Paramount+",
-      "color": "0x0064FFFF",
-      "channelId": "31440",
-      "contentId": "",
-      "mediaType": "series",
-      "note": "S1E2 out Dec 18; next Dec 25",
-      "genre": "Crime drama",
-      "status": "now",
-      "statusText": "New episodes",
-      "score": "",
-      "noteT": "S1E2 out {2026-12-18}; new episode {2026-12-25}",
-      "eps": [
-       [
-        1002,
-        "2026-12-18"
-       ],
-       [
-        1003,
-        "2026-12-25"
-       ]
-      ],
-      "statusT": "",
-      "poster": "https://image.tmdb.org/t/p/w342/9wNdTWthGpTZZaOBKlO07pK77pU.jpg",
-      "backdrop": "https://image.tmdb.org/t/p/w1280/4rBugdmBu7ZgrWnh5Gp5qgwvdQ.jpg",
-      "blurb": "Samuel L. Jackson's Tulsa King fixer sets up shop in Texas.",
-      "rank": "",
-      "liked": false,
-      "watching": true,
       "coming": false,
       "whenKey": 99999999,
       "whenGroup": ""
@@ -10150,41 +10139,6 @@
       "whenGroup": ""
      },
      {
-      "id": "paramount:cupertino",
-      "t": "Cupertino",
-      "appName": "Paramount+",
-      "color": "0x0064FFFF",
-      "channelId": "31440",
-      "contentId": "",
-      "mediaType": "series",
-      "note": "S1E10 out Jan 17, 2027",
-      "genre": "Legal drama",
-      "status": "soon",
-      "statusText": "Jan 17, 2027",
-      "score": "",
-      "noteT": "S1E10 out {2027-01-17}",
-      "eps": [
-       [
-        1009,
-        "2026-12-03"
-       ],
-       [
-        1010,
-        "2027-01-17"
-       ]
-      ],
-      "statusT": "{2027-01-17}",
-      "poster": "https://image.tmdb.org/t/p/w342/70AhJpOqU2oKyQF2paJA764CSje.jpg",
-      "backdrop": "https://image.tmdb.org/t/p/w1280/f9BMWxAWzFqXtqayrAyNbDFg9cK.jpg",
-      "blurb": "A scrappy lawyer takes on a Silicon Valley tech giant, from the creators of The Good Wife.",
-      "rank": "",
-      "liked": false,
-      "watching": true,
-      "coming": true,
-      "whenKey": 20270017,
-      "whenGroup": "January 2027"
-     },
-     {
       "id": "paramount:ncis-new-york",
       "t": "NCIS: New York",
       "appName": "Paramount+",
@@ -10211,7 +10165,7 @@
       "statusT": "",
       "poster": "https://image.tmdb.org/t/p/w342/ifmi1Rr9v2qckSsxhNiQIVLE51p.jpg",
       "backdrop": "https://image.tmdb.org/t/p/w1280/wLL8oRsz9XGFQpnCpgi8S0Pj6sO.jpg",
-      "blurb": "Special Agent Sam Hanna returns to his hometown of New York City to the NCIS field office and partners with a roguish agent, Nick Schaeffer, to…",
+      "blurb": "Sam Hanna returns home to the New York field office and teams with a roguish new partner.",
       "rank": "",
       "liked": false,
       "watching": false,
@@ -10227,28 +10181,32 @@
       "channelId": "31440",
       "contentId": "",
       "mediaType": "series",
-      "note": "Next episode Jan 25, 2027",
+      "note": "New eps weekly; S1E10 out Jan 25, 2027",
       "genre": "Comedy, Sci-Fi/Fantasy",
-      "status": "wait",
-      "statusText": "Jan 25, 2027",
+      "status": "now",
+      "statusText": "New episodes",
       "score": "",
-      "noteT": "Next episode {2027-01-25}",
+      "noteT": "New eps weekly; S1E10 out {2027-01-25}",
       "eps": [
        [
         1009,
         "2026-12-10"
+       ],
+       [
+        1010,
+        "2027-01-25"
        ]
       ],
-      "statusT": "{2027-01-25}",
+      "statusT": "",
       "poster": "https://image.tmdb.org/t/p/w342/gMKJJtwOnTkhkbdQabyo7OKTosb.jpg",
       "backdrop": "https://image.tmdb.org/t/p/w1280/gwCBpVEwXl21rTPr61MSG5L6nlX.jpg",
-      "blurb": "Charles and Liz are a charming, married 500-year-old vampire couple whose relationship has survived centuries because, as vampires, divorce isn’t…",
+      "blurb": "A charming vampire couple tries to keep a 500-year marriage alive.",
       "rank": "",
       "liked": false,
       "watching": false,
-      "coming": true,
-      "whenKey": 20270025,
-      "whenGroup": "January 2027"
+      "coming": false,
+      "whenKey": 99999999,
+      "whenGroup": ""
      },
      {
       "id": "paramount:the-elite-army-rangers",
@@ -10782,12 +10740,12 @@
       "channelId": "593099",
       "contentId": "",
       "mediaType": "series",
-      "note": "New eps weekly; S3E7 out Jan 15, 2027",
+      "note": "S3E7 out Jan 15, 2027",
       "genre": "Comedy",
-      "status": "now",
-      "statusText": "New episodes",
+      "status": "soon",
+      "statusText": "Jan 15, 2027",
       "score": "",
-      "noteT": "New eps weekly; S3E7 out {2027-01-15}",
+      "noteT": "S3E7 out {2027-01-15}",
       "eps": [
        [
         3006,
@@ -10798,16 +10756,16 @@
         "2027-01-15"
        ]
       ],
-      "statusT": "",
+      "statusT": "{2027-01-15}",
       "poster": "https://image.tmdb.org/t/p/w342/3dehoKPCwLwKTWATfzGqoJ2Psdl.jpg",
       "backdrop": "https://image.tmdb.org/t/p/w1280/lQ9Yun6lMNNcQWFM0r2iKReKQeO.jpg",
-      "blurb": "Bobbie inherits her father's restaurant and is less than thrilled to discover that she has a new business partner in the half-sister she never…",
+      "blurb": "Bobbie inherits her father's restaurant, along with a half-sister she never knew about.",
       "rank": "",
       "liked": false,
       "watching": false,
-      "coming": false,
-      "whenKey": 99999999,
-      "whenGroup": ""
+      "coming": true,
+      "whenKey": 20270015,
+      "whenGroup": "January 2027"
      },
      {
       "id": "peacock:the-fall-and-rise-of-reggie-dinkins",
@@ -10852,12 +10810,12 @@
       "channelId": "593099",
       "contentId": "",
       "mediaType": "series",
-      "note": "New eps weekly; S1E7 out Jan 15, 2027",
+      "note": "S1E7 out Jan 15, 2027",
       "genre": "Comedy",
-      "status": "now",
-      "statusText": "New episodes",
+      "status": "soon",
+      "statusText": "Jan 15, 2027",
       "score": "",
-      "noteT": "New eps weekly; S1E7 out {2027-01-15}",
+      "noteT": "S1E7 out {2027-01-15}",
       "eps": [
        [
         1006,
@@ -10868,16 +10826,16 @@
         "2027-01-15"
        ]
       ],
-      "statusT": "",
+      "statusT": "{2027-01-15}",
       "poster": "https://image.tmdb.org/t/p/w342/9ZAPU2IRSdI9xdVb42z2F1momJc.jpg",
       "backdrop": "https://image.tmdb.org/t/p/w1280/n0RJ41WxoROYkKOdJP0NU1hEktJ.jpg",
       "blurb": "A mature romance about a free-spirited woman and a reserved professor who marry quickly after a brief, passionate courtship.",
       "rank": "",
       "liked": false,
       "watching": false,
-      "coming": false,
-      "whenKey": 99999999,
-      "whenGroup": ""
+      "coming": true,
+      "whenKey": 20270015,
+      "whenGroup": "January 2027"
      },
      {
       "id": "peacock:catfish-murders",
@@ -10974,6 +10932,37 @@
       "watching": false,
       "coming": true,
       "whenKey": 20270016,
+      "whenGroup": "January 2027"
+     },
+     {
+      "id": "peacock:the-rockford-files",
+      "t": "The Rockford Files",
+      "appName": "Peacock",
+      "color": "0xF5B700FF",
+      "channelId": "593099",
+      "contentId": "",
+      "mediaType": "series",
+      "note": "S1 premieres Jan 2, 2027 on NBC; next day on Peacock",
+      "genre": "Crime drama",
+      "status": "soon",
+      "statusText": "Jan 2, 2027",
+      "score": "",
+      "noteT": "S1 premieres {2027-01-02} on NBC; next day on Peacock",
+      "eps": [
+       [
+        1001,
+        "2027-01-02"
+       ]
+      ],
+      "statusT": "{2027-01-02}",
+      "poster": "https://image.tmdb.org/t/p/w342/65aJu6Su1qIqcDc204suFPsrEBQ.jpg",
+      "backdrop": "https://image.tmdb.org/t/p/w1280/mhhVRO0YsYjsrqgOO5kdmqBlwjt.jpg",
+      "blurb": "David Boreanaz plays private eye Jim Rockford in a reboot of the 1970s classic.",
+      "rank": "",
+      "liked": false,
+      "watching": false,
+      "coming": true,
+      "whenKey": 20270002,
       "whenGroup": "January 2027"
      }
     ]
@@ -11410,20 +11399,20 @@
       "channelId": "13",
       "contentId": "B08CCDBW9L",
       "mediaType": "series",
-      "note": "S3E4 out Dec 18; next Dec 25",
+      "note": "S3E5 out Dec 25; next Jan 1, 2027",
       "genre": "Drama, Crime",
       "status": "now",
       "statusText": "New episodes",
       "score": "76",
-      "noteT": "S3E4 out {2026-12-18}; new episode {2026-12-25}",
+      "noteT": "S3E5 out {2026-12-25}; new episode {2027-01-01}",
       "eps": [
-       [
-        3004,
-        "2026-12-18"
-       ],
        [
         3005,
         "2026-12-25"
+       ],
+       [
+        3006,
+        "2027-01-01"
        ]
       ],
       "statusT": "",
