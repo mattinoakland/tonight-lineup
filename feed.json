@@ -1,6 +1,6 @@
 {
- "updated": "Sun 12:21 AM",
- "generatedAt": "2026-12-27T08:22:06.688Z",
+ "updated": "Mon 12:21 AM",
+ "generatedAt": "2026-12-28T08:22:05.505Z",
  "sections": [
   {
    "key": "now",
@@ -201,37 +201,6 @@
      "poster": "https://image.tmdb.org/t/p/w342/6spxkjxCcog8HR3cLsDVROsjz3h.jpg",
      "backdrop": "https://image.tmdb.org/t/p/w1280/4737GKC5SaD0L7hbjxBG1DF7c4R.jpg",
      "blurb": "The books adapted as a series, one season per book.",
-     "rank": "",
-     "liked": false,
-     "watching": true,
-     "coming": false,
-     "whenKey": 99999999,
-     "whenGroup": ""
-    },
-    {
-     "id": "hbomax:the-gilded-age",
-     "t": "The Gilded Age",
-     "appName": "HBO Max",
-     "color": "0x7B2CFFFF",
-     "channelId": "61322",
-     "contentId": "d598abd3-d30a-4f46-83a5-4c70b8048908",
-     "mediaType": "series",
-     "note": "S4E8 out Dec 20; season finale; renewed for S5",
-     "genre": "Drama",
-     "status": "now",
-     "statusText": "New episodes",
-     "score": "77",
-     "noteT": "S4E8 out {2026-12-20}; season finale; renewed for S5",
-     "eps": [
-      [
-       4008,
-       "2026-12-20"
-      ]
-     ],
-     "statusT": "",
-     "poster": "https://image.tmdb.org/t/p/w342/tdsuFe0JVLqjxfptElRA9YFJcUE.jpg",
-     "backdrop": "https://image.tmdb.org/t/p/w1280/afUVsProh46h31w2EvL7qyHXrqj.jpg",
-     "blurb": "It's 1882 and the Gilded Age is in full swing when Marian Brook moves in with her rigidly conventional aunts in New York City.",
      "rank": "",
      "liked": false,
      "watching": true,
@@ -507,37 +476,6 @@
     "key": "up-december",
     "title": "December",
     "items": [
-     {
-      "id": "prime:one-night-in-idaho",
-      "t": "One Night in Idaho",
-      "appName": "Prime Video",
-      "color": "0x00A8E1FF",
-      "channelId": "13",
-      "contentId": "B0FC2M1GZN",
-      "mediaType": "series",
-      "note": "S2 premieres Dec 28",
-      "genre": "Documentary, Crime",
-      "status": "soon",
-      "statusText": "Dec 28",
-      "score": "",
-      "noteT": "S2 premieres {2026-12-28}",
-      "eps": [
-       [
-        2001,
-        "2026-12-28"
-       ]
-      ],
-      "statusT": "{2026-12-28}",
-      "poster": "https://image.tmdb.org/t/p/w342/b4D6AVcZoE45c6JAKmdpicU0zCc.jpg",
-      "backdrop": "https://image.tmdb.org/t/p/w1280/rJpRytNyCwXZz2kzMp2U3TEb5Wa.jpg",
-      "blurb": "Those closest to the 2022 Idaho student murders tell their story.",
-      "rank": "",
-      "liked": false,
-      "watching": false,
-      "coming": true,
-      "whenKey": 20261128,
-      "whenGroup": "December"
-     },
      {
       "id": "netflix:mayfair-witches",
       "t": "Mayfair Witches",
@@ -1887,6 +1825,76 @@
       "whenGroup": "January 2027"
      },
      {
+      "id": "paramount:marshals",
+      "t": "Marshals",
+      "appName": "Paramount+",
+      "color": "0x0064FFFF",
+      "channelId": "31440",
+      "contentId": "",
+      "mediaType": "series",
+      "note": "S2E10 out Jan 17, 2027",
+      "genre": "Drama, Crime",
+      "status": "soon",
+      "statusText": "Jan 17, 2027",
+      "score": "80",
+      "noteT": "S2E10 out {2027-01-17}",
+      "eps": [
+       [
+        2009,
+        "2026-12-06"
+       ],
+       [
+        2010,
+        "2027-01-17"
+       ]
+      ],
+      "statusT": "{2027-01-17}",
+      "poster": "https://image.tmdb.org/t/p/w342/zV1MRb6eqx6Uj3NSXquZFfz75pa.jpg",
+      "backdrop": "https://image.tmdb.org/t/p/w1280/yGJGwt7DdIWTUXuahLfhcH1gi7G.jpg",
+      "blurb": "With the Yellowstone Ranch behind him, Kayce Dutton joins an elite unit of U.S.",
+      "rank": "",
+      "liked": false,
+      "watching": false,
+      "coming": true,
+      "whenKey": 20270017,
+      "whenGroup": "January 2027"
+     },
+     {
+      "id": "paramount:tracker",
+      "t": "Tracker",
+      "appName": "Paramount+",
+      "color": "0x0064FFFF",
+      "channelId": "31440",
+      "contentId": "",
+      "mediaType": "series",
+      "note": "S4E10 out Jan 17, 2027",
+      "genre": "Drama, Crime",
+      "status": "soon",
+      "statusText": "Jan 17, 2027",
+      "score": "76",
+      "noteT": "S4E10 out {2027-01-17}",
+      "eps": [
+       [
+        4009,
+        "2026-12-06"
+       ],
+       [
+        4010,
+        "2027-01-17"
+       ]
+      ],
+      "statusT": "{2027-01-17}",
+      "poster": "https://image.tmdb.org/t/p/w342/otula4h1ITZ0eV84eg7Lb8u614C.jpg",
+      "backdrop": "https://image.tmdb.org/t/p/w1280/5C5cMYUlmX6BU5YxBqhp7ZpSd3Q.jpg",
+      "blurb": "Lone-wolf survivalist Colter Shaw roams the country as a “reward seeker,” using his expert tracking skills to help private citizens and law…",
+      "rank": "",
+      "liked": false,
+      "watching": false,
+      "coming": true,
+      "whenKey": 20270017,
+      "whenGroup": "January 2027"
+     },
+     {
       "id": "netflix:blue-eye-samurai",
       "t": "BLUE EYE SAMURAI",
       "appName": "Netflix",
@@ -2195,6 +2203,68 @@
       "coming": true,
       "whenKey": 20270026,
       "whenGroup": "January 2027"
+     },
+     {
+      "id": "apple:she-s-fine",
+      "t": "She's Fine",
+      "appName": "Apple TV",
+      "color": "0x8E8E93FF",
+      "channelId": "551012",
+      "contentId": "",
+      "mediaType": "series",
+      "note": "S1 premieres Jan 27, 2027 (2 eps), then Wednesdays",
+      "genre": "Comedy",
+      "status": "soon",
+      "statusText": "Jan 27, 2027",
+      "score": "",
+      "noteT": "S1 premieres {2027-01-27} (2 eps), then Wednesdays",
+      "eps": [
+       [
+        1002,
+        "2027-01-27"
+       ]
+      ],
+      "statusT": "{2027-01-27}",
+      "poster": "https://image.tmdb.org/t/p/w342/ziDcNspFrJ38roLevypGO5AdAwJ.jpg",
+      "backdrop": "https://image.tmdb.org/t/p/w1280/yRQBFFUtH5STXen9MzqepWSKN7h.jpg",
+      "blurb": "Elizabeth Banks plays a mom rebuilding her life after a rough divorce.",
+      "rank": "",
+      "liked": false,
+      "watching": false,
+      "coming": true,
+      "whenKey": 20270027,
+      "whenGroup": "January 2027"
+     },
+     {
+      "id": "hulu:night-tales-club",
+      "t": "Night Tales Club",
+      "appName": "Hulu",
+      "color": "0x1CE783FF",
+      "channelId": "2285",
+      "contentId": "",
+      "mediaType": "series",
+      "note": "S1 premieres Jan 27, 2027",
+      "genre": "Horror, Anthology",
+      "status": "soon",
+      "statusText": "Jan 27, 2027",
+      "score": "",
+      "noteT": "S1 premieres {2027-01-27}",
+      "eps": [
+       [
+        1001,
+        "2027-01-27"
+       ]
+      ],
+      "statusT": "{2027-01-27}",
+      "poster": "https://image.tmdb.org/t/p/w342/44eV71c9WtmVTpf6jDA8lo3H5a4.jpg",
+      "backdrop": "https://image.tmdb.org/t/p/w1280/bFZ86ojcvPLtl7DNQEWm3L2GG6O.jpg",
+      "blurb": "A businessman offers gold to anyone who can prove a true ghost story.",
+      "rank": "",
+      "liked": false,
+      "watching": false,
+      "coming": true,
+      "whenKey": 20270027,
+      "whenGroup": "January 2027"
      }
     ]
    },
@@ -2202,6 +2272,37 @@
     "key": "up-february-2027",
     "title": "February 2027",
     "items": [
+     {
+      "id": "prime:invincible",
+      "t": "Invincible",
+      "appName": "Prime Video",
+      "color": "0x00A8E1FF",
+      "channelId": "13",
+      "contentId": "B08ZGGK1TT",
+      "mediaType": "series",
+      "note": "S5 premieres Feb 17, 2027; renewed for S6",
+      "genre": "Animated superhero",
+      "status": "wait",
+      "statusText": "Feb 17, 2027",
+      "score": "90",
+      "noteT": "S5 premieres {2027-02-17}; renewed for S6",
+      "eps": [
+       [
+        5001,
+        "2027-02-17"
+       ]
+      ],
+      "statusT": "{2027-02-17}",
+      "poster": "https://image.tmdb.org/t/p/w342/4tblBrslcKSifMVZ3TmtT2ukMor.jpg",
+      "backdrop": "https://image.tmdb.org/t/p/w1280/o5QLdLh4SDkY4yDncW0qTZXETdD.jpg",
+      "blurb": "A teen's superhero dad is not what he seems.",
+      "rank": "",
+      "liked": false,
+      "watching": false,
+      "coming": true,
+      "whenKey": 20270117,
+      "whenGroup": "February 2027"
+     },
      {
       "id": "apple:presumed-innocent",
       "t": "Presumed Innocent",
@@ -3182,6 +3283,37 @@
       "coming": false,
       "whenKey": 99999999,
       "whenGroup": "No date yet"
+     },
+     {
+      "id": "hbomax:the-gilded-age",
+      "t": "The Gilded Age",
+      "appName": "HBO Max",
+      "color": "0x7B2CFFFF",
+      "channelId": "61322",
+      "contentId": "d598abd3-d30a-4f46-83a5-4c70b8048908",
+      "mediaType": "series",
+      "note": "S4 finale aired Dec 20; renewed for S5, date TBA",
+      "genre": "Drama",
+      "status": "wait",
+      "statusText": "Waiting",
+      "score": "77",
+      "noteT": "S4 finale aired {2026-12-20}; renewed for S5, date TBA",
+      "eps": [
+       [
+        4008,
+        "2026-12-20"
+       ]
+      ],
+      "statusT": "",
+      "poster": "https://image.tmdb.org/t/p/w342/tdsuFe0JVLqjxfptElRA9YFJcUE.jpg",
+      "backdrop": "https://image.tmdb.org/t/p/w1280/afUVsProh46h31w2EvL7qyHXrqj.jpg",
+      "blurb": "It's 1882 and the Gilded Age is in full swing when Marian Brook moves in with her rigidly conventional aunts in New York City.",
+      "rank": "",
+      "liked": false,
+      "watching": true,
+      "coming": false,
+      "whenKey": 99999999,
+      "whenGroup": "No date yet"
      }
     ]
    }
@@ -3199,12 +3331,12 @@
       "channelId": "31440",
       "contentId": "",
       "mediaType": "series",
-      "note": "S4E6 out Dec 25; next Jan 1, 2027",
+      "note": "S4E6 out Dec 25; next Jan 1, 2027, then Fridays; series finale Jan 22, 2027",
       "genre": "Thriller",
       "status": "now",
       "statusText": "New episodes",
       "score": "87",
-      "noteT": "S4E6 out {2026-12-25}; new episode {2027-01-01}",
+      "noteT": "S4E6 out {2026-12-25}; new episode {2027-01-01}, then Fridays; series finale {2027-01-22}",
       "eps": [
        [
         4006,
@@ -3213,6 +3345,10 @@
        [
         4007,
         "2027-01-01"
+       ],
+       [
+        4007,
+        "2027-01-22"
        ]
       ],
       "statusT": "",
@@ -3603,20 +3739,20 @@
       "channelId": "2285",
       "contentId": "c88bb35c-880b-437e-9187-ab59b52df1a2",
       "mediaType": "series",
-      "note": "S38E12 out Dec 20; next Dec 27",
+      "note": "S38E13 out Dec 27; next Feb 21, 2027",
       "genre": "Animation, Comedy",
       "status": "now",
       "statusText": "New episodes",
       "score": "80",
-      "noteT": "S38E12 out {2026-12-20}; new episode {2026-12-27}",
+      "noteT": "S38E13 out {2026-12-27}; new episode {2027-02-21}",
       "eps": [
-       [
-        38012,
-        "2026-12-20"
-       ],
        [
         38013,
         "2026-12-27"
+       ],
+       [
+        38014,
+        "2027-02-21"
        ]
       ],
       "statusT": "",
@@ -3739,12 +3875,12 @@
       "channelId": "31440",
       "contentId": "",
       "mediaType": "series",
-      "note": "New eps weekly; S2E10 out Jan 17, 2027",
+      "note": "S2E10 out Jan 17, 2027",
       "genre": "Drama, Crime",
-      "status": "now",
-      "statusText": "New episodes",
+      "status": "soon",
+      "statusText": "Jan 17, 2027",
       "score": "80",
-      "noteT": "New eps weekly; S2E10 out {2027-01-17}",
+      "noteT": "S2E10 out {2027-01-17}",
       "eps": [
        [
         2009,
@@ -3755,16 +3891,16 @@
         "2027-01-17"
        ]
       ],
-      "statusT": "",
+      "statusT": "{2027-01-17}",
       "poster": "https://image.tmdb.org/t/p/w342/zV1MRb6eqx6Uj3NSXquZFfz75pa.jpg",
       "backdrop": "https://image.tmdb.org/t/p/w1280/yGJGwt7DdIWTUXuahLfhcH1gi7G.jpg",
       "blurb": "With the Yellowstone Ranch behind him, Kayce Dutton joins an elite unit of U.S.",
       "rank": "",
       "liked": false,
       "watching": false,
-      "coming": false,
-      "whenKey": 99999999,
-      "whenGroup": ""
+      "coming": true,
+      "whenKey": 20270017,
+      "whenGroup": "January 2027"
      },
      {
       "id": "peacock:law-order-special-victims-unit",
@@ -4100,12 +4236,12 @@
       "channelId": "31440",
       "contentId": "",
       "mediaType": "series",
-      "note": "New eps weekly; S4E10 out Jan 17, 2027",
+      "note": "S4E10 out Jan 17, 2027",
       "genre": "Drama, Crime",
-      "status": "now",
-      "statusText": "New episodes",
+      "status": "soon",
+      "statusText": "Jan 17, 2027",
       "score": "76",
-      "noteT": "New eps weekly; S4E10 out {2027-01-17}",
+      "noteT": "S4E10 out {2027-01-17}",
       "eps": [
        [
         4009,
@@ -4116,16 +4252,16 @@
         "2027-01-17"
        ]
       ],
-      "statusT": "",
+      "statusT": "{2027-01-17}",
       "poster": "https://image.tmdb.org/t/p/w342/otula4h1ITZ0eV84eg7Lb8u614C.jpg",
       "backdrop": "https://image.tmdb.org/t/p/w1280/5C5cMYUlmX6BU5YxBqhp7ZpSd3Q.jpg",
       "blurb": "Lone-wolf survivalist Colter Shaw roams the country as a “reward seeker,” using his expert tracking skills to help private citizens and law…",
       "rank": "",
       "liked": false,
       "watching": false,
-      "coming": false,
-      "whenKey": 99999999,
-      "whenGroup": ""
+      "coming": true,
+      "whenKey": 20270017,
+      "whenGroup": "January 2027"
      },
      {
       "id": "prime:p-valley",
@@ -4295,37 +4431,6 @@
       "whenGroup": ""
      },
      {
-      "id": "hbomax:oobah-scams-for-a-better-tomorrow",
-      "t": "OOBAH: Scams for a Better Tomorrow",
-      "appName": "HBO Max",
-      "color": "0x7B2CFFFF",
-      "channelId": "61322",
-      "contentId": "a460ae35-5bb5-4902-8787-b87e2b6abbb2",
-      "mediaType": "series",
-      "note": "S1E5 out Dec 20; season finale",
-      "genre": "Comedy, Documentary",
-      "status": "now",
-      "statusText": "New episodes",
-      "score": "",
-      "noteT": "S1E5 out {2026-12-20}; season finale",
-      "eps": [
-       [
-        1005,
-        "2026-12-20"
-       ]
-      ],
-      "statusT": "",
-      "poster": "https://image.tmdb.org/t/p/w342/nvGXjSSyrYEdJqIwt7Kn7bjKCUz.jpg",
-      "backdrop": "https://image.tmdb.org/t/p/w1280/cS2L6mz6PcebS9deAJ1LrCMjZch.jpg",
-      "blurb": "Oobah Butler sets his sights on the world’s biggest industries and most powerful institutions.",
-      "rank": "",
-      "liked": false,
-      "watching": false,
-      "coming": false,
-      "whenKey": 99999999,
-      "whenGroup": ""
-     },
-     {
       "id": "hbomax:i-want-to-kill-my-boss",
       "t": "I Want To Kill My Boss",
       "appName": "HBO Max",
@@ -4465,17 +4570,13 @@
       "channelId": "2285",
       "contentId": "d00762e7-74da-4595-9af0-2b257604303b",
       "mediaType": "series",
-      "note": "S3E12 out Dec 20; next Dec 27",
+      "note": "S3E13 out Dec 27; season finale",
       "genre": "Animation, Comedy",
       "status": "now",
       "statusText": "New episodes",
       "score": "",
-      "noteT": "S3E12 out {2026-12-20}; new episode {2026-12-27}",
+      "noteT": "S3E13 out {2026-12-27}; season finale",
       "eps": [
-       [
-        3012,
-        "2026-12-20"
-       ],
        [
         3013,
         "2026-12-27"
@@ -4601,16 +4702,20 @@
       "channelId": "31440",
       "contentId": "",
       "mediaType": "series",
-      "note": "S6E15 out Dec 22; season finale",
+      "note": "S6E15 out Dec 22; next Dec 29",
       "genre": "Drama",
       "status": "now",
       "statusText": "New episodes",
       "score": "",
-      "noteT": "S6E15 out {2026-12-22}; season finale",
+      "noteT": "S6E15 out {2026-12-22}; new episode {2026-12-29}",
       "eps": [
        [
         6015,
         "2026-12-22"
+       ],
+       [
+        6016,
+        "2026-12-29"
        ]
       ],
       "statusT": "",
@@ -4730,68 +4835,6 @@
       "whenGroup": ""
      },
      {
-      "id": "peacock:catfish-murders",
-      "t": "Catfish Murders",
-      "appName": "Peacock",
-      "color": "0xF5B700FF",
-      "channelId": "593099",
-      "contentId": "",
-      "mediaType": "series",
-      "note": "S1E10 out Dec 20; season finale",
-      "genre": "Documentary, Crime",
-      "status": "now",
-      "statusText": "New episodes",
-      "score": "",
-      "noteT": "S1E10 out {2026-12-20}; season finale",
-      "eps": [
-       [
-        1010,
-        "2026-12-20"
-       ]
-      ],
-      "statusT": "",
-      "poster": "https://image.tmdb.org/t/p/w342/aMM620x9juZDxT826MnoeYntF4Q.jpg",
-      "backdrop": "https://image.tmdb.org/t/p/w1280/t3aQIC1E39XvxVjcX9qKk63SOPq.jpg",
-      "blurb": "The series explores real-world true crime cases where online deception, false identities, and digital manipulation resulted in fatal violence",
-      "rank": "",
-      "liked": false,
-      "watching": false,
-      "coming": false,
-      "whenKey": 99999999,
-      "whenGroup": ""
-     },
-     {
-      "id": "peacock:snapped-killer-moms",
-      "t": "Snapped: Killer Moms",
-      "appName": "Peacock",
-      "color": "0xF5B700FF",
-      "channelId": "593099",
-      "contentId": "",
-      "mediaType": "series",
-      "note": "S1E10 out Dec 20; season finale",
-      "genre": "Series",
-      "status": "now",
-      "statusText": "New episodes",
-      "score": "",
-      "noteT": "S1E10 out {2026-12-20}; season finale",
-      "eps": [
-       [
-        1010,
-        "2026-12-20"
-       ]
-      ],
-      "statusT": "",
-      "poster": "https://image.tmdb.org/t/p/w342/hzK3n44hwSrXbHSp82F8C6K9LhW.jpg",
-      "backdrop": "https://image.tmdb.org/t/p/w1280/ozANUvH6iasIWw6dTIbf2qYZeeL.jpg",
-      "blurb": "Mothers will do absolutely anything for their children.",
-      "rank": "",
-      "liked": false,
-      "watching": false,
-      "coming": false,
-      "whenKey": 99999999,
-      "whenGroup": ""
-     },
-     {
       "id": "prime:antiques-roadshow",
       "t": "Antiques Roadshow",
       "appName": "Prime Video",
@@ -4799,26 +4842,57 @@
       "channelId": "13",
       "contentId": "B09TXNF2GW",
       "mediaType": "series",
-      "note": "S49E11 out Dec 20; next Dec 27",
+      "note": "S49E12 out Dec 27; next Jan 3, 2027",
       "genre": "Documentary, Family",
       "status": "now",
       "statusText": "New episodes",
       "score": "",
-      "noteT": "S49E11 out {2026-12-20}; new episode {2026-12-27}",
+      "noteT": "S49E12 out {2026-12-27}; new episode {2027-01-03}",
       "eps": [
-       [
-        49011,
-        "2026-12-20"
-       ],
        [
         49012,
         "2026-12-27"
+       ],
+       [
+        49013,
+        "2027-01-03"
        ]
       ],
       "statusT": "",
       "poster": "https://image.tmdb.org/t/p/w342/uusKGwqL74Evkk2W3aZTxFjZydC.jpg",
       "backdrop": "https://image.tmdb.org/t/p/w1280/teMEUmOn5ZU5BC3Ws2nRbFEuZvI.jpg",
       "blurb": "Antiques Roadshow is a British television show in which antiques appraisers travel to various regions of the United Kingdom to appraise antiques…",
+      "rank": "",
+      "liked": false,
+      "watching": false,
+      "coming": false,
+      "whenKey": 99999999,
+      "whenGroup": ""
+     },
+     {
+      "id": "prime:one-night-in-idaho",
+      "t": "One Night in Idaho",
+      "appName": "Prime Video",
+      "color": "0x00A8E1FF",
+      "channelId": "13",
+      "contentId": "B0FC2M1GZN",
+      "mediaType": "series",
+      "note": "S2 premieres Dec 28",
+      "genre": "Documentary, Crime",
+      "status": "now",
+      "statusText": "New episodes",
+      "score": "",
+      "noteT": "S2 premieres {2026-12-28}",
+      "eps": [
+       [
+        2001,
+        "2026-12-28"
+       ]
+      ],
+      "statusT": "",
+      "poster": "https://image.tmdb.org/t/p/w342/b4D6AVcZoE45c6JAKmdpicU0zCc.jpg",
+      "backdrop": "https://image.tmdb.org/t/p/w1280/rJpRytNyCwXZz2kzMp2U3TEb5Wa.jpg",
+      "blurb": "Those closest to the 2022 Idaho student murders tell their story.",
       "rank": "",
       "liked": false,
       "watching": false,
@@ -4938,23 +5012,28 @@
       "channelId": "13",
       "contentId": "B08ZGGK1TT",
       "mediaType": "series",
-      "note": "Next season TBA",
+      "note": "S5 premieres Feb 17, 2027; renewed for S6",
       "genre": "Animated superhero",
       "status": "wait",
-      "statusText": "Waiting",
+      "statusText": "Feb 17, 2027",
       "score": "90",
-      "noteT": "Next season TBA",
-      "eps": [],
-      "statusT": "",
+      "noteT": "S5 premieres {2027-02-17}; renewed for S6",
+      "eps": [
+       [
+        5001,
+        "2027-02-17"
+       ]
+      ],
+      "statusT": "{2027-02-17}",
       "poster": "https://image.tmdb.org/t/p/w342/4tblBrslcKSifMVZ3TmtT2ukMor.jpg",
       "backdrop": "https://image.tmdb.org/t/p/w1280/o5QLdLh4SDkY4yDncW0qTZXETdD.jpg",
       "blurb": "A teen's superhero dad is not what he seems.",
       "rank": "",
       "liked": false,
       "watching": false,
-      "coming": false,
-      "whenKey": 99999999,
-      "whenGroup": "No date yet"
+      "coming": true,
+      "whenKey": 20270117,
+      "whenGroup": "February 2027"
      },
      {
       "id": "netflix:baby-reindeer",
@@ -6683,6 +6762,37 @@
       "coming": true,
       "whenKey": 20270022,
       "whenGroup": "January 2027"
+     },
+     {
+      "id": "apple:she-s-fine",
+      "t": "She's Fine",
+      "appName": "Apple TV",
+      "color": "0x8E8E93FF",
+      "channelId": "551012",
+      "contentId": "",
+      "mediaType": "series",
+      "note": "S1 premieres Jan 27, 2027 (2 eps), then Wednesdays",
+      "genre": "Comedy",
+      "status": "soon",
+      "statusText": "Jan 27, 2027",
+      "score": "",
+      "noteT": "S1 premieres {2027-01-27} (2 eps), then Wednesdays",
+      "eps": [
+       [
+        1002,
+        "2027-01-27"
+       ]
+      ],
+      "statusT": "{2027-01-27}",
+      "poster": "https://image.tmdb.org/t/p/w342/ziDcNspFrJ38roLevypGO5AdAwJ.jpg",
+      "backdrop": "https://image.tmdb.org/t/p/w1280/yRQBFFUtH5STXen9MzqepWSKN7h.jpg",
+      "blurb": "Elizabeth Banks plays a mom rebuilding her life after a rough divorce.",
+      "rank": "",
+      "liked": false,
+      "watching": false,
+      "coming": true,
+      "whenKey": 20270027,
+      "whenGroup": "January 2027"
      }
     ]
    },
@@ -7315,12 +7425,12 @@
       "channelId": "61322",
       "contentId": "d598abd3-d30a-4f46-83a5-4c70b8048908",
       "mediaType": "series",
-      "note": "S4E8 out Dec 20; season finale; renewed for S5",
+      "note": "S4 finale aired Dec 20; renewed for S5, date TBA",
       "genre": "Drama",
-      "status": "now",
-      "statusText": "New episodes",
+      "status": "wait",
+      "statusText": "Waiting",
       "score": "77",
-      "noteT": "S4E8 out {2026-12-20}; season finale; renewed for S5",
+      "noteT": "S4 finale aired {2026-12-20}; renewed for S5, date TBA",
       "eps": [
        [
         4008,
@@ -7336,7 +7446,7 @@
       "watching": true,
       "coming": false,
       "whenKey": 99999999,
-      "whenGroup": ""
+      "whenGroup": "No date yet"
      },
      {
       "id": "hbomax:silent-witness",
@@ -7443,12 +7553,12 @@
       "channelId": "61322",
       "contentId": "a460ae35-5bb5-4902-8787-b87e2b6abbb2",
       "mediaType": "series",
-      "note": "S1E5 out Dec 20; season finale",
+      "note": "S1 finale aired Dec 20; next season TBA",
       "genre": "Comedy, Documentary",
-      "status": "now",
-      "statusText": "New episodes",
+      "status": "wait",
+      "statusText": "Waiting",
       "score": "",
-      "noteT": "S1E5 out {2026-12-20}; season finale",
+      "noteT": "S1 finale aired {2026-12-20}; next season TBA",
       "eps": [
        [
         1005,
@@ -7464,7 +7574,7 @@
       "watching": false,
       "coming": false,
       "whenKey": 99999999,
-      "whenGroup": ""
+      "whenGroup": "No date yet"
      },
      {
       "id": "hbomax:i-want-to-kill-my-boss",
@@ -8204,20 +8314,20 @@
       "channelId": "2285",
       "contentId": "c88bb35c-880b-437e-9187-ab59b52df1a2",
       "mediaType": "series",
-      "note": "S38E12 out Dec 20; next Dec 27",
+      "note": "S38E13 out Dec 27; next Feb 21, 2027",
       "genre": "Animation, Comedy",
       "status": "now",
       "statusText": "New episodes",
       "score": "80",
-      "noteT": "S38E12 out {2026-12-20}; new episode {2026-12-27}",
+      "noteT": "S38E13 out {2026-12-27}; new episode {2027-02-21}",
       "eps": [
-       [
-        38012,
-        "2026-12-20"
-       ],
        [
         38013,
         "2026-12-27"
+       ],
+       [
+        38014,
+        "2027-02-21"
        ]
       ],
       "statusT": "",
@@ -8336,17 +8446,13 @@
       "channelId": "2285",
       "contentId": "d00762e7-74da-4595-9af0-2b257604303b",
       "mediaType": "series",
-      "note": "S3E12 out Dec 20; next Dec 27",
+      "note": "S3E13 out Dec 27; season finale",
       "genre": "Animation, Comedy",
       "status": "now",
       "statusText": "New episodes",
       "score": "",
-      "noteT": "S3E12 out {2026-12-20}; new episode {2026-12-27}",
+      "noteT": "S3E13 out {2026-12-27}; season finale",
       "eps": [
-       [
-        3012,
-        "2026-12-20"
-       ],
        [
         3013,
         "2026-12-27"
@@ -8582,6 +8688,37 @@
       "watching": false,
       "coming": true,
       "whenKey": 20270013,
+      "whenGroup": "January 2027"
+     },
+     {
+      "id": "hulu:night-tales-club",
+      "t": "Night Tales Club",
+      "appName": "Hulu",
+      "color": "0x1CE783FF",
+      "channelId": "2285",
+      "contentId": "",
+      "mediaType": "series",
+      "note": "S1 premieres Jan 27, 2027",
+      "genre": "Horror, Anthology",
+      "status": "soon",
+      "statusText": "Jan 27, 2027",
+      "score": "",
+      "noteT": "S1 premieres {2027-01-27}",
+      "eps": [
+       [
+        1001,
+        "2027-01-27"
+       ]
+      ],
+      "statusT": "{2027-01-27}",
+      "poster": "https://image.tmdb.org/t/p/w342/44eV71c9WtmVTpf6jDA8lo3H5a4.jpg",
+      "backdrop": "https://image.tmdb.org/t/p/w1280/bFZ86ojcvPLtl7DNQEWm3L2GG6O.jpg",
+      "blurb": "A businessman offers gold to anyone who can prove a true ghost story.",
+      "rank": "",
+      "liked": false,
+      "watching": false,
+      "coming": true,
+      "whenKey": 20270027,
       "whenGroup": "January 2027"
      }
     ]
@@ -9492,12 +9629,12 @@
       "channelId": "31440",
       "contentId": "",
       "mediaType": "series",
-      "note": "S4E6 out Dec 25; next Jan 1, 2027",
+      "note": "S4E6 out Dec 25; next Jan 1, 2027, then Fridays; series finale Jan 22, 2027",
       "genre": "Thriller",
       "status": "now",
       "statusText": "New episodes",
       "score": "87",
-      "noteT": "S4E6 out {2026-12-25}; new episode {2027-01-01}",
+      "noteT": "S4E6 out {2026-12-25}; new episode {2027-01-01}, then Fridays; series finale {2027-01-22}",
       "eps": [
        [
         4006,
@@ -9506,6 +9643,10 @@
        [
         4007,
         "2027-01-01"
+       ],
+       [
+        4007,
+        "2027-01-22"
        ]
       ],
       "statusT": "",
@@ -9894,12 +10035,12 @@
       "channelId": "31440",
       "contentId": "",
       "mediaType": "series",
-      "note": "New eps weekly; S2E10 out Jan 17, 2027",
+      "note": "S2E10 out Jan 17, 2027",
       "genre": "Drama, Crime",
-      "status": "now",
-      "statusText": "New episodes",
+      "status": "soon",
+      "statusText": "Jan 17, 2027",
       "score": "80",
-      "noteT": "New eps weekly; S2E10 out {2027-01-17}",
+      "noteT": "S2E10 out {2027-01-17}",
       "eps": [
        [
         2009,
@@ -9910,16 +10051,16 @@
         "2027-01-17"
        ]
       ],
-      "statusT": "",
+      "statusT": "{2027-01-17}",
       "poster": "https://image.tmdb.org/t/p/w342/zV1MRb6eqx6Uj3NSXquZFfz75pa.jpg",
       "backdrop": "https://image.tmdb.org/t/p/w1280/yGJGwt7DdIWTUXuahLfhcH1gi7G.jpg",
       "blurb": "With the Yellowstone Ranch behind him, Kayce Dutton joins an elite unit of U.S.",
       "rank": "17",
       "liked": false,
       "watching": false,
-      "coming": false,
-      "whenKey": 99999999,
-      "whenGroup": ""
+      "coming": true,
+      "whenKey": 20270017,
+      "whenGroup": "January 2027"
      },
      {
       "id": "paramount:mike-judge-s-beavis-and-butt-head",
@@ -10061,12 +10202,12 @@
       "channelId": "31440",
       "contentId": "",
       "mediaType": "series",
-      "note": "New eps weekly; S4E10 out Jan 17, 2027",
+      "note": "S4E10 out Jan 17, 2027",
       "genre": "Drama, Crime",
-      "status": "now",
-      "statusText": "New episodes",
+      "status": "soon",
+      "statusText": "Jan 17, 2027",
       "score": "76",
-      "noteT": "New eps weekly; S4E10 out {2027-01-17}",
+      "noteT": "S4E10 out {2027-01-17}",
       "eps": [
        [
         4009,
@@ -10077,16 +10218,16 @@
         "2027-01-17"
        ]
       ],
-      "statusT": "",
+      "statusT": "{2027-01-17}",
       "poster": "https://image.tmdb.org/t/p/w342/otula4h1ITZ0eV84eg7Lb8u614C.jpg",
       "backdrop": "https://image.tmdb.org/t/p/w1280/5C5cMYUlmX6BU5YxBqhp7ZpSd3Q.jpg",
       "blurb": "Lone-wolf survivalist Colter Shaw roams the country as a “reward seeker,” using his expert tracking skills to help private citizens and law…",
       "rank": "22",
       "liked": false,
       "watching": false,
-      "coming": false,
-      "whenKey": 99999999,
-      "whenGroup": ""
+      "coming": true,
+      "whenKey": 20270017,
+      "whenGroup": "January 2027"
      },
      {
       "id": "paramount:ncis-origins",
@@ -10131,16 +10272,20 @@
       "channelId": "31440",
       "contentId": "",
       "mediaType": "series",
-      "note": "S6E15 out Dec 22; season finale",
+      "note": "S6E15 out Dec 22; next Dec 29",
       "genre": "Drama",
       "status": "now",
       "statusText": "New episodes",
       "score": "",
-      "noteT": "S6E15 out {2026-12-22}; season finale",
+      "noteT": "S6E15 out {2026-12-22}; new episode {2026-12-29}",
       "eps": [
        [
         6015,
         "2026-12-22"
+       ],
+       [
+        6016,
+        "2026-12-29"
        ]
       ],
       "statusT": "",
@@ -10861,12 +11006,12 @@
       "channelId": "593099",
       "contentId": "",
       "mediaType": "series",
-      "note": "S1E10 out Dec 20; season finale",
+      "note": "S1 finale aired Dec 20; next season TBA",
       "genre": "Documentary, Crime",
-      "status": "now",
-      "statusText": "New episodes",
+      "status": "wait",
+      "statusText": "Waiting",
       "score": "",
-      "noteT": "S1E10 out {2026-12-20}; season finale",
+      "noteT": "S1 finale aired {2026-12-20}; next season TBA",
       "eps": [
        [
         1010,
@@ -10882,7 +11027,7 @@
       "watching": false,
       "coming": false,
       "whenKey": 99999999,
-      "whenGroup": ""
+      "whenGroup": "No date yet"
      },
      {
       "id": "peacock:snapped-killer-moms",
@@ -10892,12 +11037,12 @@
       "channelId": "593099",
       "contentId": "",
       "mediaType": "series",
-      "note": "S1E10 out Dec 20; season finale",
+      "note": "S1 finale aired Dec 20; next season TBA",
       "genre": "Series",
-      "status": "now",
-      "statusText": "New episodes",
+      "status": "wait",
+      "statusText": "Waiting",
       "score": "",
-      "noteT": "S1E10 out {2026-12-20}; season finale",
+      "noteT": "S1 finale aired {2026-12-20}; next season TBA",
       "eps": [
        [
         1010,
@@ -10913,7 +11058,7 @@
       "watching": false,
       "coming": false,
       "whenKey": 99999999,
-      "whenGroup": ""
+      "whenGroup": "No date yet"
      },
      {
       "id": "peacock:saturday-night-live-uk",
@@ -11073,23 +11218,28 @@
       "channelId": "13",
       "contentId": "B08ZGGK1TT",
       "mediaType": "series",
-      "note": "Next season TBA",
+      "note": "S5 premieres Feb 17, 2027; renewed for S6",
       "genre": "Animated superhero",
       "status": "wait",
-      "statusText": "Waiting",
+      "statusText": "Feb 17, 2027",
       "score": "90",
-      "noteT": "Next season TBA",
-      "eps": [],
-      "statusT": "",
+      "noteT": "S5 premieres {2027-02-17}; renewed for S6",
+      "eps": [
+       [
+        5001,
+        "2027-02-17"
+       ]
+      ],
+      "statusT": "{2027-02-17}",
       "poster": "https://image.tmdb.org/t/p/w342/4tblBrslcKSifMVZ3TmtT2ukMor.jpg",
       "backdrop": "https://image.tmdb.org/t/p/w1280/o5QLdLh4SDkY4yDncW0qTZXETdD.jpg",
       "blurb": "A teen's superhero dad is not what he seems.",
       "rank": "4",
       "liked": false,
       "watching": false,
-      "coming": false,
-      "whenKey": 99999999,
-      "whenGroup": "No date yet"
+      "coming": true,
+      "whenKey": 20270117,
+      "whenGroup": "February 2027"
      },
      {
       "id": "prime:the-chosen",
@@ -11574,20 +11724,20 @@
       "channelId": "13",
       "contentId": "B09TXNF2GW",
       "mediaType": "series",
-      "note": "S49E11 out Dec 20; next Dec 27",
+      "note": "S49E12 out Dec 27; next Jan 3, 2027",
       "genre": "Documentary, Family",
       "status": "now",
       "statusText": "New episodes",
       "score": "",
-      "noteT": "S49E11 out {2026-12-20}; new episode {2026-12-27}",
+      "noteT": "S49E12 out {2026-12-27}; new episode {2027-01-03}",
       "eps": [
-       [
-        49011,
-        "2026-12-20"
-       ],
        [
         49012,
         "2026-12-27"
+       ],
+       [
+        49013,
+        "2027-01-03"
        ]
       ],
       "statusT": "",
@@ -11797,8 +11947,8 @@
       "mediaType": "series",
       "note": "S2 premieres Dec 28",
       "genre": "Documentary, Crime",
-      "status": "soon",
-      "statusText": "Dec 28",
+      "status": "now",
+      "statusText": "New episodes",
       "score": "",
       "noteT": "S2 premieres {2026-12-28}",
       "eps": [
@@ -11807,16 +11957,16 @@
         "2026-12-28"
        ]
       ],
-      "statusT": "{2026-12-28}",
+      "statusT": "",
       "poster": "https://image.tmdb.org/t/p/w342/b4D6AVcZoE45c6JAKmdpicU0zCc.jpg",
       "backdrop": "https://image.tmdb.org/t/p/w1280/rJpRytNyCwXZz2kzMp2U3TEb5Wa.jpg",
       "blurb": "Those closest to the 2022 Idaho student murders tell their story.",
       "rank": "",
       "liked": false,
       "watching": false,
-      "coming": true,
-      "whenKey": 20261128,
-      "whenGroup": "December"
+      "coming": false,
+      "whenKey": 99999999,
+      "whenGroup": ""
      }
     ]
    }
