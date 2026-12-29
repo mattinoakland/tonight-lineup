@@ -1,6 +1,6 @@
 {
- "updated": "Mon 12:21 AM",
- "generatedAt": "2026-12-28T08:22:05.505Z",
+ "updated": "Tue 12:21 AM",
+ "generatedAt": "2026-12-29T08:22:00.053Z",
  "sections": [
   {
    "key": "now",
@@ -2174,6 +2174,37 @@
       "whenGroup": "January 2027"
      },
      {
+      "id": "prime:mayday",
+      "t": "Mayday",
+      "appName": "Prime Video",
+      "color": "0x00A8E1FF",
+      "channelId": "13",
+      "contentId": "B07SKLW79B",
+      "mediaType": "series",
+      "note": "S27 premieres Jan 25, 2027",
+      "genre": "Documentary, Drama",
+      "status": "soon",
+      "statusText": "Jan 25, 2027",
+      "score": "82",
+      "noteT": "S27 premieres {2027-01-25}",
+      "eps": [
+       [
+        27001,
+        "2027-01-25"
+       ]
+      ],
+      "statusT": "{2027-01-25}",
+      "poster": "https://image.tmdb.org/t/p/w342/hKwz3N2i1CXoUgjNt2P6xG5QdVh.jpg",
+      "backdrop": "https://image.tmdb.org/t/p/w1280/hZ4RNOX5dXpp8bJBHBtc36E5fXp.jpg",
+      "blurb": "Major real-life air disasters are depicted in this series.",
+      "rank": "",
+      "liked": false,
+      "watching": false,
+      "coming": true,
+      "whenKey": 20270025,
+      "whenGroup": "January 2027"
+     },
+     {
       "id": "paramount:ncis-sydney",
       "t": "NCIS: Sydney",
       "appName": "Paramount+",
@@ -2265,6 +2296,37 @@
       "coming": true,
       "whenKey": 20270027,
       "whenGroup": "January 2027"
+     },
+     {
+      "id": "netflix:free-bert",
+      "t": "Free Bert",
+      "appName": "Netflix",
+      "color": "0xE50914FF",
+      "channelId": "12",
+      "contentId": "81696123",
+      "mediaType": "series",
+      "note": "S2 premieres Jan 28, 2027",
+      "genre": "Comedy",
+      "status": "soon",
+      "statusText": "Jan 28, 2027",
+      "score": "",
+      "noteT": "S2 premieres {2027-01-28}",
+      "eps": [
+       [
+        2001,
+        "2027-01-28"
+       ]
+      ],
+      "statusT": "{2027-01-28}",
+      "poster": "https://image.tmdb.org/t/p/w342/18jsL1sUIDL3ice67KoNkq22K6m.jpg",
+      "backdrop": "https://image.tmdb.org/t/p/w1280/utwGNSLV2mjicTPmYPwOCFfdxs1.jpg",
+      "blurb": "A gloriously messy dad and his equally unfiltered family cause chaos when they try to fit in with the snobby crowd at their elite new school.",
+      "rank": "",
+      "liked": false,
+      "watching": false,
+      "coming": true,
+      "whenKey": 20270028,
+      "whenGroup": "January 2027"
      }
     ]
    },
@@ -2272,6 +2334,37 @@
     "key": "up-february-2027",
     "title": "February 2027",
     "items": [
+     {
+      "id": "apple:prodigies",
+      "t": "Prodigies",
+      "appName": "Apple TV",
+      "color": "0x8E8E93FF",
+      "channelId": "551012",
+      "contentId": "",
+      "mediaType": "series",
+      "note": "S1 premieres Feb 10, 2027 (2 eps), then weekly to Mar 17, 2027",
+      "genre": "Comedy, Romance",
+      "status": "wait",
+      "statusText": "Feb 10, 2027",
+      "score": "",
+      "noteT": "S1 premieres {2027-02-10} (2 eps), then weekly to {2027-03-17}",
+      "eps": [
+       [
+        1002,
+        "2027-02-10"
+       ]
+      ],
+      "statusT": "{2027-02-10}",
+      "poster": "https://image.tmdb.org/t/p/w342/8hMh9CJ3HA2sMbITNKkEInknAS9.jpg",
+      "backdrop": "https://image.tmdb.org/t/p/w1280/9fpYrcNHi4EasH04Tyn8w0XL3WD.jpg",
+      "blurb": "Ayo Edebiri and Will Sharpe play former child prodigies whose long relationship hits a crossroads.",
+      "rank": "",
+      "liked": false,
+      "watching": false,
+      "coming": true,
+      "whenKey": 20270110,
+      "whenGroup": "February 2027"
+     },
      {
       "id": "prime:invincible",
       "t": "Invincible",
@@ -2735,12 +2828,12 @@
       "channelId": "61322",
       "contentId": "7656258d-315d-4f4d-afe3-3ab6b37b8ec3",
       "mediaType": "series",
-      "note": "S2 filming; expected mid-to-late 2027",
+      "note": "S2 filming; expected second half of 2027",
       "genre": "Crime drama",
       "status": "wait",
       "statusText": "2027",
       "score": "86",
-      "noteT": "S2 filming; expected mid-to-late 2027",
+      "noteT": "S2 filming; expected second half of 2027",
       "eps": [],
       "statusT": "",
       "poster": "https://image.tmdb.org/t/p/w342/9JdL1aQdAQiyYYQ2xCqbHaEcZt8.jpg",
@@ -2824,6 +2917,32 @@
       "poster": "https://image.tmdb.org/t/p/w342/tg9I5pOY4M9CKj8U0cxVBTsm5eh.jpg",
       "backdrop": "https://image.tmdb.org/t/p/w1280/7NNNXo0qG2SqH4JoG7GPvJ2hzes.jpg",
       "blurb": "Asimov's galactic empire in slow collapse.",
+      "rank": "",
+      "liked": false,
+      "watching": true,
+      "coming": true,
+      "whenKey": 20271132,
+      "whenGroup": "Sometime in 2027"
+     },
+     {
+      "id": "paramount:mobland",
+      "t": "MobLand",
+      "appName": "Paramount+",
+      "color": "0x0064FFFF",
+      "channelId": "31440",
+      "contentId": "",
+      "mediaType": "series",
+      "note": "S3 filming; expected late 2027 or later, date TBA",
+      "genre": "Crime drama",
+      "status": "wait",
+      "statusText": "2027",
+      "score": "81",
+      "noteT": "S3 filming; expected late 2027 or later, date TBA",
+      "eps": [],
+      "statusT": "",
+      "poster": "https://image.tmdb.org/t/p/w342/5Xc7WpWsgflfgEMoBlf9TmWhfbH.jpg",
+      "backdrop": "https://image.tmdb.org/t/p/w1280/h0OC7ouop8YLwbAVfS3UUE2Lw4T.jpg",
+      "blurb": "A fixer keeps a London crime family together.",
       "rank": "",
       "liked": false,
       "watching": true,
@@ -3220,32 +3339,6 @@
       "poster": "https://image.tmdb.org/t/p/w342/rzpHPSEgPTpRs8EHbygwsOw7jC0.jpg",
       "backdrop": "https://image.tmdb.org/t/p/w1280/mU7l9UaEItxHbg2YBNs0sHjoFVY.jpg",
       "blurb": "A Marine goes undercover inside a terror family.",
-      "rank": "",
-      "liked": false,
-      "watching": true,
-      "coming": false,
-      "whenKey": 99999999,
-      "whenGroup": "No date yet"
-     },
-     {
-      "id": "paramount:mobland",
-      "t": "MobLand",
-      "appName": "Paramount+",
-      "color": "0x0064FFFF",
-      "channelId": "31440",
-      "contentId": "",
-      "mediaType": "series",
-      "note": "S3 filming; date TBA",
-      "genre": "Crime drama",
-      "status": "wait",
-      "statusText": "Waiting",
-      "score": "81",
-      "noteT": "S3 filming; date TBA",
-      "eps": [],
-      "statusT": "",
-      "poster": "https://image.tmdb.org/t/p/w342/5Xc7WpWsgflfgEMoBlf9TmWhfbH.jpg",
-      "backdrop": "https://image.tmdb.org/t/p/w1280/h0OC7ouop8YLwbAVfS3UUE2Lw4T.jpg",
-      "blurb": "A fixer keeps a London crime family together.",
       "rank": "",
       "liked": false,
       "watching": true,
@@ -3695,6 +3788,37 @@
       "coming": false,
       "whenKey": 99999999,
       "whenGroup": ""
+     },
+     {
+      "id": "prime:mayday",
+      "t": "Mayday",
+      "appName": "Prime Video",
+      "color": "0x00A8E1FF",
+      "channelId": "13",
+      "contentId": "B07SKLW79B",
+      "mediaType": "series",
+      "note": "S27 premieres Jan 25, 2027",
+      "genre": "Documentary, Drama",
+      "status": "soon",
+      "statusText": "Jan 25, 2027",
+      "score": "82",
+      "noteT": "S27 premieres {2027-01-25}",
+      "eps": [
+       [
+        27001,
+        "2027-01-25"
+       ]
+      ],
+      "statusT": "{2027-01-25}",
+      "poster": "https://image.tmdb.org/t/p/w342/hKwz3N2i1CXoUgjNt2P6xG5QdVh.jpg",
+      "backdrop": "https://image.tmdb.org/t/p/w1280/hZ4RNOX5dXpp8bJBHBtc36E5fXp.jpg",
+      "blurb": "Major real-life air disasters are depicted in this series.",
+      "rank": "",
+      "liked": false,
+      "watching": false,
+      "coming": true,
+      "whenKey": 20270025,
+      "whenGroup": "January 2027"
      },
      {
       "id": "paramount:ghosts",
@@ -4535,20 +4659,20 @@
       "channelId": "61322",
       "contentId": "78fc952e-a0d2-47f8-9c62-35fa2c21037b",
       "mediaType": "series",
-      "note": "S1E2 out Dec 21; next Dec 28",
+      "note": "S1E3 out Dec 28; next Jan 4, 2027",
       "genre": "Series",
       "status": "now",
       "statusText": "New episodes",
       "score": "",
-      "noteT": "S1E2 out {2026-12-21}; new episode {2026-12-28}",
+      "noteT": "S1E3 out {2026-12-28}; new episode {2027-01-04}",
       "eps": [
-       [
-        1002,
-        "2026-12-21"
-       ],
        [
         1003,
         "2026-12-28"
+       ],
+       [
+        1004,
+        "2027-01-04"
        ]
       ],
       "statusT": "",
@@ -4807,12 +4931,12 @@
       "channelId": "593099",
       "contentId": "",
       "mediaType": "series",
-      "note": "S2E7 out Dec 21; next Jan 4, 2027",
+      "note": "New eps weekly; S2E8 out Jan 4, 2027",
       "genre": "Comedy",
       "status": "now",
       "statusText": "New episodes",
       "score": "",
-      "noteT": "S2E7 out {2026-12-21}; new episode {2027-01-04}",
+      "noteT": "New eps weekly; S2E8 out {2027-01-04}",
       "eps": [
        [
         2007,
@@ -4877,15 +5001,15 @@
       "channelId": "13",
       "contentId": "B0FC2M1GZN",
       "mediaType": "series",
-      "note": "S2 premieres Dec 28",
+      "note": "S2E3 out Dec 28; series finale",
       "genre": "Documentary, Crime",
       "status": "now",
       "statusText": "New episodes",
       "score": "",
-      "noteT": "S2 premieres {2026-12-28}",
+      "noteT": "S2E3 out {2026-12-28}; series finale",
       "eps": [
        [
-        2001,
+        2003,
         "2026-12-28"
        ]
       ],
@@ -6793,6 +6917,37 @@
       "coming": true,
       "whenKey": 20270027,
       "whenGroup": "January 2027"
+     },
+     {
+      "id": "apple:prodigies",
+      "t": "Prodigies",
+      "appName": "Apple TV",
+      "color": "0x8E8E93FF",
+      "channelId": "551012",
+      "contentId": "",
+      "mediaType": "series",
+      "note": "S1 premieres Feb 10, 2027 (2 eps), then weekly to Mar 17, 2027",
+      "genre": "Comedy, Romance",
+      "status": "wait",
+      "statusText": "Feb 10, 2027",
+      "score": "",
+      "noteT": "S1 premieres {2027-02-10} (2 eps), then weekly to {2027-03-17}",
+      "eps": [
+       [
+        1002,
+        "2027-02-10"
+       ]
+      ],
+      "statusT": "{2027-02-10}",
+      "poster": "https://image.tmdb.org/t/p/w342/8hMh9CJ3HA2sMbITNKkEInknAS9.jpg",
+      "backdrop": "https://image.tmdb.org/t/p/w1280/9fpYrcNHi4EasH04Tyn8w0XL3WD.jpg",
+      "blurb": "Ayo Edebiri and Will Sharpe play former child prodigies whose long relationship hits a crossroads.",
+      "rank": "",
+      "liked": false,
+      "watching": false,
+      "coming": true,
+      "whenKey": 20270110,
+      "whenGroup": "February 2027"
      }
     ]
    },
@@ -7198,12 +7353,12 @@
       "channelId": "61322",
       "contentId": "7656258d-315d-4f4d-afe3-3ab6b37b8ec3",
       "mediaType": "series",
-      "note": "S2 filming; expected mid-to-late 2027",
+      "note": "S2 filming; expected second half of 2027",
       "genre": "Crime drama",
       "status": "wait",
       "statusText": "2027",
       "score": "86",
-      "noteT": "S2 filming; expected mid-to-late 2027",
+      "noteT": "S2 filming; expected second half of 2027",
       "eps": [],
       "statusT": "",
       "poster": "https://image.tmdb.org/t/p/w342/9JdL1aQdAQiyYYQ2xCqbHaEcZt8.jpg",
@@ -7743,20 +7898,20 @@
       "channelId": "61322",
       "contentId": "78fc952e-a0d2-47f8-9c62-35fa2c21037b",
       "mediaType": "series",
-      "note": "S1E2 out Dec 21; next Dec 28",
+      "note": "S1E3 out Dec 28; next Jan 4, 2027",
       "genre": "Series",
       "status": "now",
       "statusText": "New episodes",
       "score": "",
-      "noteT": "S1E2 out {2026-12-21}; new episode {2026-12-28}",
+      "noteT": "S1E3 out {2026-12-28}; new episode {2027-01-04}",
       "eps": [
-       [
-        1002,
-        "2026-12-21"
-       ],
        [
         1003,
         "2026-12-28"
+       ],
+       [
+        1004,
+        "2027-01-04"
        ]
       ],
       "statusT": "",
@@ -9527,6 +9682,37 @@
       "coming": true,
       "whenKey": 20270006,
       "whenGroup": "January 2027"
+     },
+     {
+      "id": "netflix:free-bert",
+      "t": "Free Bert",
+      "appName": "Netflix",
+      "color": "0xE50914FF",
+      "channelId": "12",
+      "contentId": "81696123",
+      "mediaType": "series",
+      "note": "S2 premieres Jan 28, 2027",
+      "genre": "Comedy",
+      "status": "soon",
+      "statusText": "Jan 28, 2027",
+      "score": "",
+      "noteT": "S2 premieres {2027-01-28}",
+      "eps": [
+       [
+        2001,
+        "2027-01-28"
+       ]
+      ],
+      "statusT": "{2027-01-28}",
+      "poster": "https://image.tmdb.org/t/p/w342/18jsL1sUIDL3ice67KoNkq22K6m.jpg",
+      "backdrop": "https://image.tmdb.org/t/p/w1280/utwGNSLV2mjicTPmYPwOCFfdxs1.jpg",
+      "blurb": "A gloriously messy dad and his equally unfiltered family cause chaos when they try to fit in with the snobby crowd at their elite new school.",
+      "rank": "",
+      "liked": false,
+      "watching": false,
+      "coming": true,
+      "whenKey": 20270028,
+      "whenGroup": "January 2027"
      }
     ]
    },
@@ -9821,12 +10007,12 @@
       "channelId": "31440",
       "contentId": "",
       "mediaType": "series",
-      "note": "S3 filming; date TBA",
+      "note": "S3 filming; expected late 2027 or later, date TBA",
       "genre": "Crime drama",
       "status": "wait",
-      "statusText": "Waiting",
+      "statusText": "2027",
       "score": "81",
-      "noteT": "S3 filming; date TBA",
+      "noteT": "S3 filming; expected late 2027 or later, date TBA",
       "eps": [],
       "statusT": "",
       "poster": "https://image.tmdb.org/t/p/w342/5Xc7WpWsgflfgEMoBlf9TmWhfbH.jpg",
@@ -9835,9 +10021,9 @@
       "rank": "10",
       "liked": false,
       "watching": true,
-      "coming": false,
-      "whenKey": 99999999,
-      "whenGroup": "No date yet"
+      "coming": true,
+      "whenKey": 20271132,
+      "whenGroup": "Sometime in 2027"
      },
      {
       "id": "paramount:ghosts",
@@ -10936,12 +11122,12 @@
       "channelId": "593099",
       "contentId": "",
       "mediaType": "series",
-      "note": "S2E7 out Dec 21; next Jan 4, 2027",
+      "note": "New eps weekly; S2E8 out Jan 4, 2027",
       "genre": "Comedy",
       "status": "now",
       "statusText": "New episodes",
       "score": "",
-      "noteT": "S2E7 out {2026-12-21}; new episode {2027-01-04}",
+      "noteT": "New eps weekly; S2E8 out {2027-01-04}",
       "eps": [
        [
         2007,
@@ -11496,6 +11682,37 @@
       "whenGroup": "No date yet"
      },
      {
+      "id": "prime:mayday",
+      "t": "Mayday",
+      "appName": "Prime Video",
+      "color": "0x00A8E1FF",
+      "channelId": "13",
+      "contentId": "B07SKLW79B",
+      "mediaType": "series",
+      "note": "S27 premieres Jan 25, 2027",
+      "genre": "Documentary, Drama",
+      "status": "soon",
+      "statusText": "Jan 25, 2027",
+      "score": "82",
+      "noteT": "S27 premieres {2027-01-25}",
+      "eps": [
+       [
+        27001,
+        "2027-01-25"
+       ]
+      ],
+      "statusT": "{2027-01-25}",
+      "poster": "https://image.tmdb.org/t/p/w342/hKwz3N2i1CXoUgjNt2P6xG5QdVh.jpg",
+      "backdrop": "https://image.tmdb.org/t/p/w1280/hZ4RNOX5dXpp8bJBHBtc36E5fXp.jpg",
+      "blurb": "Major real-life air disasters are depicted in this series.",
+      "rank": "14",
+      "liked": false,
+      "watching": false,
+      "coming": true,
+      "whenKey": 20270025,
+      "whenGroup": "January 2027"
+     },
+     {
       "id": "prime:finding-your-roots",
       "t": "Finding Your Roots",
       "appName": "Prime Video",
@@ -11519,7 +11736,7 @@
       "poster": "https://image.tmdb.org/t/p/w342/25RJm3FmH8to42K5ZT9cGs6KUhY.jpg",
       "backdrop": "https://image.tmdb.org/t/p/w1280/cs5GXO86r7TqiDhHNI412byxh3a.jpg",
       "blurb": "Henry Louis Gates Jr. traces the family histories of well-known guests.",
-      "rank": "14",
+      "rank": "15",
       "liked": false,
       "watching": false,
       "coming": true,
@@ -11550,7 +11767,7 @@
       "poster": "https://image.tmdb.org/t/p/w342/gTqPOymIn0iBgxAjp497UD2dvZV.jpg",
       "backdrop": "https://image.tmdb.org/t/p/w1280/yeGtmSWxPCnQsyci6Plngy34hqu.jpg",
       "blurb": "A comedic panel show featuring team captains Lee Mack and David Mitchell plus two guests per side, hosted by Rob Brydon (formerly Angus Deayton).",
-      "rank": "15",
+      "rank": "16",
       "liked": false,
       "watching": false,
       "coming": true,
@@ -11585,7 +11802,7 @@
       "poster": "https://image.tmdb.org/t/p/w342/qAuKjGNbcwdhbpxSciak8BFjQ5F.jpg",
       "backdrop": "https://image.tmdb.org/t/p/w1280/qaBwj91q7bx21y4xFAAYHR7wrDL.jpg",
       "blurb": "Life inside a Mississippi Delta strip club, its dancers and its dreamers.",
-      "rank": "16",
+      "rank": "17",
       "liked": false,
       "watching": false,
       "coming": false,
@@ -11616,7 +11833,7 @@
       "poster": "https://image.tmdb.org/t/p/w342/rKnxmir8m5I3RdSTdZr3jaQaCZi.jpg",
       "backdrop": "https://image.tmdb.org/t/p/w1280/AdlDrgoNCDu3naYjZMwmiklBHnV.jpg",
       "blurb": "Created from the novels by award winning crime writer Ann Cleeves, Shetland follows DI Jimmy Perez and his team as they investigate crime within…",
-      "rank": "17",
+      "rank": "18",
       "liked": false,
       "watching": false,
       "coming": false,
@@ -11647,7 +11864,7 @@
       "poster": "https://image.tmdb.org/t/p/w342/nS5uf4MujhmQCYvIiueeJbi7EVZ.jpg",
       "backdrop": "https://image.tmdb.org/t/p/w1280/3G2a4w0oPl3fGfAAyws3YOdCggN.jpg",
       "blurb": "The series follows the fun and endearing Derbez family as they discover new cultures in foreign lands and for the first time – all together and…",
-      "rank": "18",
+      "rank": "19",
       "liked": false,
       "watching": false,
       "coming": false,
@@ -11678,7 +11895,7 @@
       "poster": "https://image.tmdb.org/t/p/w342/bfysfq7JDBWKLpkKPaOU2FpfmB.jpg",
       "backdrop": "https://image.tmdb.org/t/p/w1280/ywEk2WXTXELEAL4LcE6QhduJj09.jpg",
       "blurb": "London police detectives Cassie Stuart and Sunny Khan investigate historic cold cases involving missing persons, murder and long-hidden secrets.",
-      "rank": "19",
+      "rank": "20",
       "liked": false,
       "watching": false,
       "coming": true,
@@ -11945,15 +12162,15 @@
       "channelId": "13",
       "contentId": "B0FC2M1GZN",
       "mediaType": "series",
-      "note": "S2 premieres Dec 28",
+      "note": "S2E3 out Dec 28; series finale",
       "genre": "Documentary, Crime",
       "status": "now",
       "statusText": "New episodes",
       "score": "",
-      "noteT": "S2 premieres {2026-12-28}",
+      "noteT": "S2E3 out {2026-12-28}; series finale",
       "eps": [
        [
-        2001,
+        2003,
         "2026-12-28"
        ]
       ],
