@@ -1,6 +1,6 @@
 {
- "updated": "Tue 12:21 AM",
- "generatedAt": "2026-12-29T08:22:00.053Z",
+ "updated": "Wed 12:22 AM",
+ "generatedAt": "2026-12-30T08:22:31.763Z",
  "sections": [
   {
    "key": "now",
@@ -14,12 +14,12 @@
      "channelId": "31440",
      "contentId": "",
      "mediaType": "series",
-     "note": "S2E9 out Dec 25; next Jan 1, 2027 (season finale)",
+     "note": "S2E9 out Dec 27; next Jan 3, 2027",
      "genre": "Crime",
      "status": "now",
      "statusText": "New episodes",
      "score": "87",
-     "noteT": "S2E9 out {2026-12-25}; new episode {2027-01-01} (season finale)",
+     "noteT": "S2E9 out {2026-12-25}; new episode {2027-01-01}",
      "eps": [
       [
        2009,
@@ -49,20 +49,20 @@
      "channelId": "2285",
      "contentId": "ef31c7e1-cd0f-4e07-848d-1cbfedb50ddf",
      "mediaType": "series",
-     "note": "S6E5 out Dec 22; next Dec 29",
+     "note": "S6E6 out Dec 29; next Jan 5, 2027",
      "genre": "Mystery comedy",
      "status": "now",
      "statusText": "New episodes",
      "score": "86",
-     "noteT": "S6E5 out {2026-12-22}; new episode {2026-12-29}",
+     "noteT": "S6E6 out {2026-12-29}; new episode {2027-01-05}",
      "eps": [
-      [
-       6005,
-       "2026-12-22"
-      ],
       [
        6006,
        "2026-12-29"
+      ],
+      [
+       6007,
+       "2027-01-05"
       ]
      ],
      "statusT": "",
@@ -115,57 +115,26 @@
      "channelId": "551012",
      "contentId": "https%3A%2F%2Ftv.apple.com%2Fus%2Fshow%2Fbad-monkey%2Fumc.cmc.2qoep59s6qukjonprttysfs8x",
      "mediaType": "series",
-     "note": "S2E4 out Dec 22; next Dec 29",
+     "note": "S2E5 out Dec 29; next Jan 5, 2027",
      "genre": "Crime comedy",
      "status": "now",
      "statusText": "New episodes",
      "score": "82",
-     "noteT": "S2E4 out {2026-12-22}; new episode {2026-12-29}",
+     "noteT": "S2E5 out {2026-12-29}; new episode {2027-01-05}",
      "eps": [
-      [
-       2004,
-       "2026-12-22"
-      ],
       [
        2005,
        "2026-12-29"
+      ],
+      [
+       2006,
+       "2027-01-05"
       ]
      ],
      "statusT": "",
      "poster": "https://image.tmdb.org/t/p/w342/6M74FnsJEB2cl6w5tUMKgxvmUSm.jpg",
      "backdrop": "https://image.tmdb.org/t/p/w1280/p9pvP3f2e5IeR6HOwqwumEU38lh.jpg",
      "blurb": "A demoted Florida detective and a severed arm.",
-     "rank": "",
-     "liked": false,
-     "watching": true,
-     "coming": false,
-     "whenKey": 99999999,
-     "whenGroup": ""
-    },
-    {
-     "id": "apple:nocturne",
-     "t": "Nocturne",
-     "appName": "Apple TV",
-     "color": "0x8E8E93FF",
-     "channelId": "551012",
-     "contentId": "https%3A%2F%2Ftv.apple.com%2Fus%2Fshow%2Fnocturne%2Fumc.cmc.4cfsq1juke72zutv5xp0pw3rj",
-     "mediaType": "series",
-     "note": "S1E10 out Dec 22; season finale; renewed for S2",
-     "genre": "Crime thriller",
-     "status": "now",
-     "statusText": "New episodes",
-     "score": "80",
-     "noteT": "S1E10 out {2026-12-22}; season finale; renewed for S2",
-     "eps": [
-      [
-       1010,
-       "2026-12-22"
-      ]
-     ],
-     "statusT": "",
-     "poster": "https://image.tmdb.org/t/p/w342/nyvXVcPnHEwVmqCdzjjCsu1jqhm.jpg",
-     "backdrop": "https://image.tmdb.org/t/p/w1280/sGbaYFECaPLnwSsYijbek9UsTGY.jpg",
-     "blurb": "A detective and a caged serial killer, from Lars Kepler's novels.",
      "rank": "",
      "liked": false,
      "watching": true,
@@ -181,12 +150,12 @@
      "channelId": "61322",
      "contentId": "",
      "mediaType": "series",
-     "note": "S1E1–2 out Dec 25; next Jan 3, 2027, then Sundays to Feb 7, 2027",
+     "note": "S1E2 out Dec 25; next Jan 3, 2027",
      "genre": "Fantasy",
      "status": "now",
      "statusText": "New episodes",
      "score": "77",
-     "noteT": "S1E1–2 out {2026-12-25}; new episode {2027-01-03}, then Sundays to {2027-02-07}",
+     "noteT": "S1E2 out {2026-12-25}; new episode {2027-01-03}",
      "eps": [
       [
        1002,
@@ -477,37 +446,6 @@
     "title": "December",
     "items": [
      {
-      "id": "netflix:mayfair-witches",
-      "t": "Mayfair Witches",
-      "appName": "Netflix",
-      "color": "0xE50914FF",
-      "channelId": "12",
-      "contentId": "81664607",
-      "mediaType": "series",
-      "note": "S3 premieres Dec 30",
-      "genre": "Drama, Sci-Fi/Fantasy",
-      "status": "soon",
-      "statusText": "Dec 30",
-      "score": "73",
-      "noteT": "S3 premieres {2026-12-30}",
-      "eps": [
-       [
-        3001,
-        "2026-12-30"
-       ]
-      ],
-      "statusT": "{2026-12-30}",
-      "poster": "https://image.tmdb.org/t/p/w342/eDl1veju2Hf3tyFmGAedtGXb9Yv.jpg",
-      "backdrop": "https://image.tmdb.org/t/p/w1280/9DHo5qXkG0titQmr2PF92N3aYYk.jpg",
-      "blurb": "An intuitive young neurosurgeon discovers that she is the unlikely heir to a family of witches.",
-      "rank": "",
-      "liked": false,
-      "watching": false,
-      "coming": true,
-      "whenKey": 20261130,
-      "whenGroup": "December"
-     },
-     {
       "id": "paramount:the-day",
       "t": "The Day",
       "appName": "Paramount+",
@@ -568,6 +506,37 @@
       "poster": "https://image.tmdb.org/t/p/w342/3CLcxocShDRiUk2X2HXzjLd7XYF.jpg",
       "backdrop": "https://image.tmdb.org/t/p/w1280/9l76F6xKDf9YQPaHGy24BOtDxdv.jpg",
       "blurb": "A desperate man turns to his estranged twin brother after a tragic accident.",
+      "rank": "",
+      "liked": false,
+      "watching": false,
+      "coming": true,
+      "whenKey": 20270001,
+      "whenGroup": "January 2027"
+     },
+     {
+      "id": "netflix:old-dog-new-tricks",
+      "t": "Old Dog, New Tricks",
+      "appName": "Netflix",
+      "color": "0xE50914FF",
+      "channelId": "12",
+      "contentId": "81711034",
+      "mediaType": "series",
+      "note": "S2 premieres Jan 1, 2027",
+      "genre": "Comedy",
+      "status": "soon",
+      "statusText": "Jan 1, 2027",
+      "score": "",
+      "noteT": "S2 premieres {2027-01-01}",
+      "eps": [
+       [
+        2001,
+        "2027-01-01"
+       ]
+      ],
+      "statusT": "{2027-01-01}",
+      "poster": "https://image.tmdb.org/t/p/w342/UgYg7GY6LYQnGhCmt1PQ7OhwEU.jpg",
+      "backdrop": "https://image.tmdb.org/t/p/w1280/jeua3sqZS9JQkOIBToLm6rvNUn9.jpg",
+      "blurb": "A cash-strapped farm vet takes a job at a fancy pet store for pampered pooches.",
       "rank": "",
       "liked": false,
       "watching": false,
@@ -700,6 +669,37 @@
       "whenGroup": "January 2027"
      },
      {
+      "id": "hulu:baywatch",
+      "t": "Baywatch",
+      "appName": "Hulu",
+      "color": "0x1CE783FF",
+      "channelId": "2285",
+      "contentId": "",
+      "mediaType": "series",
+      "note": "S1 premieres Jan 3, 2027 on Fox; next day on Hulu",
+      "genre": "Drama",
+      "status": "soon",
+      "statusText": "Jan 3, 2027",
+      "score": "",
+      "noteT": "S1 premieres {2027-01-03} on Fox; next day on Hulu",
+      "eps": [
+       [
+        1001,
+        "2027-01-03"
+       ]
+      ],
+      "statusT": "{2027-01-03}",
+      "poster": "https://image.tmdb.org/t/p/w342/hUI8AmPxJL7k4f2reMBfENWMyS7.jpg",
+      "backdrop": "https://image.tmdb.org/t/p/w1280/eluOJSTid4jF0euYK9AErDw8kLY.jpg",
+      "blurb": "Hobie Buchannon leads a new generation of Malibu lifeguards in this reboot.",
+      "rank": "",
+      "liked": false,
+      "watching": false,
+      "coming": true,
+      "whenKey": 20270003,
+      "whenGroup": "January 2027"
+     },
+     {
       "id": "prime:unforgotten",
       "t": "Unforgotten",
       "appName": "Prime Video",
@@ -731,6 +731,37 @@
       "whenGroup": "January 2027"
      },
      {
+      "id": "netflix:the-countess-of-monte-cristo",
+      "t": "The Countess of Monte Cristo",
+      "appName": "Netflix",
+      "color": "0xE50914FF",
+      "channelId": "12",
+      "contentId": "",
+      "mediaType": "series",
+      "note": "S1 premieres Jan 4, 2027",
+      "genre": "Period drama",
+      "status": "soon",
+      "statusText": "Jan 4, 2027",
+      "score": "",
+      "noteT": "S1 premieres {2027-01-04}",
+      "eps": [
+       [
+        1001,
+        "2027-01-04"
+       ]
+      ],
+      "statusT": "{2027-01-04}",
+      "poster": "https://image.tmdb.org/t/p/w342/kP9cHyXykyLSaE4ljYi1iIHWnJH.jpg",
+      "backdrop": "https://image.tmdb.org/t/p/w1280/5xVEbrVXRzu1faL255ljFAPQ19.jpg",
+      "blurb": "In 1815, Mercédès vows revenge on those who wrongfully imprisoned her fiancé.",
+      "rank": "",
+      "liked": false,
+      "watching": false,
+      "coming": true,
+      "whenKey": 20270004,
+      "whenGroup": "January 2027"
+     },
+     {
       "id": "hbomax:silent-witness",
       "t": "Silent Witness",
       "appName": "HBO Max",
@@ -759,6 +790,41 @@
       "watching": false,
       "coming": true,
       "whenKey": 20270004,
+      "whenGroup": "January 2027"
+     },
+     {
+      "id": "netflix:best-medicine",
+      "t": "Best Medicine",
+      "appName": "Netflix",
+      "color": "0xE50914FF",
+      "channelId": "12",
+      "contentId": "82623340",
+      "mediaType": "series",
+      "note": "S2E11 out Jan 5, 2027",
+      "genre": "Comedy, Drama",
+      "status": "soon",
+      "statusText": "Jan 5, 2027",
+      "score": "",
+      "noteT": "S2E11 out {2027-01-05}",
+      "eps": [
+       [
+        2010,
+        "2026-12-08"
+       ],
+       [
+        2011,
+        "2027-01-05"
+       ]
+      ],
+      "statusT": "{2027-01-05}",
+      "poster": "https://image.tmdb.org/t/p/w342/gRf2g2iR8j2uMlClrNTaiHbrZ6c.jpg",
+      "backdrop": "https://image.tmdb.org/t/p/w1280/fRi1Qf51rtFzrYM3gvl9ihGjT5Q.jpg",
+      "blurb": "A brilliant but brusque Boston surgeon becomes the doctor in a small East Coast town.",
+      "rank": "",
+      "liked": false,
+      "watching": false,
+      "coming": true,
+      "whenKey": 20270005,
       "whenGroup": "January 2027"
      },
      {
@@ -921,6 +987,68 @@
       "whenGroup": "January 2027"
      },
      {
+      "id": "hulu:the-rookie-north",
+      "t": "The Rookie North",
+      "appName": "Hulu",
+      "color": "0x1CE783FF",
+      "channelId": "2285",
+      "contentId": "",
+      "mediaType": "series",
+      "note": "S1 premieres Jan 6, 2027 on ABC; next day on Hulu",
+      "genre": "Crime, Drama",
+      "status": "soon",
+      "statusText": "Jan 6, 2027",
+      "score": "",
+      "noteT": "S1 premieres {2027-01-06} on ABC; next day on Hulu",
+      "eps": [
+       [
+        1001,
+        "2027-01-06"
+       ]
+      ],
+      "statusT": "{2027-01-06}",
+      "poster": "https://image.tmdb.org/t/p/w342/sV0mXOnlFTAxUZqwyztAA4BR7ed.jpg",
+      "backdrop": "https://image.tmdb.org/t/p/w1280/6BraszK0DT10MpqwPSxockIHVuD.jpg",
+      "blurb": "After a violent home invasion, Alex Holland starts over as a police rookie in Washington's Pierce County.",
+      "rank": "",
+      "liked": false,
+      "watching": false,
+      "coming": true,
+      "whenKey": 20270006,
+      "whenGroup": "January 2027"
+     },
+     {
+      "id": "hulu:portraits-of-delusion",
+      "t": "Portraits of Delusion",
+      "appName": "Hulu",
+      "color": "0x1CE783FF",
+      "channelId": "2285",
+      "contentId": "",
+      "mediaType": "series",
+      "note": "S1 premieres Jan 6, 2027 (4 eps); finale Jan 20, 2027",
+      "genre": "Mystery, Drama",
+      "status": "soon",
+      "statusText": "Jan 6, 2027",
+      "score": "",
+      "noteT": "S1 premieres {2027-01-06} (4 eps); finale {2027-01-20}",
+      "eps": [
+       [
+        1004,
+        "2027-01-06"
+       ]
+      ],
+      "statusT": "{2027-01-06}",
+      "poster": "https://image.tmdb.org/t/p/w342/QMzeizR8N7De1oGYrNpM8eJAkZ.jpg",
+      "backdrop": "https://image.tmdb.org/t/p/w1280/f2rsjNgROcPp5OxH0WecRQeBdAJ.jpg",
+      "blurb": "In 1935 Korea, a painter takes a commission to portray a mysterious, reclusive hotel owner.",
+      "rank": "",
+      "liked": false,
+      "watching": false,
+      "coming": true,
+      "whenKey": 20270006,
+      "whenGroup": "January 2027"
+     },
+     {
       "id": "netflix:the-body-at-the-mansion",
       "t": "The Body at the Mansion",
       "appName": "Netflix",
@@ -944,37 +1072,6 @@
       "poster": "https://image.tmdb.org/t/p/w342/gvUH2cxXjXzAKPviXr7tHfD4n2N.jpg",
       "backdrop": "https://image.tmdb.org/t/p/w1280/iRh77kBK9cxi7RBjkSKC1HPEJmL.jpg",
       "blurb": "A look at the 2011 death of Rebecca Zahau at a Coronado mansion.",
-      "rank": "",
-      "liked": false,
-      "watching": false,
-      "coming": true,
-      "whenKey": 20270006,
-      "whenGroup": "January 2027"
-     },
-     {
-      "id": "prime:baywatch",
-      "t": "Baywatch",
-      "appName": "Prime Video",
-      "color": "0x00A8E1FF",
-      "channelId": "13",
-      "contentId": "B0HF6ZFPNJ",
-      "mediaType": "series",
-      "note": "S1 premieres Jan 6, 2027",
-      "genre": "Drama",
-      "status": "soon",
-      "statusText": "Jan 6, 2027",
-      "score": "",
-      "noteT": "S1 premieres {2027-01-06}",
-      "eps": [
-       [
-        1001,
-        "2027-01-06"
-       ]
-      ],
-      "statusT": "{2027-01-06}",
-      "poster": "https://image.tmdb.org/t/p/w342/rZl6qtrjklEOhT5XmyxQFKhFEcZ.jpg",
-      "backdrop": "https://image.tmdb.org/t/p/w1280/eluOJSTid4jF0euYK9AErDw8kLY.jpg",
-      "blurb": "Hobie Buchannon leads a new generation of Malibu lifeguards in this reboot.",
       "rank": "",
       "liked": false,
       "watching": false,
@@ -1437,6 +1534,41 @@
       "whenGroup": "January 2027"
      },
      {
+      "id": "paramount:ncis-new-york",
+      "t": "NCIS: New York",
+      "appName": "Paramount+",
+      "color": "0x0064FFFF",
+      "channelId": "31440",
+      "contentId": "",
+      "mediaType": "series",
+      "note": "S1E9 out Jan 12, 2027",
+      "genre": "Crime, Drama",
+      "status": "soon",
+      "statusText": "Jan 12, 2027",
+      "score": "",
+      "noteT": "S1E9 out {2027-01-12}",
+      "eps": [
+       [
+        1008,
+        "2026-12-08"
+       ],
+       [
+        1009,
+        "2027-01-12"
+       ]
+      ],
+      "statusT": "{2027-01-12}",
+      "poster": "https://image.tmdb.org/t/p/w342/ifmi1Rr9v2qckSsxhNiQIVLE51p.jpg",
+      "backdrop": "https://image.tmdb.org/t/p/w1280/wLL8oRsz9XGFQpnCpgi8S0Pj6sO.jpg",
+      "blurb": "Sam Hanna returns home to the New York field office and teams with a roguish new partner.",
+      "rank": "",
+      "liked": false,
+      "watching": false,
+      "coming": true,
+      "whenKey": 20270012,
+      "whenGroup": "January 2027"
+     },
+     {
       "id": "prime:finding-your-roots",
       "t": "Finding Your Roots",
       "appName": "Prime Video",
@@ -1460,6 +1592,76 @@
       "poster": "https://image.tmdb.org/t/p/w342/25RJm3FmH8to42K5ZT9cGs6KUhY.jpg",
       "backdrop": "https://image.tmdb.org/t/p/w1280/cs5GXO86r7TqiDhHNI412byxh3a.jpg",
       "blurb": "Henry Louis Gates Jr. traces the family histories of well-known guests.",
+      "rank": "",
+      "liked": false,
+      "watching": false,
+      "coming": true,
+      "whenKey": 20270012,
+      "whenGroup": "January 2027"
+     },
+     {
+      "id": "paramount:ncis",
+      "t": "NCIS",
+      "appName": "Paramount+",
+      "color": "0x0064FFFF",
+      "channelId": "31440",
+      "contentId": "",
+      "mediaType": "series",
+      "note": "S24E9 out Jan 12, 2027",
+      "genre": "Crime, Drama",
+      "status": "soon",
+      "statusText": "Jan 12, 2027",
+      "score": "76",
+      "noteT": "S24E9 out {2027-01-12}",
+      "eps": [
+       [
+        24008,
+        "2026-12-08"
+       ],
+       [
+        24009,
+        "2027-01-12"
+       ]
+      ],
+      "statusT": "{2027-01-12}",
+      "poster": "https://image.tmdb.org/t/p/w342/y4fGncqELtnvRQuwSpuH8LncZqU.jpg",
+      "backdrop": "https://image.tmdb.org/t/p/w1280/rHKRZCBpDFSNc45kzyf665LJYp3.jpg",
+      "blurb": "From murder and espionage to terrorism and stolen submarines, a team of special agents investigates any crime that has any connection to Navy and…",
+      "rank": "",
+      "liked": false,
+      "watching": false,
+      "coming": true,
+      "whenKey": 20270012,
+      "whenGroup": "January 2027"
+     },
+     {
+      "id": "paramount:ncis-origins",
+      "t": "NCIS: Origins",
+      "appName": "Paramount+",
+      "color": "0x0064FFFF",
+      "channelId": "31440",
+      "contentId": "",
+      "mediaType": "series",
+      "note": "S3E9 out Jan 12, 2027",
+      "genre": "Crime, Drama",
+      "status": "soon",
+      "statusText": "Jan 12, 2027",
+      "score": "75",
+      "noteT": "S3E9 out {2027-01-12}",
+      "eps": [
+       [
+        3008,
+        "2026-12-08"
+       ],
+       [
+        3009,
+        "2027-01-12"
+       ]
+      ],
+      "statusT": "{2027-01-12}",
+      "poster": "https://image.tmdb.org/t/p/w342/rntvbFEFReEHTkFwbSHhsLwilpO.jpg",
+      "backdrop": "https://image.tmdb.org/t/p/w1280/mxq7PO5QCIqBEeU09xfthxx7wGY.jpg",
+      "blurb": "In 1991, years prior to the events of NCIS, Leroy Jethro Gibbs starts his career as a newly minted special agent at the fledgling NCIS Camp…",
       "rank": "",
       "liked": false,
       "watching": false,
@@ -2290,6 +2492,37 @@
       "poster": "https://image.tmdb.org/t/p/w342/44eV71c9WtmVTpf6jDA8lo3H5a4.jpg",
       "backdrop": "https://image.tmdb.org/t/p/w1280/bFZ86ojcvPLtl7DNQEWm3L2GG6O.jpg",
       "blurb": "A businessman offers gold to anyone who can prove a true ghost story.",
+      "rank": "",
+      "liked": false,
+      "watching": false,
+      "coming": true,
+      "whenKey": 20270027,
+      "whenGroup": "January 2027"
+     },
+     {
+      "id": "netflix:blood-coast",
+      "t": "Blood Coast",
+      "appName": "Netflix",
+      "color": "0xE50914FF",
+      "channelId": "12",
+      "contentId": "81462496",
+      "mediaType": "series",
+      "note": "S3 premieres Jan 27, 2027",
+      "genre": "Crime drama",
+      "status": "soon",
+      "statusText": "Jan 27, 2027",
+      "score": "73",
+      "noteT": "S3 premieres {2027-01-27}",
+      "eps": [
+       [
+        3001,
+        "2027-01-27"
+       ]
+      ],
+      "statusT": "{2027-01-27}",
+      "poster": "https://image.tmdb.org/t/p/w342/pKvpiFL4pxrixwpHg77s9oQqfNl.jpg",
+      "backdrop": "https://image.tmdb.org/t/p/w1280/vINfddqZKlEsOzDpDfnHrrEAaH1.jpg",
+      "blurb": "A rogue police captain and his daredevil team take on drug dealers in Marseille.",
       "rank": "",
       "liked": false,
       "watching": false,
@@ -3347,6 +3580,37 @@
       "whenGroup": "No date yet"
      },
      {
+      "id": "apple:nocturne",
+      "t": "Nocturne",
+      "appName": "Apple TV",
+      "color": "0x8E8E93FF",
+      "channelId": "551012",
+      "contentId": "https%3A%2F%2Ftv.apple.com%2Fus%2Fshow%2Fnocturne%2Fumc.cmc.4cfsq1juke72zutv5xp0pw3rj",
+      "mediaType": "series",
+      "note": "S1 finale aired Dec 22; renewed for S2, date TBA",
+      "genre": "Crime thriller",
+      "status": "wait",
+      "statusText": "Waiting",
+      "score": "80",
+      "noteT": "S1 finale aired {2026-12-22}; renewed for S2, date TBA",
+      "eps": [
+       [
+        1010,
+        "2026-12-22"
+       ]
+      ],
+      "statusT": "",
+      "poster": "https://image.tmdb.org/t/p/w342/nyvXVcPnHEwVmqCdzjjCsu1jqhm.jpg",
+      "backdrop": "https://image.tmdb.org/t/p/w1280/sGbaYFECaPLnwSsYijbek9UsTGY.jpg",
+      "blurb": "A detective and a caged serial killer, from Lars Kepler's novels.",
+      "rank": "",
+      "liked": false,
+      "watching": true,
+      "coming": false,
+      "whenKey": 99999999,
+      "whenGroup": "No date yet"
+     },
+     {
       "id": "paramount:tulsa-king",
       "t": "Tulsa King",
       "appName": "Paramount+",
@@ -3424,24 +3688,20 @@
       "channelId": "31440",
       "contentId": "",
       "mediaType": "series",
-      "note": "S4E6 out Dec 25; next Jan 1, 2027, then Fridays; series finale Jan 22, 2027",
+      "note": "S4E6 out Dec 27; next Jan 3, 2027",
       "genre": "Thriller",
       "status": "now",
       "statusText": "New episodes",
       "score": "87",
-      "noteT": "S4E6 out {2026-12-25}; new episode {2027-01-01}, then Fridays; series finale {2027-01-22}",
+      "noteT": "S4E6 out {2026-12-27}; new episode {2027-01-03}",
       "eps": [
        [
         4006,
-        "2026-12-25"
+        "2026-12-27"
        ],
        [
         4007,
-        "2027-01-01"
-       ],
-       [
-        4007,
-        "2027-01-22"
+        "2027-01-03"
        ]
       ],
       "statusT": "",
@@ -4325,12 +4585,12 @@
       "channelId": "31440",
       "contentId": "",
       "mediaType": "series",
-      "note": "New eps weekly; S24E9 out Jan 12, 2027",
+      "note": "S24E9 out Jan 12, 2027",
       "genre": "Crime, Drama",
-      "status": "now",
-      "statusText": "New episodes",
+      "status": "soon",
+      "statusText": "Jan 12, 2027",
       "score": "76",
-      "noteT": "New eps weekly; S24E9 out {2027-01-12}",
+      "noteT": "S24E9 out {2027-01-12}",
       "eps": [
        [
         24008,
@@ -4341,16 +4601,16 @@
         "2027-01-12"
        ]
       ],
-      "statusT": "",
+      "statusT": "{2027-01-12}",
       "poster": "https://image.tmdb.org/t/p/w342/y4fGncqELtnvRQuwSpuH8LncZqU.jpg",
       "backdrop": "https://image.tmdb.org/t/p/w1280/rHKRZCBpDFSNc45kzyf665LJYp3.jpg",
       "blurb": "From murder and espionage to terrorism and stolen submarines, a team of special agents investigates any crime that has any connection to Navy and…",
       "rank": "",
       "liked": false,
       "watching": false,
-      "coming": false,
-      "whenKey": 99999999,
-      "whenGroup": ""
+      "coming": true,
+      "whenKey": 20270012,
+      "whenGroup": "January 2027"
      },
      {
       "id": "paramount:tracker",
@@ -4430,12 +4690,12 @@
       "channelId": "31440",
       "contentId": "",
       "mediaType": "series",
-      "note": "New eps weekly; S3E9 out Jan 12, 2027",
+      "note": "S3E9 out Jan 12, 2027",
       "genre": "Crime, Drama",
-      "status": "now",
-      "statusText": "New episodes",
+      "status": "soon",
+      "statusText": "Jan 12, 2027",
       "score": "75",
-      "noteT": "New eps weekly; S3E9 out {2027-01-12}",
+      "noteT": "S3E9 out {2027-01-12}",
       "eps": [
        [
         3008,
@@ -4446,16 +4706,16 @@
         "2027-01-12"
        ]
       ],
-      "statusT": "",
+      "statusT": "{2027-01-12}",
       "poster": "https://image.tmdb.org/t/p/w342/rntvbFEFReEHTkFwbSHhsLwilpO.jpg",
       "backdrop": "https://image.tmdb.org/t/p/w1280/mxq7PO5QCIqBEeU09xfthxx7wGY.jpg",
       "blurb": "In 1991, years prior to the events of NCIS, Leroy Jethro Gibbs starts his career as a newly minted special agent at the fledgling NCIS Camp…",
       "rank": "",
       "liked": false,
       "watching": false,
-      "coming": false,
-      "whenKey": 99999999,
-      "whenGroup": ""
+      "coming": true,
+      "whenKey": 20270012,
+      "whenGroup": "January 2027"
      },
      {
       "id": "prime:unforgotten",
@@ -4487,37 +4747,6 @@
       "coming": true,
       "whenKey": 20270003,
       "whenGroup": "January 2027"
-     },
-     {
-      "id": "apple:timberlake",
-      "t": "TIMBERLAKE",
-      "appName": "Apple TV",
-      "color": "0x8E8E93FF",
-      "channelId": "551012",
-      "contentId": "https%3A%2F%2Ftv.apple.com%2Fus%2Fshow%2Ftimberlake%2Fumc.cmc.4v3f5oodan8l5jvjcj6lo8j34",
-      "mediaType": "series",
-      "note": "S1E4 out Dec 22; series finale",
-      "genre": "Documentary",
-      "status": "now",
-      "statusText": "New episodes",
-      "score": "",
-      "noteT": "S1E4 out {2026-12-22}; series finale",
-      "eps": [
-       [
-        1004,
-        "2026-12-22"
-       ]
-      ],
-      "statusT": "",
-      "poster": "https://image.tmdb.org/t/p/w342/AiiQODMn4rRUOCrIYEABnKyqbnD.jpg",
-      "backdrop": "https://image.tmdb.org/t/p/w1280/S4KxeAJ91j3PFZCQ2RYEs8BVQJ.jpg",
-      "blurb": "Justin Timberlake looks back on three decades of fame and scrutiny.",
-      "rank": "",
-      "liked": false,
-      "watching": false,
-      "coming": false,
-      "whenKey": 99999999,
-      "whenGroup": ""
      },
      {
       "id": "hbomax:it-s-florida-man",
@@ -4562,17 +4791,13 @@
       "channelId": "61322",
       "contentId": "11868464-47e6-4884-88b3-f4c1e98340b9",
       "mediaType": "series",
-      "note": "S1E5 out Dec 22; next Dec 29",
+      "note": "S1E6 out Dec 29; season finale",
       "genre": "Documentary",
       "status": "now",
       "statusText": "New episodes",
       "score": "",
-      "noteT": "S1E5 out {2026-12-22}; new episode {2026-12-29}",
+      "noteT": "S1E6 out {2026-12-29}; season finale",
       "eps": [
-       [
-        1005,
-        "2026-12-22"
-       ],
        [
         1006,
         "2026-12-29"
@@ -4582,37 +4807,6 @@
       "poster": "https://image.tmdb.org/t/p/w342/7fglRzOmgptsQlzqYHaFkG50Bqs.jpg",
       "backdrop": "https://image.tmdb.org/t/p/w1280/naXQzzeKTff6hSKXe4KhfqFoGjo.jpg",
       "blurb": "Exploring murder cases from across the country, in which simmering resentments and personal vendettas in the workplace escalate to a lethal place.",
-      "rank": "",
-      "liked": false,
-      "watching": false,
-      "coming": false,
-      "whenKey": 99999999,
-      "whenGroup": ""
-     },
-     {
-      "id": "hbomax:deadly-women-2-0",
-      "t": "Deadly Women 2.0",
-      "appName": "HBO Max",
-      "color": "0x7B2CFFFF",
-      "channelId": "61322",
-      "contentId": "b7fbf86d-3e39-40c6-97c1-5ea75ffe7797",
-      "mediaType": "series",
-      "note": "S1E7 out Dec 22; season finale",
-      "genre": "Series",
-      "status": "now",
-      "statusText": "New episodes",
-      "score": "",
-      "noteT": "S1E7 out {2026-12-22}; season finale",
-      "eps": [
-       [
-        1007,
-        "2026-12-22"
-       ]
-      ],
-      "statusT": "",
-      "poster": "https://image.tmdb.org/t/p/w342/kpDNvCWvWGnaCE5yYLpuIJ1OUQD.jpg",
-      "backdrop": "https://image.tmdb.org/t/p/w1280/rjnc9guLqVYrTf3BDyoiO8JjrUe.jpg",
-      "blurb": "Real police footage unveils the twisted motives and dark desires that drive ordinary women to murder.",
       "rank": "",
       "liked": false,
       "watching": false,
@@ -4753,64 +4947,29 @@
       "whenGroup": ""
      },
      {
-      "id": "hulu:true-tales-of-the-mob",
-      "t": "True Tales of the Mob",
+      "id": "hulu:animal-oddballs",
+      "t": "Animal Oddballs",
       "appName": "Hulu",
       "color": "0x1CE783FF",
       "channelId": "2285",
-      "contentId": "4d905e87-fec1-400b-b039-bb6a893a4b30",
+      "contentId": "b1a88d9a-5830-4485-a721-ec4638fe8e0e",
       "mediaType": "series",
-      "note": "S1E8 out Dec 22; season finale",
-      "genre": "Crime",
+      "note": "S1E3 out Dec 27; series finale",
+      "genre": "Documentary",
       "status": "now",
       "statusText": "New episodes",
       "score": "",
-      "noteT": "S1E8 out {2026-12-22}; season finale",
+      "noteT": "S1E3 out {2026-12-27}; series finale",
       "eps": [
        [
-        1008,
-        "2026-12-22"
+        1003,
+        "2026-12-27"
        ]
       ],
       "statusT": "",
-      "poster": "https://image.tmdb.org/t/p/w342/9Mua8NhzIjedcJhXA3bu0n5NGR5.jpg",
-      "backdrop": "https://image.tmdb.org/t/p/w1280/3CttqwZMPDICm4aheq1PrLnrV3W.jpg",
-      "blurb": "These are the real stories of life and death on the mean streets.",
-      "rank": "",
-      "liked": false,
-      "watching": false,
-      "coming": false,
-      "whenKey": 99999999,
-      "whenGroup": ""
-     },
-     {
-      "id": "netflix:best-medicine",
-      "t": "Best Medicine",
-      "appName": "Netflix",
-      "color": "0xE50914FF",
-      "channelId": "12",
-      "contentId": "82623340",
-      "mediaType": "series",
-      "note": "New eps weekly; S2E11 out Jan 5, 2027",
-      "genre": "Comedy, Drama",
-      "status": "now",
-      "statusText": "New episodes",
-      "score": "",
-      "noteT": "New eps weekly; S2E11 out {2027-01-05}",
-      "eps": [
-       [
-        2010,
-        "2026-12-08"
-       ],
-       [
-        2011,
-        "2027-01-05"
-       ]
-      ],
-      "statusT": "",
-      "poster": "https://image.tmdb.org/t/p/w342/gRf2g2iR8j2uMlClrNTaiHbrZ6c.jpg",
-      "backdrop": "https://image.tmdb.org/t/p/w1280/fRi1Qf51rtFzrYM3gvl9ihGjT5Q.jpg",
-      "blurb": "A brilliant but brusque Boston surgeon becomes the doctor in a small East Coast town.",
+      "poster": "https://image.tmdb.org/t/p/w342/aE1K5oMLprf5IjtHnB0tr9GoEs5.jpg",
+      "backdrop": "https://image.tmdb.org/t/p/w1280/dlMG8mNyWiRQHWfDx7rXL3pspZg.jpg",
+      "blurb": "Ryan Reynolds shines a spotlight on nature’s quirkiest creatures and their oddball behavior, proving there’s more than one way to thrive in the wild.",
       "rank": "",
       "liked": false,
       "watching": false,
@@ -4826,61 +4985,26 @@
       "channelId": "31440",
       "contentId": "",
       "mediaType": "series",
-      "note": "S6E15 out Dec 22; next Dec 29",
+      "note": "S6E16 out Dec 29; next Jan 5, 2027",
       "genre": "Drama",
       "status": "now",
       "statusText": "New episodes",
       "score": "",
-      "noteT": "S6E15 out {2026-12-22}; new episode {2026-12-29}",
+      "noteT": "S6E16 out {2026-12-29}; new episode {2027-01-05}",
       "eps": [
-       [
-        6015,
-        "2026-12-22"
-       ],
        [
         6016,
         "2026-12-29"
+       ],
+       [
+        6017,
+        "2027-01-05"
        ]
       ],
       "statusT": "",
       "poster": "https://image.tmdb.org/t/p/w342/c2sBZga1A6cQnKfsDjSXddhmkad.jpg",
       "backdrop": "https://image.tmdb.org/t/p/w1280/m4Ll8IKd5EFtyECqQjxiMMl4hjs.jpg",
       "blurb": "A spinoff of \"The Oval,\" follows Ruth Truesdale as she's forced to play nice with a scandalous religious cult of powerful sex crazed fanatics in…",
-      "rank": "",
-      "liked": false,
-      "watching": false,
-      "coming": false,
-      "whenKey": 99999999,
-      "whenGroup": ""
-     },
-     {
-      "id": "paramount:ncis-new-york",
-      "t": "NCIS: New York",
-      "appName": "Paramount+",
-      "color": "0x0064FFFF",
-      "channelId": "31440",
-      "contentId": "",
-      "mediaType": "series",
-      "note": "New eps weekly; S1E9 out Jan 12, 2027",
-      "genre": "Crime, Drama",
-      "status": "now",
-      "statusText": "New episodes",
-      "score": "",
-      "noteT": "New eps weekly; S1E9 out {2027-01-12}",
-      "eps": [
-       [
-        1008,
-        "2026-12-08"
-       ],
-       [
-        1009,
-        "2027-01-12"
-       ]
-      ],
-      "statusT": "",
-      "poster": "https://image.tmdb.org/t/p/w342/ifmi1Rr9v2qckSsxhNiQIVLE51p.jpg",
-      "backdrop": "https://image.tmdb.org/t/p/w1280/wLL8oRsz9XGFQpnCpgi8S0Pj6sO.jpg",
-      "blurb": "Sam Hanna returns home to the New York field office and teams with a roguish new partner.",
       "rank": "",
       "liked": false,
       "watching": false,
@@ -6265,6 +6389,37 @@
       "whenGroup": "No date yet"
      },
      {
+      "id": "apple:timberlake",
+      "t": "TIMBERLAKE",
+      "appName": "Apple TV",
+      "color": "0x8E8E93FF",
+      "channelId": "551012",
+      "contentId": "https%3A%2F%2Ftv.apple.com%2Fus%2Fshow%2Ftimberlake%2Fumc.cmc.4v3f5oodan8l5jvjcj6lo8j34",
+      "mediaType": "series",
+      "note": "Complete; finale aired Dec 22",
+      "genre": "Documentary",
+      "status": "done",
+      "statusText": "Ready to binge",
+      "score": "",
+      "noteT": "Complete; finale aired {2026-12-22}",
+      "eps": [
+       [
+        1004,
+        "2026-12-22"
+       ]
+      ],
+      "statusT": "",
+      "poster": "https://image.tmdb.org/t/p/w342/AiiQODMn4rRUOCrIYEABnKyqbnD.jpg",
+      "backdrop": "https://image.tmdb.org/t/p/w1280/S4KxeAJ91j3PFZCQ2RYEs8BVQJ.jpg",
+      "blurb": "Justin Timberlake looks back on three decades of fame and scrutiny.",
+      "rank": "",
+      "liked": false,
+      "watching": false,
+      "coming": false,
+      "whenKey": 99999999,
+      "whenGroup": ""
+     },
+     {
       "id": "hbomax:breaking-alcatraz-new-evidence",
       "t": "Breaking Alcatraz: New Evidence",
       "appName": "HBO Max",
@@ -6653,20 +6808,20 @@
       "channelId": "551012",
       "contentId": "https%3A%2F%2Ftv.apple.com%2Fus%2Fshow%2Fbad-monkey%2Fumc.cmc.2qoep59s6qukjonprttysfs8x",
       "mediaType": "series",
-      "note": "S2E4 out Dec 22; next Dec 29",
+      "note": "S2E5 out Dec 29; next Jan 5, 2027",
       "genre": "Crime comedy",
       "status": "now",
       "statusText": "New episodes",
       "score": "82",
-      "noteT": "S2E4 out {2026-12-22}; new episode {2026-12-29}",
+      "noteT": "S2E5 out {2026-12-29}; new episode {2027-01-05}",
       "eps": [
-       [
-        2004,
-        "2026-12-22"
-       ],
        [
         2005,
         "2026-12-29"
+       ],
+       [
+        2006,
+        "2027-01-05"
        ]
       ],
       "statusT": "",
@@ -6714,12 +6869,12 @@
       "channelId": "551012",
       "contentId": "https%3A%2F%2Ftv.apple.com%2Fus%2Fshow%2Fnocturne%2Fumc.cmc.4cfsq1juke72zutv5xp0pw3rj",
       "mediaType": "series",
-      "note": "S1E10 out Dec 22; season finale; renewed for S2",
+      "note": "S1 finale aired Dec 22; renewed for S2, date TBA",
       "genre": "Crime thriller",
-      "status": "now",
-      "statusText": "New episodes",
+      "status": "wait",
+      "statusText": "Waiting",
       "score": "80",
-      "noteT": "S1E10 out {2026-12-22}; season finale; renewed for S2",
+      "noteT": "S1 finale aired {2026-12-22}; renewed for S2, date TBA",
       "eps": [
        [
         1010,
@@ -6735,7 +6890,7 @@
       "watching": true,
       "coming": false,
       "whenKey": 99999999,
-      "whenGroup": ""
+      "whenGroup": "No date yet"
      },
      {
       "id": "apple:the-morning-show",
@@ -6802,12 +6957,12 @@
       "channelId": "551012",
       "contentId": "https%3A%2F%2Ftv.apple.com%2Fus%2Fshow%2Ftimberlake%2Fumc.cmc.4v3f5oodan8l5jvjcj6lo8j34",
       "mediaType": "series",
-      "note": "S1E4 out Dec 22; series finale",
+      "note": "Complete; finale aired Dec 22",
       "genre": "Documentary",
-      "status": "now",
-      "statusText": "New episodes",
+      "status": "done",
+      "statusText": "Ready to binge",
       "score": "",
-      "noteT": "S1E4 out {2026-12-22}; series finale",
+      "noteT": "Complete; finale aired {2026-12-22}",
       "eps": [
        [
         1004,
@@ -7545,12 +7700,12 @@
       "channelId": "61322",
       "contentId": "",
       "mediaType": "series",
-      "note": "S1E1–2 out Dec 25; next Jan 3, 2027, then Sundays to Feb 7, 2027",
+      "note": "S1E2 out Dec 25; next Jan 3, 2027",
       "genre": "Fantasy",
       "status": "now",
       "statusText": "New episodes",
       "score": "77",
-      "noteT": "S1E1–2 out {2026-12-25}; new episode {2027-01-03}, then Sundays to {2027-02-07}",
+      "noteT": "S1E2 out {2026-12-25}; new episode {2027-01-03}",
       "eps": [
        [
         1002,
@@ -7739,17 +7894,13 @@
       "channelId": "61322",
       "contentId": "11868464-47e6-4884-88b3-f4c1e98340b9",
       "mediaType": "series",
-      "note": "S1E5 out Dec 22; next Dec 29",
+      "note": "S1E6 out Dec 29; season finale",
       "genre": "Documentary",
       "status": "now",
       "statusText": "New episodes",
       "score": "",
-      "noteT": "S1E5 out {2026-12-22}; new episode {2026-12-29}",
+      "noteT": "S1E6 out {2026-12-29}; season finale",
       "eps": [
-       [
-        1005,
-        "2026-12-22"
-       ],
        [
         1006,
         "2026-12-29"
@@ -7774,12 +7925,12 @@
       "channelId": "61322",
       "contentId": "b7fbf86d-3e39-40c6-97c1-5ea75ffe7797",
       "mediaType": "series",
-      "note": "S1E7 out Dec 22; season finale",
+      "note": "S1 finale aired Dec 22; next season TBA",
       "genre": "Series",
-      "status": "now",
-      "statusText": "New episodes",
+      "status": "wait",
+      "statusText": "Waiting",
       "score": "",
-      "noteT": "S1E7 out {2026-12-22}; season finale",
+      "noteT": "S1 finale aired {2026-12-22}; next season TBA",
       "eps": [
        [
         1007,
@@ -7795,7 +7946,7 @@
       "watching": false,
       "coming": false,
       "whenKey": 99999999,
-      "whenGroup": ""
+      "whenGroup": "No date yet"
      },
      {
       "id": "hbomax:my-favorite-murder",
@@ -8157,20 +8308,20 @@
       "channelId": "2285",
       "contentId": "ef31c7e1-cd0f-4e07-848d-1cbfedb50ddf",
       "mediaType": "series",
-      "note": "S6E5 out Dec 22; next Dec 29",
+      "note": "S6E6 out Dec 29; next Jan 5, 2027",
       "genre": "Mystery comedy",
       "status": "now",
       "statusText": "New episodes",
       "score": "86",
-      "noteT": "S6E5 out {2026-12-22}; new episode {2026-12-29}",
+      "noteT": "S6E6 out {2026-12-29}; new episode {2027-01-05}",
       "eps": [
-       [
-        6005,
-        "2026-12-22"
-       ],
        [
         6006,
         "2026-12-29"
+       ],
+       [
+        6007,
+        "2027-01-05"
        ]
       ],
       "statusT": "",
@@ -8698,12 +8849,12 @@
       "channelId": "2285",
       "contentId": "4d905e87-fec1-400b-b039-bb6a893a4b30",
       "mediaType": "series",
-      "note": "S1E8 out Dec 22; season finale",
+      "note": "S1 finale aired Dec 22; next season TBA",
       "genre": "Crime",
-      "status": "now",
-      "statusText": "New episodes",
+      "status": "wait",
+      "statusText": "Waiting",
       "score": "",
-      "noteT": "S1E8 out {2026-12-22}; season finale",
+      "noteT": "S1 finale aired {2026-12-22}; next season TBA",
       "eps": [
        [
         1008,
@@ -8719,7 +8870,7 @@
       "watching": false,
       "coming": false,
       "whenKey": 99999999,
-      "whenGroup": ""
+      "whenGroup": "No date yet"
      },
      {
       "id": "hulu:am-i-being-unreasonable",
@@ -8874,6 +9025,130 @@
       "watching": false,
       "coming": true,
       "whenKey": 20270027,
+      "whenGroup": "January 2027"
+     },
+     {
+      "id": "hulu:animal-oddballs",
+      "t": "Animal Oddballs",
+      "appName": "Hulu",
+      "color": "0x1CE783FF",
+      "channelId": "2285",
+      "contentId": "b1a88d9a-5830-4485-a721-ec4638fe8e0e",
+      "mediaType": "series",
+      "note": "S1E3 out Dec 27; series finale",
+      "genre": "Documentary",
+      "status": "now",
+      "statusText": "New episodes",
+      "score": "",
+      "noteT": "S1E3 out {2026-12-27}; series finale",
+      "eps": [
+       [
+        1003,
+        "2026-12-27"
+       ]
+      ],
+      "statusT": "",
+      "poster": "https://image.tmdb.org/t/p/w342/aE1K5oMLprf5IjtHnB0tr9GoEs5.jpg",
+      "backdrop": "https://image.tmdb.org/t/p/w1280/dlMG8mNyWiRQHWfDx7rXL3pspZg.jpg",
+      "blurb": "Ryan Reynolds shines a spotlight on nature’s quirkiest creatures and their oddball behavior, proving there’s more than one way to thrive in the wild.",
+      "rank": "",
+      "liked": false,
+      "watching": false,
+      "coming": false,
+      "whenKey": 99999999,
+      "whenGroup": ""
+     },
+     {
+      "id": "hulu:baywatch",
+      "t": "Baywatch",
+      "appName": "Hulu",
+      "color": "0x1CE783FF",
+      "channelId": "2285",
+      "contentId": "",
+      "mediaType": "series",
+      "note": "S1 premieres Jan 3, 2027 on Fox; next day on Hulu",
+      "genre": "Drama",
+      "status": "soon",
+      "statusText": "Jan 3, 2027",
+      "score": "",
+      "noteT": "S1 premieres {2027-01-03} on Fox; next day on Hulu",
+      "eps": [
+       [
+        1001,
+        "2027-01-03"
+       ]
+      ],
+      "statusT": "{2027-01-03}",
+      "poster": "https://image.tmdb.org/t/p/w342/hUI8AmPxJL7k4f2reMBfENWMyS7.jpg",
+      "backdrop": "https://image.tmdb.org/t/p/w1280/eluOJSTid4jF0euYK9AErDw8kLY.jpg",
+      "blurb": "Hobie Buchannon leads a new generation of Malibu lifeguards in this reboot.",
+      "rank": "",
+      "liked": false,
+      "watching": false,
+      "coming": true,
+      "whenKey": 20270003,
+      "whenGroup": "January 2027"
+     },
+     {
+      "id": "hulu:the-rookie-north",
+      "t": "The Rookie North",
+      "appName": "Hulu",
+      "color": "0x1CE783FF",
+      "channelId": "2285",
+      "contentId": "",
+      "mediaType": "series",
+      "note": "S1 premieres Jan 6, 2027 on ABC; next day on Hulu",
+      "genre": "Crime, Drama",
+      "status": "soon",
+      "statusText": "Jan 6, 2027",
+      "score": "",
+      "noteT": "S1 premieres {2027-01-06} on ABC; next day on Hulu",
+      "eps": [
+       [
+        1001,
+        "2027-01-06"
+       ]
+      ],
+      "statusT": "{2027-01-06}",
+      "poster": "https://image.tmdb.org/t/p/w342/sV0mXOnlFTAxUZqwyztAA4BR7ed.jpg",
+      "backdrop": "https://image.tmdb.org/t/p/w1280/6BraszK0DT10MpqwPSxockIHVuD.jpg",
+      "blurb": "After a violent home invasion, Alex Holland starts over as a police rookie in Washington's Pierce County.",
+      "rank": "",
+      "liked": false,
+      "watching": false,
+      "coming": true,
+      "whenKey": 20270006,
+      "whenGroup": "January 2027"
+     },
+     {
+      "id": "hulu:portraits-of-delusion",
+      "t": "Portraits of Delusion",
+      "appName": "Hulu",
+      "color": "0x1CE783FF",
+      "channelId": "2285",
+      "contentId": "",
+      "mediaType": "series",
+      "note": "S1 premieres Jan 6, 2027 (4 eps); finale Jan 20, 2027",
+      "genre": "Mystery, Drama",
+      "status": "soon",
+      "statusText": "Jan 6, 2027",
+      "score": "",
+      "noteT": "S1 premieres {2027-01-06} (4 eps); finale {2027-01-20}",
+      "eps": [
+       [
+        1004,
+        "2027-01-06"
+       ]
+      ],
+      "statusT": "{2027-01-06}",
+      "poster": "https://image.tmdb.org/t/p/w342/QMzeizR8N7De1oGYrNpM8eJAkZ.jpg",
+      "backdrop": "https://image.tmdb.org/t/p/w1280/f2rsjNgROcPp5OxH0WecRQeBdAJ.jpg",
+      "blurb": "In 1935 Korea, a painter takes a commission to portray a mysterious, reclusive hotel owner.",
+      "rank": "",
+      "liked": false,
+      "watching": false,
+      "coming": true,
+      "whenKey": 20270006,
       "whenGroup": "January 2027"
      }
     ]
@@ -9315,12 +9590,12 @@
       "channelId": "12",
       "contentId": "82623340",
       "mediaType": "series",
-      "note": "New eps weekly; S2E11 out Jan 5, 2027",
+      "note": "S2E11 out Jan 5, 2027",
       "genre": "Comedy, Drama",
-      "status": "now",
-      "statusText": "New episodes",
+      "status": "soon",
+      "statusText": "Jan 5, 2027",
       "score": "",
-      "noteT": "New eps weekly; S2E11 out {2027-01-05}",
+      "noteT": "S2E11 out {2027-01-05}",
       "eps": [
        [
         2010,
@@ -9331,16 +9606,16 @@
         "2027-01-05"
        ]
       ],
-      "statusT": "",
+      "statusT": "{2027-01-05}",
       "poster": "https://image.tmdb.org/t/p/w342/gRf2g2iR8j2uMlClrNTaiHbrZ6c.jpg",
       "backdrop": "https://image.tmdb.org/t/p/w1280/fRi1Qf51rtFzrYM3gvl9ihGjT5Q.jpg",
       "blurb": "A brilliant but brusque Boston surgeon becomes the doctor in a small East Coast town.",
       "rank": "",
       "liked": false,
       "watching": false,
-      "coming": false,
-      "whenKey": 99999999,
-      "whenGroup": ""
+      "coming": true,
+      "whenKey": 20270005,
+      "whenGroup": "January 2027"
      },
      {
       "id": "netflix:world-war-ii-behind-enemy-lines",
@@ -9713,6 +9988,68 @@
       "coming": true,
       "whenKey": 20270028,
       "whenGroup": "January 2027"
+     },
+     {
+      "id": "netflix:old-dog-new-tricks",
+      "t": "Old Dog, New Tricks",
+      "appName": "Netflix",
+      "color": "0xE50914FF",
+      "channelId": "12",
+      "contentId": "81711034",
+      "mediaType": "series",
+      "note": "S2 premieres Jan 1, 2027",
+      "genre": "Comedy",
+      "status": "soon",
+      "statusText": "Jan 1, 2027",
+      "score": "",
+      "noteT": "S2 premieres {2027-01-01}",
+      "eps": [
+       [
+        2001,
+        "2027-01-01"
+       ]
+      ],
+      "statusT": "{2027-01-01}",
+      "poster": "https://image.tmdb.org/t/p/w342/UgYg7GY6LYQnGhCmt1PQ7OhwEU.jpg",
+      "backdrop": "https://image.tmdb.org/t/p/w1280/jeua3sqZS9JQkOIBToLm6rvNUn9.jpg",
+      "blurb": "A cash-strapped farm vet takes a job at a fancy pet store for pampered pooches.",
+      "rank": "",
+      "liked": false,
+      "watching": false,
+      "coming": true,
+      "whenKey": 20270001,
+      "whenGroup": "January 2027"
+     },
+     {
+      "id": "netflix:the-countess-of-monte-cristo",
+      "t": "The Countess of Monte Cristo",
+      "appName": "Netflix",
+      "color": "0xE50914FF",
+      "channelId": "12",
+      "contentId": "",
+      "mediaType": "series",
+      "note": "S1 premieres Jan 4, 2027",
+      "genre": "Period drama",
+      "status": "soon",
+      "statusText": "Jan 4, 2027",
+      "score": "",
+      "noteT": "S1 premieres {2027-01-04}",
+      "eps": [
+       [
+        1001,
+        "2027-01-04"
+       ]
+      ],
+      "statusT": "{2027-01-04}",
+      "poster": "https://image.tmdb.org/t/p/w342/kP9cHyXykyLSaE4ljYi1iIHWnJH.jpg",
+      "backdrop": "https://image.tmdb.org/t/p/w1280/5xVEbrVXRzu1faL255ljFAPQ19.jpg",
+      "blurb": "In 1815, Mercédès vows revenge on those who wrongfully imprisoned her fiancé.",
+      "rank": "",
+      "liked": false,
+      "watching": false,
+      "coming": true,
+      "whenKey": 20270004,
+      "whenGroup": "January 2027"
      }
     ]
    },
@@ -9815,24 +10152,20 @@
       "channelId": "31440",
       "contentId": "",
       "mediaType": "series",
-      "note": "S4E6 out Dec 25; next Jan 1, 2027, then Fridays; series finale Jan 22, 2027",
+      "note": "S4E6 out Dec 27; next Jan 3, 2027",
       "genre": "Thriller",
       "status": "now",
       "statusText": "New episodes",
       "score": "87",
-      "noteT": "S4E6 out {2026-12-25}; new episode {2027-01-01}, then Fridays; series finale {2027-01-22}",
+      "noteT": "S4E6 out {2026-12-27}; new episode {2027-01-03}",
       "eps": [
        [
         4006,
-        "2026-12-25"
+        "2026-12-27"
        ],
        [
         4007,
-        "2027-01-01"
-       ],
-       [
-        4007,
-        "2027-01-22"
+        "2027-01-03"
        ]
       ],
       "statusT": "",
@@ -9854,12 +10187,12 @@
       "channelId": "31440",
       "contentId": "",
       "mediaType": "series",
-      "note": "S2E9 out Dec 25; next Jan 1, 2027 (season finale)",
+      "note": "S2E9 out Dec 27; next Jan 3, 2027",
       "genre": "Crime",
       "status": "now",
       "statusText": "New episodes",
       "score": "87",
-      "noteT": "S2E9 out {2026-12-25}; new episode {2027-01-01} (season finale)",
+      "noteT": "S2E9 out {2026-12-25}; new episode {2027-01-01}",
       "eps": [
        [
         2009,
@@ -10353,12 +10686,12 @@
       "channelId": "31440",
       "contentId": "",
       "mediaType": "series",
-      "note": "New eps weekly; S24E9 out Jan 12, 2027",
+      "note": "S24E9 out Jan 12, 2027",
       "genre": "Crime, Drama",
-      "status": "now",
-      "statusText": "New episodes",
+      "status": "soon",
+      "statusText": "Jan 12, 2027",
       "score": "76",
-      "noteT": "New eps weekly; S24E9 out {2027-01-12}",
+      "noteT": "S24E9 out {2027-01-12}",
       "eps": [
        [
         24008,
@@ -10369,16 +10702,16 @@
         "2027-01-12"
        ]
       ],
-      "statusT": "",
+      "statusT": "{2027-01-12}",
       "poster": "https://image.tmdb.org/t/p/w342/y4fGncqELtnvRQuwSpuH8LncZqU.jpg",
       "backdrop": "https://image.tmdb.org/t/p/w1280/rHKRZCBpDFSNc45kzyf665LJYp3.jpg",
       "blurb": "From murder and espionage to terrorism and stolen submarines, a team of special agents investigates any crime that has any connection to Navy and…",
       "rank": "21",
       "liked": false,
       "watching": false,
-      "coming": false,
-      "whenKey": 99999999,
-      "whenGroup": ""
+      "coming": true,
+      "whenKey": 20270012,
+      "whenGroup": "January 2027"
      },
      {
       "id": "paramount:tracker",
@@ -10423,12 +10756,12 @@
       "channelId": "31440",
       "contentId": "",
       "mediaType": "series",
-      "note": "New eps weekly; S3E9 out Jan 12, 2027",
+      "note": "S3E9 out Jan 12, 2027",
       "genre": "Crime, Drama",
-      "status": "now",
-      "statusText": "New episodes",
+      "status": "soon",
+      "statusText": "Jan 12, 2027",
       "score": "75",
-      "noteT": "New eps weekly; S3E9 out {2027-01-12}",
+      "noteT": "S3E9 out {2027-01-12}",
       "eps": [
        [
         3008,
@@ -10439,16 +10772,16 @@
         "2027-01-12"
        ]
       ],
-      "statusT": "",
+      "statusT": "{2027-01-12}",
       "poster": "https://image.tmdb.org/t/p/w342/rntvbFEFReEHTkFwbSHhsLwilpO.jpg",
       "backdrop": "https://image.tmdb.org/t/p/w1280/mxq7PO5QCIqBEeU09xfthxx7wGY.jpg",
       "blurb": "In 1991, years prior to the events of NCIS, Leroy Jethro Gibbs starts his career as a newly minted special agent at the fledgling NCIS Camp…",
       "rank": "23",
       "liked": false,
       "watching": false,
-      "coming": false,
-      "whenKey": 99999999,
-      "whenGroup": ""
+      "coming": true,
+      "whenKey": 20270012,
+      "whenGroup": "January 2027"
      },
      {
       "id": "paramount:tyler-perry-s-ruthless",
@@ -10458,20 +10791,20 @@
       "channelId": "31440",
       "contentId": "",
       "mediaType": "series",
-      "note": "S6E15 out Dec 22; next Dec 29",
+      "note": "S6E16 out Dec 29; next Jan 5, 2027",
       "genre": "Drama",
       "status": "now",
       "statusText": "New episodes",
       "score": "",
-      "noteT": "S6E15 out {2026-12-22}; new episode {2026-12-29}",
+      "noteT": "S6E16 out {2026-12-29}; new episode {2027-01-05}",
       "eps": [
-       [
-        6015,
-        "2026-12-22"
-       ],
        [
         6016,
         "2026-12-29"
+       ],
+       [
+        6017,
+        "2027-01-05"
        ]
       ],
       "statusT": "",
@@ -10493,12 +10826,12 @@
       "channelId": "31440",
       "contentId": "",
       "mediaType": "series",
-      "note": "New eps weekly; S1E9 out Jan 12, 2027",
+      "note": "S1E9 out Jan 12, 2027",
       "genre": "Crime, Drama",
-      "status": "now",
-      "statusText": "New episodes",
+      "status": "soon",
+      "statusText": "Jan 12, 2027",
       "score": "",
-      "noteT": "New eps weekly; S1E9 out {2027-01-12}",
+      "noteT": "S1E9 out {2027-01-12}",
       "eps": [
        [
         1008,
@@ -10509,16 +10842,16 @@
         "2027-01-12"
        ]
       ],
-      "statusT": "",
+      "statusT": "{2027-01-12}",
       "poster": "https://image.tmdb.org/t/p/w342/ifmi1Rr9v2qckSsxhNiQIVLE51p.jpg",
       "backdrop": "https://image.tmdb.org/t/p/w1280/wLL8oRsz9XGFQpnCpgi8S0Pj6sO.jpg",
       "blurb": "Sam Hanna returns home to the New York field office and teams with a roguish new partner.",
       "rank": "",
       "liked": false,
       "watching": false,
-      "coming": false,
-      "whenKey": 99999999,
-      "whenGroup": ""
+      "coming": true,
+      "whenKey": 20270012,
+      "whenGroup": "January 2027"
      },
      {
       "id": "paramount:eternally-yours",
@@ -11998,37 +12331,6 @@
       "coming": false,
       "whenKey": 99999999,
       "whenGroup": ""
-     },
-     {
-      "id": "prime:baywatch",
-      "t": "Baywatch",
-      "appName": "Prime Video",
-      "color": "0x00A8E1FF",
-      "channelId": "13",
-      "contentId": "B0HF6ZFPNJ",
-      "mediaType": "series",
-      "note": "S1 premieres Jan 6, 2027",
-      "genre": "Drama",
-      "status": "soon",
-      "statusText": "Jan 6, 2027",
-      "score": "",
-      "noteT": "S1 premieres {2027-01-06}",
-      "eps": [
-       [
-        1001,
-        "2027-01-06"
-       ]
-      ],
-      "statusT": "{2027-01-06}",
-      "poster": "https://image.tmdb.org/t/p/w342/rZl6qtrjklEOhT5XmyxQFKhFEcZ.jpg",
-      "backdrop": "https://image.tmdb.org/t/p/w1280/eluOJSTid4jF0euYK9AErDw8kLY.jpg",
-      "blurb": "Hobie Buchannon leads a new generation of Malibu lifeguards in this reboot.",
-      "rank": "",
-      "liked": false,
-      "watching": false,
-      "coming": true,
-      "whenKey": 20270006,
-      "whenGroup": "January 2027"
      },
      {
       "id": "prime:holey-moley-uk",
