@@ -1,6 +1,6 @@
 {
- "updated": "Wed 12:22 AM",
- "generatedAt": "2026-12-30T08:22:31.763Z",
+ "updated": "Thu 12:21 AM",
+ "generatedAt": "2026-12-31T08:22:03.867Z",
  "sections": [
   {
    "key": "now",
@@ -69,37 +69,6 @@
      "poster": "https://image.tmdb.org/t/p/w342/tvdmO28R440JQVdThrNPrOl5vBm.jpg",
      "backdrop": "https://image.tmdb.org/t/p/w1280/WCnEPf4ZNPjszndmrFlDxZ5Uvd.jpg",
      "blurb": "Three neighbors, one podcast, too many murders.",
-     "rank": "",
-     "liked": false,
-     "watching": true,
-     "coming": false,
-     "whenKey": 99999999,
-     "whenGroup": ""
-    },
-    {
-     "id": "prime:maxton-hall",
-     "t": "Maxton Hall",
-     "appName": "Prime Video",
-     "color": "0x00A8E1FF",
-     "channelId": "13",
-     "contentId": "B0HG3ZDY3S",
-     "mediaType": "series",
-     "note": "Final S3: eps 5–6 out Dec 23; series finale",
-     "genre": "Romance drama",
-     "status": "now",
-     "statusText": "New episodes",
-     "score": "83",
-     "noteT": "Final S3: eps 5–6 out {2026-12-23}; series finale",
-     "eps": [
-      [
-       3006,
-       "2026-12-23"
-      ]
-     ],
-     "statusT": "",
-     "poster": "https://image.tmdb.org/t/p/w342/slKAbvY2CjAIyJFqoLSh1WICzg6.jpg",
-     "backdrop": "https://image.tmdb.org/t/p/w1280/rKL1oWbuC1rfMCg6sSsWlqHPPem.jpg",
-     "blurb": "A scholarship student and a rich heir clash, then fall, at an elite British school.",
      "rank": "",
      "liked": false,
      "watching": true,
@@ -380,6 +349,37 @@
      "whenGroup": ""
     },
     {
+     "id": "prime:maxton-hall",
+     "t": "Maxton Hall",
+     "appName": "Prime Video",
+     "color": "0x00A8E1FF",
+     "channelId": "13",
+     "contentId": "B0HG3ZDY3S",
+     "mediaType": "series",
+     "note": "Complete, 3 seasons; finale aired Dec 23",
+     "genre": "Romance drama",
+     "status": "done",
+     "statusText": "Ready to binge",
+     "score": "83",
+     "noteT": "Complete, 3 seasons; finale aired {2026-12-23}",
+     "eps": [
+      [
+       3006,
+       "2026-12-23"
+      ]
+     ],
+     "statusT": "",
+     "poster": "https://image.tmdb.org/t/p/w342/slKAbvY2CjAIyJFqoLSh1WICzg6.jpg",
+     "backdrop": "https://image.tmdb.org/t/p/w1280/rKL1oWbuC1rfMCg6sSsWlqHPPem.jpg",
+     "blurb": "A scholarship student and a rich heir clash, then fall, at an elite British school.",
+     "rank": "",
+     "liked": false,
+     "watching": true,
+     "coming": false,
+     "whenKey": 99999999,
+     "whenGroup": ""
+    },
+    {
      "id": "hbomax:euphoria",
      "t": "Euphoria",
      "appName": "HBO Max",
@@ -441,43 +441,6 @@
  ],
  "views": {
   "upcoming": [
-   {
-    "key": "up-december",
-    "title": "December",
-    "items": [
-     {
-      "id": "paramount:the-day",
-      "t": "The Day",
-      "appName": "Paramount+",
-      "color": "0x0064FFFF",
-      "channelId": "31440",
-      "contentId": "",
-      "mediaType": "series",
-      "note": "S1 premieres Dec 31",
-      "genre": "Drama, Crime",
-      "status": "soon",
-      "statusText": "Dec 31",
-      "score": "",
-      "noteT": "S1 premieres {2026-12-31}",
-      "eps": [
-       [
-        1001,
-        "2026-12-31"
-       ]
-      ],
-      "statusT": "{2026-12-31}",
-      "poster": "https://image.tmdb.org/t/p/w342/hufdi1NnrWe64GZTx9CdKNuTjax.jpg",
-      "backdrop": "https://image.tmdb.org/t/p/w1280/eZwajFwwsEK8PyntRm6x1VMjZw4.jpg",
-      "blurb": "A hostage negotiator races to end a bank robbery siege.",
-      "rank": "",
-      "liked": false,
-      "watching": false,
-      "coming": true,
-      "whenKey": 20261131,
-      "whenGroup": "December"
-     }
-    ]
-   },
    {
     "key": "up-january-2027",
     "title": "January 2027",
@@ -660,7 +623,7 @@
       "statusT": "{2027-01-02}",
       "poster": "https://image.tmdb.org/t/p/w342/yN4VLlFQ9CZcVibWCGA8Cn3nfI2.jpg",
       "backdrop": "https://image.tmdb.org/t/p/w1280/o4jEFikgu9ARSAQjfOUQFa3Or22.jpg",
-      "blurb": "Bringing together the UK’s most passionate crazy golfers - from top class professionals to keen amateurs - who are fearless everyday…",
+      "blurb": "Ant and Dec host everyday players taking on a supersized crazy-golf course.",
       "rank": "",
       "liked": false,
       "watching": false,
@@ -1103,6 +1066,111 @@
       "poster": "https://image.tmdb.org/t/p/w342/70kTz0OmjjZe7zHvIDrq2iKW7PJ.jpg",
       "backdrop": "https://image.tmdb.org/t/p/w1280/6iNWfGVCEfASDdlNb05TP5nG0ll.jpg",
       "blurb": "Starting over isn't easy, especially for small-town guy John Nolan who, after a life-altering incident, is pursuing his dream of being an LAPD…",
+      "rank": "",
+      "liked": false,
+      "watching": false,
+      "coming": true,
+      "whenKey": 20270006,
+      "whenGroup": "January 2027"
+     },
+     {
+      "id": "peacock:chicago-p-d",
+      "t": "Chicago P.D.",
+      "appName": "Peacock",
+      "color": "0xF5B700FF",
+      "channelId": "593099",
+      "contentId": "",
+      "mediaType": "series",
+      "note": "S14E9 out Jan 6, 2027",
+      "genre": "Crime, Drama",
+      "status": "soon",
+      "statusText": "Jan 6, 2027",
+      "score": "84",
+      "noteT": "S14E9 out {2027-01-06}",
+      "eps": [
+       [
+        14008,
+        "2026-12-09"
+       ],
+       [
+        14009,
+        "2027-01-06"
+       ]
+      ],
+      "statusT": "{2027-01-06}",
+      "poster": "https://image.tmdb.org/t/p/w342/w7R4ooo2IbOfBKOoMDwaiMGsNQf.jpg",
+      "backdrop": "https://image.tmdb.org/t/p/w1280/18KSsDgcGQds7yOMC6MVRTbVJwt.jpg",
+      "blurb": "A riveting police drama about the men and women of the Chicago Police Department's District 21 who put it all on the line to serve and protect…",
+      "rank": "",
+      "liked": false,
+      "watching": false,
+      "coming": true,
+      "whenKey": 20270006,
+      "whenGroup": "January 2027"
+     },
+     {
+      "id": "peacock:chicago-fire",
+      "t": "Chicago Fire",
+      "appName": "Peacock",
+      "color": "0xF5B700FF",
+      "channelId": "593099",
+      "contentId": "",
+      "mediaType": "series",
+      "note": "S15E9 out Jan 6, 2027",
+      "genre": "Drama",
+      "status": "soon",
+      "statusText": "Jan 6, 2027",
+      "score": "84",
+      "noteT": "S15E9 out {2027-01-06}",
+      "eps": [
+       [
+        15008,
+        "2026-12-09"
+       ],
+       [
+        15009,
+        "2027-01-06"
+       ]
+      ],
+      "statusT": "{2027-01-06}",
+      "poster": "https://image.tmdb.org/t/p/w342/mqwUwexSSiBGC9qGgu38tKczFn.jpg",
+      "backdrop": "https://image.tmdb.org/t/p/w1280/otaBZzLIqrKdXcovbAvVONJCnb4.jpg",
+      "blurb": "An edge-of-your-seat view into the lives of everyday heroes committed to one of America's noblest professions.",
+      "rank": "",
+      "liked": false,
+      "watching": false,
+      "coming": true,
+      "whenKey": 20270006,
+      "whenGroup": "January 2027"
+     },
+     {
+      "id": "peacock:chicago-med",
+      "t": "Chicago Med",
+      "appName": "Peacock",
+      "color": "0xF5B700FF",
+      "channelId": "593099",
+      "contentId": "",
+      "mediaType": "series",
+      "note": "S12E9 out Jan 6, 2027",
+      "genre": "Drama",
+      "status": "soon",
+      "statusText": "Jan 6, 2027",
+      "score": "82",
+      "noteT": "S12E9 out {2027-01-06}",
+      "eps": [
+       [
+        12008,
+        "2026-12-09"
+       ],
+       [
+        12009,
+        "2027-01-06"
+       ]
+      ],
+      "statusT": "{2027-01-06}",
+      "poster": "https://image.tmdb.org/t/p/w342/s55mHZ5q68IUtRsQdy2oC3nPpG7.jpg",
+      "backdrop": "https://image.tmdb.org/t/p/w1280/fFgVoJuSBewZWlzgaoUWGm8MvD4.jpg",
+      "blurb": "An emotional thrill ride through the day-to-day chaos of the city's most explosive hospital and the courageous team of doctors who hold it together.",
       "rank": "",
       "liked": false,
       "watching": false,
@@ -2790,6 +2858,32 @@
       "coming": true,
       "whenKey": 20270326,
       "whenGroup": "April 2027"
+     },
+     {
+      "id": "apple:widow-s-bay",
+      "t": "Widow's Bay",
+      "appName": "Apple TV",
+      "color": "0x8E8E93FF",
+      "channelId": "551012",
+      "contentId": "https%3A%2F%2Ftv.apple.com%2Fus%2Fshow%2Fwidow-s-bay%2Fumc.cmc.1zzly0vah46bnvnwf0qkrjhh2",
+      "mediaType": "series",
+      "note": "Renewed for S2; filming from Apr 2027, expected 2028",
+      "genre": "Horror comedy",
+      "status": "wait",
+      "statusText": "Apr 2027",
+      "score": "84",
+      "noteT": "Renewed for S2; filming from Apr 2027, expected 2028",
+      "eps": [],
+      "statusT": "",
+      "poster": "https://image.tmdb.org/t/p/w342/5lcxWLVAEICkFpuAiV1aMy7ZZj3.jpg",
+      "backdrop": "https://image.tmdb.org/t/p/w1280/yx0sfeYOoXol2fjT22SXo9YyviI.jpg",
+      "blurb": "A small-town mayor and a very haunted island.",
+      "rank": "",
+      "liked": false,
+      "watching": true,
+      "coming": true,
+      "whenKey": 20270332,
+      "whenGroup": "April 2027"
      }
     ]
    },
@@ -2976,6 +3070,32 @@
       "whenGroup": "Sometime in 2027"
      },
      {
+      "id": "apple:ted-lasso",
+      "t": "Ted Lasso",
+      "appName": "Apple TV",
+      "color": "0x8E8E93FF",
+      "channelId": "551012",
+      "contentId": "https%3A%2F%2Ftv.apple.com%2Fus%2Fshow%2Fted-lasso%2Fumc.cmc.vtoh0mn0xn7t3c643xqonfzy",
+      "mediaType": "series",
+      "note": "Renewed for S5; filming from spring 2027, date TBA",
+      "genre": "Comedy",
+      "status": "wait",
+      "statusText": "2027",
+      "score": "88",
+      "noteT": "Renewed for S5; filming from spring 2027, date TBA",
+      "eps": [],
+      "statusT": "",
+      "poster": "https://image.tmdb.org/t/p/w342/uRHsiw1wLxPHFXkkv4Ix1s0O6f4.jpg",
+      "backdrop": "https://image.tmdb.org/t/p/w1280/nE94ejEbzNCU48bW1oju0dqBONz.jpg",
+      "blurb": "An American football coach takes over a Premier League club.",
+      "rank": "",
+      "liked": false,
+      "watching": true,
+      "coming": true,
+      "whenKey": 20271132,
+      "whenGroup": "Sometime in 2027"
+     },
+     {
       "id": "hbomax:industry",
       "t": "Industry",
       "appName": "HBO Max",
@@ -3009,12 +3129,12 @@
       "channelId": "551012",
       "contentId": "https%3A%2F%2Ftv.apple.com%2Fus%2Fshow%2Fshrinking%2Fumc.cmc.apzybj6eqf6pzccd97kev7bs",
       "mediaType": "series",
-      "note": "S4 wrapped; expected early-to-spring 2027, date TBA",
+      "note": "S4 wrapped; expected spring 2027, date TBA",
       "genre": "Comedy-drama",
       "status": "wait",
       "statusText": "2027",
       "score": "87",
-      "noteT": "S4 wrapped; expected early-to-spring 2027, date TBA",
+      "noteT": "S4 wrapped; expected spring 2027, date TBA",
       "eps": [],
       "statusT": "",
       "poster": "https://image.tmdb.org/t/p/w342/zEFKMNPBKq6JG7uuDkzTQ9WwErn.jpg",
@@ -3124,6 +3244,32 @@
       "poster": "https://image.tmdb.org/t/p/w342/seN6rRfN0I6n8iDXjlSMk1QjNcq.jpg",
       "backdrop": "https://image.tmdb.org/t/p/w1280/dg3OindVAGZBjlT3xYKqIAdukPL.jpg",
       "blurb": "Tech-gone-wrong stories; start anywhere.",
+      "rank": "",
+      "liked": false,
+      "watching": true,
+      "coming": true,
+      "whenKey": 20271132,
+      "whenGroup": "Sometime in 2027"
+     },
+     {
+      "id": "netflix:nobody-wants-this",
+      "t": "Nobody Wants This",
+      "appName": "Netflix",
+      "color": "0xE50914FF",
+      "channelId": "12",
+      "contentId": "81591296",
+      "mediaType": "series",
+      "note": "Renewed for S4; likely fall 2027, date TBA",
+      "genre": "Rom-com",
+      "status": "wait",
+      "statusText": "2027",
+      "score": "83",
+      "noteT": "Renewed for S4; likely fall 2027, date TBA",
+      "eps": [],
+      "statusT": "",
+      "poster": "https://image.tmdb.org/t/p/w342/1RNtqMeSNNBkXqK8WPUMf72vGrt.jpg",
+      "backdrop": "https://image.tmdb.org/t/p/w1280/77sozyYenyY1JraK6YzLfDlTMpp.jpg",
+      "blurb": "An agnostic podcast host falls for a rabbi.",
       "rank": "",
       "liked": false,
       "watching": true,
@@ -3336,32 +3482,6 @@
       "whenGroup": "No date yet"
      },
      {
-      "id": "apple:ted-lasso",
-      "t": "Ted Lasso",
-      "appName": "Apple TV",
-      "color": "0x8E8E93FF",
-      "channelId": "551012",
-      "contentId": "https%3A%2F%2Ftv.apple.com%2Fus%2Fshow%2Fted-lasso%2Fumc.cmc.vtoh0mn0xn7t3c643xqonfzy",
-      "mediaType": "series",
-      "note": "Renewed for S5; date TBA",
-      "genre": "Comedy",
-      "status": "wait",
-      "statusText": "Waiting",
-      "score": "88",
-      "noteT": "Renewed for S5; date TBA",
-      "eps": [],
-      "statusT": "",
-      "poster": "https://image.tmdb.org/t/p/w342/uRHsiw1wLxPHFXkkv4Ix1s0O6f4.jpg",
-      "backdrop": "https://image.tmdb.org/t/p/w1280/nE94ejEbzNCU48bW1oju0dqBONz.jpg",
-      "blurb": "An American football coach takes over a Premier League club.",
-      "rank": "",
-      "liked": false,
-      "watching": true,
-      "coming": false,
-      "whenKey": 99999999,
-      "whenGroup": "No date yet"
-     },
-     {
       "id": "hulu:the-lowdown",
       "t": "The Lowdown",
       "appName": "Hulu",
@@ -3471,32 +3591,6 @@
       "whenGroup": "No date yet"
      },
      {
-      "id": "apple:widow-s-bay",
-      "t": "Widow's Bay",
-      "appName": "Apple TV",
-      "color": "0x8E8E93FF",
-      "channelId": "551012",
-      "contentId": "https%3A%2F%2Ftv.apple.com%2Fus%2Fshow%2Fwidow-s-bay%2Fumc.cmc.1zzly0vah46bnvnwf0qkrjhh2",
-      "mediaType": "series",
-      "note": "Renewed for S2; date TBA",
-      "genre": "Horror comedy",
-      "status": "wait",
-      "statusText": "Waiting",
-      "score": "84",
-      "noteT": "Renewed for S2; date TBA",
-      "eps": [],
-      "statusT": "",
-      "poster": "https://image.tmdb.org/t/p/w342/5lcxWLVAEICkFpuAiV1aMy7ZZj3.jpg",
-      "backdrop": "https://image.tmdb.org/t/p/w1280/yx0sfeYOoXol2fjT22SXo9YyviI.jpg",
-      "blurb": "A small-town mayor and a very haunted island.",
-      "rank": "",
-      "liked": false,
-      "watching": true,
-      "coming": false,
-      "whenKey": 99999999,
-      "whenGroup": "No date yet"
-     },
-     {
       "id": "hulu:rivals",
       "t": "Rivals",
       "appName": "Hulu",
@@ -3520,32 +3614,6 @@
       "poster": "https://image.tmdb.org/t/p/w342/3p9t1KDo5iXAn1zsSPn8sdtakWs.jpg",
       "backdrop": "https://image.tmdb.org/t/p/w1280/vPw5Gpg0YEEk1VsE8QlmyTxIJuU.jpg",
       "blurb": "Bed-hopping TV executives in 1980s England.",
-      "rank": "",
-      "liked": false,
-      "watching": true,
-      "coming": false,
-      "whenKey": 99999999,
-      "whenGroup": "No date yet"
-     },
-     {
-      "id": "netflix:nobody-wants-this",
-      "t": "Nobody Wants This",
-      "appName": "Netflix",
-      "color": "0xE50914FF",
-      "channelId": "12",
-      "contentId": "81591296",
-      "mediaType": "series",
-      "note": "Renewed for S4; date TBA",
-      "genre": "Rom-com",
-      "status": "wait",
-      "statusText": "Waiting",
-      "score": "83",
-      "noteT": "Renewed for S4; date TBA",
-      "eps": [],
-      "statusT": "",
-      "poster": "https://image.tmdb.org/t/p/w342/1RNtqMeSNNBkXqK8WPUMf72vGrt.jpg",
-      "backdrop": "https://image.tmdb.org/t/p/w1280/77sozyYenyY1JraK6YzLfDlTMpp.jpg",
-      "blurb": "An agnostic podcast host falls for a rabbi.",
       "rank": "",
       "liked": false,
       "watching": true,
@@ -3816,12 +3884,12 @@
       "channelId": "593099",
       "contentId": "",
       "mediaType": "series",
-      "note": "New eps weekly; S14E9 out Jan 6, 2027",
+      "note": "S14E9 out Jan 6, 2027",
       "genre": "Crime, Drama",
-      "status": "now",
-      "statusText": "New episodes",
+      "status": "soon",
+      "statusText": "Jan 6, 2027",
       "score": "84",
-      "noteT": "New eps weekly; S14E9 out {2027-01-06}",
+      "noteT": "S14E9 out {2027-01-06}",
       "eps": [
        [
         14008,
@@ -3832,16 +3900,16 @@
         "2027-01-06"
        ]
       ],
-      "statusT": "",
+      "statusT": "{2027-01-06}",
       "poster": "https://image.tmdb.org/t/p/w342/w7R4ooo2IbOfBKOoMDwaiMGsNQf.jpg",
       "backdrop": "https://image.tmdb.org/t/p/w1280/18KSsDgcGQds7yOMC6MVRTbVJwt.jpg",
       "blurb": "A riveting police drama about the men and women of the Chicago Police Department's District 21 who put it all on the line to serve and protect…",
       "rank": "",
       "liked": false,
       "watching": false,
-      "coming": false,
-      "whenKey": 99999999,
-      "whenGroup": ""
+      "coming": true,
+      "whenKey": 20270006,
+      "whenGroup": "January 2027"
      },
      {
       "id": "peacock:chicago-fire",
@@ -3851,12 +3919,12 @@
       "channelId": "593099",
       "contentId": "",
       "mediaType": "series",
-      "note": "New eps weekly; S15E9 out Jan 6, 2027",
+      "note": "S15E9 out Jan 6, 2027",
       "genre": "Drama",
-      "status": "now",
-      "statusText": "New episodes",
+      "status": "soon",
+      "statusText": "Jan 6, 2027",
       "score": "84",
-      "noteT": "New eps weekly; S15E9 out {2027-01-06}",
+      "noteT": "S15E9 out {2027-01-06}",
       "eps": [
        [
         15008,
@@ -3867,16 +3935,16 @@
         "2027-01-06"
        ]
       ],
-      "statusT": "",
+      "statusT": "{2027-01-06}",
       "poster": "https://image.tmdb.org/t/p/w342/mqwUwexSSiBGC9qGgu38tKczFn.jpg",
       "backdrop": "https://image.tmdb.org/t/p/w1280/otaBZzLIqrKdXcovbAvVONJCnb4.jpg",
       "blurb": "An edge-of-your-seat view into the lives of everyday heroes committed to one of America's noblest professions.",
       "rank": "",
       "liked": false,
       "watching": false,
-      "coming": false,
-      "whenKey": 99999999,
-      "whenGroup": ""
+      "coming": true,
+      "whenKey": 20270006,
+      "whenGroup": "January 2027"
      },
      {
       "id": "paramount:cia",
@@ -4022,12 +4090,12 @@
       "channelId": "593099",
       "contentId": "",
       "mediaType": "series",
-      "note": "New eps weekly; S12E9 out Jan 6, 2027",
+      "note": "S12E9 out Jan 6, 2027",
       "genre": "Drama",
-      "status": "now",
-      "statusText": "New episodes",
+      "status": "soon",
+      "statusText": "Jan 6, 2027",
       "score": "82",
-      "noteT": "New eps weekly; S12E9 out {2027-01-06}",
+      "noteT": "S12E9 out {2027-01-06}",
       "eps": [
        [
         12008,
@@ -4038,16 +4106,16 @@
         "2027-01-06"
        ]
       ],
-      "statusT": "",
+      "statusT": "{2027-01-06}",
       "poster": "https://image.tmdb.org/t/p/w342/s55mHZ5q68IUtRsQdy2oC3nPpG7.jpg",
       "backdrop": "https://image.tmdb.org/t/p/w1280/fFgVoJuSBewZWlzgaoUWGm8MvD4.jpg",
       "blurb": "An emotional thrill ride through the day-to-day chaos of the city's most explosive hospital and the courageous team of doctors who hold it together.",
       "rank": "",
       "liked": false,
       "watching": false,
-      "coming": false,
-      "whenKey": 99999999,
-      "whenGroup": ""
+      "coming": true,
+      "whenKey": 20270006,
+      "whenGroup": "January 2027"
      },
      {
       "id": "prime:mayday",
@@ -4881,6 +4949,37 @@
       "whenGroup": ""
      },
      {
+      "id": "hbomax:rescue-911",
+      "t": "Rescue 911",
+      "appName": "HBO Max",
+      "color": "0x7B2CFFFF",
+      "channelId": "61322",
+      "contentId": "41ebc1c8-9f33-41ce-a831-ff155db8d512",
+      "mediaType": "series",
+      "note": "S8E1 out Dec 28; season finale",
+      "genre": "Drama, Documentary",
+      "status": "now",
+      "statusText": "New episodes",
+      "score": "",
+      "noteT": "S8E1 out {2026-12-28}; season finale",
+      "eps": [
+       [
+        8001,
+        "2026-12-28"
+       ]
+      ],
+      "statusT": "",
+      "poster": "https://image.tmdb.org/t/p/w342/7Cm3d7XZqwGnNEu9UI5pkLLPz1W.jpg",
+      "backdrop": "https://image.tmdb.org/t/p/w1280/wmzDBJ5lgR1UsPzRTotnGioMa9o.jpg",
+      "blurb": "Revival of the reality series recreating real emergency calls and rescues.",
+      "rank": "",
+      "liked": false,
+      "watching": false,
+      "coming": false,
+      "whenKey": 99999999,
+      "whenGroup": ""
+     },
+     {
       "id": "hulu:grimsburg",
       "t": "Grimsburg",
       "appName": "Hulu",
@@ -5040,6 +5139,37 @@
       "poster": "https://image.tmdb.org/t/p/w342/gMKJJtwOnTkhkbdQabyo7OKTosb.jpg",
       "backdrop": "https://image.tmdb.org/t/p/w1280/gwCBpVEwXl21rTPr61MSG5L6nlX.jpg",
       "blurb": "A charming vampire couple tries to keep a 500-year marriage alive.",
+      "rank": "",
+      "liked": false,
+      "watching": false,
+      "coming": false,
+      "whenKey": 99999999,
+      "whenGroup": ""
+     },
+     {
+      "id": "paramount:the-day",
+      "t": "The Day",
+      "appName": "Paramount+",
+      "color": "0x0064FFFF",
+      "channelId": "31440",
+      "contentId": "",
+      "mediaType": "series",
+      "note": "S1 premieres Dec 31",
+      "genre": "Drama, Crime",
+      "status": "now",
+      "statusText": "New episodes",
+      "score": "",
+      "noteT": "S1 premieres {2026-12-31}",
+      "eps": [
+       [
+        1001,
+        "2026-12-31"
+       ]
+      ],
+      "statusT": "",
+      "poster": "https://image.tmdb.org/t/p/w342/hufdi1NnrWe64GZTx9CdKNuTjax.jpg",
+      "backdrop": "https://image.tmdb.org/t/p/w1280/eZwajFwwsEK8PyntRm6x1VMjZw4.jpg",
+      "blurb": "A hostage negotiator races to end a bank robbery siege.",
       "rank": "",
       "liked": false,
       "watching": false,
@@ -6673,12 +6803,12 @@
       "channelId": "551012",
       "contentId": "https%3A%2F%2Ftv.apple.com%2Fus%2Fshow%2Fted-lasso%2Fumc.cmc.vtoh0mn0xn7t3c643xqonfzy",
       "mediaType": "series",
-      "note": "Renewed for S5; date TBA",
+      "note": "Renewed for S5; filming from spring 2027, date TBA",
       "genre": "Comedy",
       "status": "wait",
-      "statusText": "Waiting",
+      "statusText": "2027",
       "score": "88",
-      "noteT": "Renewed for S5; date TBA",
+      "noteT": "Renewed for S5; filming from spring 2027, date TBA",
       "eps": [],
       "statusT": "",
       "poster": "https://image.tmdb.org/t/p/w342/uRHsiw1wLxPHFXkkv4Ix1s0O6f4.jpg",
@@ -6687,9 +6817,9 @@
       "rank": "4",
       "liked": false,
       "watching": true,
-      "coming": false,
-      "whenKey": 99999999,
-      "whenGroup": "No date yet"
+      "coming": true,
+      "whenKey": 20271132,
+      "whenGroup": "Sometime in 2027"
      },
      {
       "id": "apple:for-all-mankind",
@@ -6725,12 +6855,12 @@
       "channelId": "551012",
       "contentId": "https%3A%2F%2Ftv.apple.com%2Fus%2Fshow%2Fshrinking%2Fumc.cmc.apzybj6eqf6pzccd97kev7bs",
       "mediaType": "series",
-      "note": "S4 wrapped; expected early-to-spring 2027, date TBA",
+      "note": "S4 wrapped; expected spring 2027, date TBA",
       "genre": "Comedy-drama",
       "status": "wait",
       "statusText": "2027",
       "score": "87",
-      "noteT": "S4 wrapped; expected early-to-spring 2027, date TBA",
+      "noteT": "S4 wrapped; expected spring 2027, date TBA",
       "eps": [],
       "statusT": "",
       "poster": "https://image.tmdb.org/t/p/w342/zEFKMNPBKq6JG7uuDkzTQ9WwErn.jpg",
@@ -6782,12 +6912,12 @@
       "channelId": "551012",
       "contentId": "https%3A%2F%2Ftv.apple.com%2Fus%2Fshow%2Fwidow-s-bay%2Fumc.cmc.1zzly0vah46bnvnwf0qkrjhh2",
       "mediaType": "series",
-      "note": "Renewed for S2; date TBA",
+      "note": "Renewed for S2; filming from Apr 2027, expected 2028",
       "genre": "Horror comedy",
       "status": "wait",
-      "statusText": "Waiting",
+      "statusText": "Apr 2027",
       "score": "84",
-      "noteT": "Renewed for S2; date TBA",
+      "noteT": "Renewed for S2; filming from Apr 2027, expected 2028",
       "eps": [],
       "statusT": "",
       "poster": "https://image.tmdb.org/t/p/w342/5lcxWLVAEICkFpuAiV1aMy7ZZj3.jpg",
@@ -6796,9 +6926,9 @@
       "rank": "8",
       "liked": false,
       "watching": true,
-      "coming": false,
-      "whenKey": 99999999,
-      "whenGroup": "No date yet"
+      "coming": true,
+      "whenKey": 20270332,
+      "whenGroup": "April 2027"
      },
      {
       "id": "apple:bad-monkey",
@@ -8137,6 +8267,37 @@
       "coming": true,
       "whenKey": 20270014,
       "whenGroup": "January 2027"
+     },
+     {
+      "id": "hbomax:rescue-911",
+      "t": "Rescue 911",
+      "appName": "HBO Max",
+      "color": "0x7B2CFFFF",
+      "channelId": "61322",
+      "contentId": "41ebc1c8-9f33-41ce-a831-ff155db8d512",
+      "mediaType": "series",
+      "note": "S8E1 out Dec 28; season finale",
+      "genre": "Drama, Documentary",
+      "status": "now",
+      "statusText": "New episodes",
+      "score": "",
+      "noteT": "S8E1 out {2026-12-28}; season finale",
+      "eps": [
+       [
+        8001,
+        "2026-12-28"
+       ]
+      ],
+      "statusT": "",
+      "poster": "https://image.tmdb.org/t/p/w342/7Cm3d7XZqwGnNEu9UI5pkLLPz1W.jpg",
+      "backdrop": "https://image.tmdb.org/t/p/w1280/wmzDBJ5lgR1UsPzRTotnGioMa9o.jpg",
+      "blurb": "Revival of the reality series recreating real emergency calls and rescues.",
+      "rank": "",
+      "liked": false,
+      "watching": false,
+      "coming": false,
+      "whenKey": 99999999,
+      "whenGroup": ""
      }
     ]
    },
@@ -9326,12 +9487,12 @@
       "channelId": "12",
       "contentId": "81591296",
       "mediaType": "series",
-      "note": "Renewed for S4; date TBA",
+      "note": "Renewed for S4; likely fall 2027, date TBA",
       "genre": "Rom-com",
       "status": "wait",
-      "statusText": "Waiting",
+      "statusText": "2027",
       "score": "83",
-      "noteT": "Renewed for S4; date TBA",
+      "noteT": "Renewed for S4; likely fall 2027, date TBA",
       "eps": [],
       "statusT": "",
       "poster": "https://image.tmdb.org/t/p/w342/1RNtqMeSNNBkXqK8WPUMf72vGrt.jpg",
@@ -9340,9 +9501,9 @@
       "rank": "7",
       "liked": false,
       "watching": true,
-      "coming": false,
-      "whenKey": 99999999,
-      "whenGroup": "No date yet"
+      "coming": true,
+      "whenKey": 20271132,
+      "whenGroup": "Sometime in 2027"
      },
      {
       "id": "netflix:heartland",
@@ -11022,8 +11183,8 @@
       "mediaType": "series",
       "note": "S1 premieres Dec 31",
       "genre": "Drama, Crime",
-      "status": "soon",
-      "statusText": "Dec 31",
+      "status": "now",
+      "statusText": "New episodes",
       "score": "",
       "noteT": "S1 premieres {2026-12-31}",
       "eps": [
@@ -11032,16 +11193,16 @@
         "2026-12-31"
        ]
       ],
-      "statusT": "{2026-12-31}",
+      "statusT": "",
       "poster": "https://image.tmdb.org/t/p/w342/hufdi1NnrWe64GZTx9CdKNuTjax.jpg",
       "backdrop": "https://image.tmdb.org/t/p/w1280/eZwajFwwsEK8PyntRm6x1VMjZw4.jpg",
       "blurb": "A hostage negotiator races to end a bank robbery siege.",
       "rank": "",
       "liked": false,
       "watching": false,
-      "coming": true,
-      "whenKey": 20261131,
-      "whenGroup": "December"
+      "coming": false,
+      "whenKey": 99999999,
+      "whenGroup": ""
      }
     ]
    },
@@ -11135,12 +11296,12 @@
       "channelId": "593099",
       "contentId": "",
       "mediaType": "series",
-      "note": "New eps weekly; S14E9 out Jan 6, 2027",
+      "note": "S14E9 out Jan 6, 2027",
       "genre": "Crime, Drama",
-      "status": "now",
-      "statusText": "New episodes",
+      "status": "soon",
+      "statusText": "Jan 6, 2027",
       "score": "84",
-      "noteT": "New eps weekly; S14E9 out {2027-01-06}",
+      "noteT": "S14E9 out {2027-01-06}",
       "eps": [
        [
         14008,
@@ -11151,16 +11312,16 @@
         "2027-01-06"
        ]
       ],
-      "statusT": "",
+      "statusT": "{2027-01-06}",
       "poster": "https://image.tmdb.org/t/p/w342/w7R4ooo2IbOfBKOoMDwaiMGsNQf.jpg",
       "backdrop": "https://image.tmdb.org/t/p/w1280/18KSsDgcGQds7yOMC6MVRTbVJwt.jpg",
       "blurb": "A riveting police drama about the men and women of the Chicago Police Department's District 21 who put it all on the line to serve and protect…",
       "rank": "4",
       "liked": false,
       "watching": false,
-      "coming": false,
-      "whenKey": 99999999,
-      "whenGroup": ""
+      "coming": true,
+      "whenKey": 20270006,
+      "whenGroup": "January 2027"
      },
      {
       "id": "peacock:chicago-fire",
@@ -11170,12 +11331,12 @@
       "channelId": "593099",
       "contentId": "",
       "mediaType": "series",
-      "note": "New eps weekly; S15E9 out Jan 6, 2027",
+      "note": "S15E9 out Jan 6, 2027",
       "genre": "Drama",
-      "status": "now",
-      "statusText": "New episodes",
+      "status": "soon",
+      "statusText": "Jan 6, 2027",
       "score": "84",
-      "noteT": "New eps weekly; S15E9 out {2027-01-06}",
+      "noteT": "S15E9 out {2027-01-06}",
       "eps": [
        [
         15008,
@@ -11186,16 +11347,16 @@
         "2027-01-06"
        ]
       ],
-      "statusT": "",
+      "statusT": "{2027-01-06}",
       "poster": "https://image.tmdb.org/t/p/w342/mqwUwexSSiBGC9qGgu38tKczFn.jpg",
       "backdrop": "https://image.tmdb.org/t/p/w1280/otaBZzLIqrKdXcovbAvVONJCnb4.jpg",
       "blurb": "An edge-of-your-seat view into the lives of everyday heroes committed to one of America's noblest professions.",
       "rank": "5",
       "liked": false,
       "watching": false,
-      "coming": false,
-      "whenKey": 99999999,
-      "whenGroup": ""
+      "coming": true,
+      "whenKey": 20270006,
+      "whenGroup": "January 2027"
      },
      {
       "id": "peacock:chicago-med",
@@ -11205,12 +11366,12 @@
       "channelId": "593099",
       "contentId": "",
       "mediaType": "series",
-      "note": "New eps weekly; S12E9 out Jan 6, 2027",
+      "note": "S12E9 out Jan 6, 2027",
       "genre": "Drama",
-      "status": "now",
-      "statusText": "New episodes",
+      "status": "soon",
+      "statusText": "Jan 6, 2027",
       "score": "82",
-      "noteT": "New eps weekly; S12E9 out {2027-01-06}",
+      "noteT": "S12E9 out {2027-01-06}",
       "eps": [
        [
         12008,
@@ -11221,16 +11382,16 @@
         "2027-01-06"
        ]
       ],
-      "statusT": "",
+      "statusT": "{2027-01-06}",
       "poster": "https://image.tmdb.org/t/p/w342/s55mHZ5q68IUtRsQdy2oC3nPpG7.jpg",
       "backdrop": "https://image.tmdb.org/t/p/w1280/fFgVoJuSBewZWlzgaoUWGm8MvD4.jpg",
       "blurb": "An emotional thrill ride through the day-to-day chaos of the city's most explosive hospital and the courageous team of doctors who hold it together.",
       "rank": "6",
       "liked": false,
       "watching": false,
-      "coming": false,
-      "whenKey": 99999999,
-      "whenGroup": ""
+      "coming": true,
+      "whenKey": 20270006,
+      "whenGroup": "January 2027"
      },
      {
       "id": "peacock:the-paper",
@@ -11939,12 +12100,12 @@
       "channelId": "13",
       "contentId": "B0HG3ZDY3S",
       "mediaType": "series",
-      "note": "Final S3: eps 5–6 out Dec 23; series finale",
+      "note": "Complete, 3 seasons; finale aired Dec 23",
       "genre": "Romance drama",
-      "status": "now",
-      "statusText": "New episodes",
+      "status": "done",
+      "statusText": "Ready to binge",
       "score": "83",
-      "noteT": "Final S3: eps 5–6 out {2026-12-23}; series finale",
+      "noteT": "Complete, 3 seasons; finale aired {2026-12-23}",
       "eps": [
        [
         3006,
@@ -12355,7 +12516,7 @@
       "statusT": "{2027-01-02}",
       "poster": "https://image.tmdb.org/t/p/w342/yN4VLlFQ9CZcVibWCGA8Cn3nfI2.jpg",
       "backdrop": "https://image.tmdb.org/t/p/w1280/o4jEFikgu9ARSAQjfOUQFa3Or22.jpg",
-      "blurb": "Bringing together the UK’s most passionate crazy golfers - from top class professionals to keen amateurs - who are fearless everyday…",
+      "blurb": "Ant and Dec host everyday players taking on a supersized crazy-golf course.",
       "rank": "",
       "liked": false,
       "watching": false,
