@@ -152,6 +152,16 @@ const blurbOf = o => {
     where.set(slug(title), { app, i: cat.apps[app].shows.length - 1 });
     added.push(`${title} (${app})`);
   }
+  // Library shows you've added (fetch-library.js) join the catalog, so the page has them and their seasons get followed.
+  let library = [];
+  try { library = JSON.parse(fs.readFileSync(require('path').join(__dirname, 'library.json'), 'utf8')); } catch (e) {}
+  for (const [app, t, score, genre, blurb, kid, seasons] of library) {
+    if (!(st.w || {})[app + ':' + slug(t)] || where.has(slug(t)) || !cat.apps[app]) continue;
+    const row = [t, score, genre, 'done', `${seasons} season${seasons === 1 ? '' : 's'}`, blurb];
+    if (kid) row.push(1);
+    cat.apps[app].shows.push(row);
+    added.push(`${t} (${app}, from the library)`);
+  }
   for (const [app, a] of Object.entries(cat.apps)) a.shows = a.shows.filter((row, i) => !drop.has(app + '|' + i));
   process.stdout.write(JSON.stringify(cat));
   console.error(JSON.stringify({ airing: found.size, skipped, removed, added: added.length, updated: updated.length, addedList: added, updatedList: updated }));

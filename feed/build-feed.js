@@ -59,6 +59,27 @@ for (const [k, a] of Object.entries(cat.apps || {})) {
     shows.push({ id, app: k, t, s: typeof s === 'number' ? s : null, g, status: ST[status] ? status : 'wait', note, blurb: blurb || '', kid: kid === 1 || kid === true, appName: a.name, color: a.c });
   }
 }
+// The library (fetch-library.js): well-reviewed shows that aren't airing now. The top LIB_PER_APP per app you haven't
+// added, seen or passed on, plus any you've added. Skipped when the catalog has the show, or you've dealt with it on another app.
+const LIB_PER_APP = 50;
+// Library titles the catalog or your lists know by a shorter name.
+const SAME_AS = { 'arcane-league-of-legends': 'arcane', 'tom-clancy-s-jack-ryan': 'jack-ryan', 'star-wars-skeleton-crew': 'skeleton-crew' };
+let library = [];
+try { library = JSON.parse(fs.readFileSync(require('path').join(__dirname, 'library.json'), 'utf8')); } catch (e) {}
+const bare = id => id.slice(id.indexOf(':') + 1);
+const inCat = new Set(shows.map(s => bare(s.id)));
+const dealt = new Set([...Object.keys(w), ...Object.keys(seen), ...Object.keys(r).filter(id => r[id] === -1)].map(bare));
+const yearOf = {}, libCount = {};
+for (const [k, t, s, g, blurb, kid, seasons, poster, backdrop, year] of library) {
+  const b = SAME_AS[slug(t)] || slug(t), id = k + ':' + slug(t), a = (cat.apps || {})[k];
+  yearOf[b] = year;
+  if (!a || inCat.has(b) || seen[id] || r[id] === -1) continue;
+  if (!w[id]) {
+    if (dealt.has(b) || (kid && !showKids) || (libCount[k] || 0) >= LIB_PER_APP) continue;
+    libCount[k] = (libCount[k] || 0) + 1;
+  }
+  shows.push({ id, app: k, t, s, g, status: 'done', note: seasons + (seasons === 1 ? ' season' : ' seasons'), blurb, kid: !!kid, appName: a.name, color: a.c, lib: true, poster, backdrop });
+}
 for (const c of st.c || []) {
   const a = (cat.apps || {})[c.a]; if (!a) continue;
   shows.push({ id: c.id, app: c.a, t: c.t, s: null, g: '', status: ST[c.st] ? c.st : 'wait', note: '', custom: true, appName: a.name, color: a.c });
@@ -131,7 +152,7 @@ const item = (s, rank) => ({
   note: s.note || '', genre: s.g || '', status: s.status, statusText: (s.status === 'soon' || s.status === 'wait') && s.when ? whenLabel(s.when) : ST[s.status], score: s.s == null ? '' : String(s.s),
   noteT: shiftDates(s.id, tokenize(s.note)), eps: episodesOf(shiftDates(s.id, tokenize(s.note)), todayIso, prevEps[s.id]),
   statusT: (s.status === 'soon' || s.status === 'wait') && s.when && s.when.prec === 'day' ? shiftDates(s.id, tokOf(s.when.y, s.when.m, s.when.d)) : '',
-  poster: artOf(s.id, 0, 'w342'), backdrop: artOf(s.id, 1, 'w1280'),
+  poster: artOf(s.id, 0, 'w342') || s.poster || '', backdrop: artOf(s.id, 1, 'w1280') || s.backdrop || '',
   blurb: s.blurb || '', rank: rank ? String(rank) : '', liked: r[s.id] === 1, watching: !!w[s.id],
   coming: isComing(s), whenKey: s.when ? s.when.key : 99999999, whenGroup: (s.status === 'soon' || s.status === 'wait') ? whenGroup(s.when) : ''
 });
@@ -164,17 +185,18 @@ for (const s of upList.sort(byWhen)) {
 }
 
 // Unscored shows rank just under the bar, so scored, well-reviewed shows lead.
-const rankScore = s => s.s ?? (BAR - 3);
+// Newer shows lean ahead of older ones: half a point a year since it first came out.
+const rankScore = s => (s.s ?? (BAR - 3)) - Math.min(25, Math.max(0, TODAY.y - (yearOf[bare(s.id)] || TODAY.y))) * 0.5;
 
 // Discover: everything you can start right now that clears the bar and isn't on your list. New and airing first, then highest rated.
-const discover = shows.filter(s => !s.custom && qualifies(s) && !w[s.id] && vis(s) && !notOut(s))
+const discover = shows.filter(s => !s.custom && !s.lib && qualifies(s) && !w[s.id] && vis(s) && !notOut(s))
   .sort((a, b) => fresh(a) - fresh(b) || rankScore(b) - rankScore(a));
 
-// By app: each app's shows that clear the bar, best first, ranked.
+// By app: each app's shows that clear the bar. New and airing first, then best first, ranked.
 const appSections = [];
 for (const [k, a] of Object.entries(cat.apps || {})) {
   const list = shows.filter(s => s.app === k && !s.custom && qualifies(s) && vis(s))
-    .sort((x, y) => rankScore(y) - rankScore(x));
+    .sort((x, y) => fresh(x) - fresh(y) || rankScore(y) - rankScore(x));
   let rk = 0;
   if (list.length) appSections.push({ key: 'app-' + k, title: a.name, items: list.map(s => item(s, s.s == null ? 0 : ++rk)) });
 }

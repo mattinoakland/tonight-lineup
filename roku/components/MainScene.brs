@@ -15,7 +15,6 @@ sub init()
     m.tabs = [m.top.findNode("tab0"), m.top.findNode("tab1")]
     m.tabViews = [4, 0]    ' which view each tab shows
     m.tab = 0
-    m.forBrowse = false    ' building Browse's rows: keep shows you've added in every row, with a check
     m.browse = m.top.findNode("browse")
     m.rows = m.top.findNode("rows")
     m.heroArt = m.top.findNode("heroArt")
@@ -358,10 +357,11 @@ function isHidden(it as object) as boolean
     return (a = "seen" or a = "pass")
 end function
 
+' What a discovery row shows: nothing you've hidden or already added (that's in the Watch List row).
 function visibleOf(items as object) as object
     out = []
     for each it in items
-        if not isHidden(it) then out.Push(it)
+        if not isHidden(it) and not isWatching(it) then out.Push(it)
     end for
     return out
 end function
@@ -499,7 +499,7 @@ function viewSections() as object
         for each s in src
             items = []
             for each it in s.items
-                if m.forBrowse or not isWatching(it) then items.Push(it)
+                if not isWatching(it) then items.Push(it)
             end for
             if items.Count() > 0 then secs.Push({ key: s.key, title: s.title, items: items })
         end for
@@ -1424,7 +1424,6 @@ end function
 ' Rows built from the other views: your shows, new and airing, the rest of Discover, coming up, then each app.
 function browseRows() as object
     saved = m.view
-    m.forBrowse = true
     rows = []
     ' Watch List: every show you've added, in the Tonight List's order (tonight first, then by date).
     m.view = 0
@@ -1451,7 +1450,7 @@ function browseRows() as object
     coming = []
     for each sec in viewSections()
         for each it in sec.items
-            if coming.Count() < 40 and not isHidden(it) then coming.Push(it)
+            if coming.Count() < 40 and not isHidden(it) and not isWatching(it) then coming.Push(it)
         end for
     end for
     if coming.Count() > 0 then rows.Push({ title: "Coming up", items: coming })
@@ -1461,7 +1460,6 @@ function browseRows() as object
         if items.Count() > 0 then rows.Push({ title: "Top on " + str0(sec.title), items: items })
     end for
     m.view = saved
-    m.forBrowse = false
     return rows
 end function
 

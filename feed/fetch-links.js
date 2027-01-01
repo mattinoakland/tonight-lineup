@@ -85,10 +85,14 @@ async function huluSeries(watchUrl, title) {
   }));
   // Hulu series ids for shows that have an episode link but no series id yet.
   const hulu = Object.keys(links).filter(id => id.startsWith('hulu:') && links[id].w && /hulu\.com\/watch\//.test(links[id].w) && links[id].s === undefined);
-  for (const id of hulu) {
-    try { links[id].s = await huluSeries(links[id].w, (shows.get(id) || { t: id.split(':')[1] }).t); }
-    catch (e) { console.error(id + ': ' + e.message); }
-  }
+  let h = 0;
+  await Promise.all(Array.from({ length: 5 }, async () => {
+    while (h < hulu.length) {
+      const id = hulu[h++];
+      try { links[id].s = await huluSeries(links[id].w, (shows.get(id) || { t: id.split(':')[1] }).t); }
+      catch (e) { console.error(id + ': ' + e.message); }
+    }
+  }));
   const sorted = Object.fromEntries(Object.keys(links).sort().map(k => [k, links[k]]));
   fs.writeFileSync(outPath, JSON.stringify(sorted, null, 0).replace(/\},"/g, '},\n"') + '\n');
   console.error(JSON.stringify({ shows: shows.size, lookedUp: todo.length, found, missed }));
