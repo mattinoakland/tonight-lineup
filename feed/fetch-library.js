@@ -1,10 +1,10 @@
 // The library: well-reviewed shows on the 8 apps that aren't airing now, so the guide isn't only what's on this month.
-// Usage: node feed/fetch-library.js      writes feed/library.json and adds to feed/links.json
+// Usage: node feed/fetch-library.js [--monthly]      writes feed/library.json and adds to feed/links.json
+// --monthly: does nothing unless the last update (feed/library-date.txt) was 28 or more days ago. The nightly task uses it.
 // Source: JustWatch's public catalog, every show on each app's plain subscription. No key needed.
 // A show gets in with enough IMDb votes and a blended score (IMDb and Rotten Tomatoes critics) of at least BAR.
 // All of them are kept, in rank order. build-feed.js shows the top ones per app that you haven't added, seen or passed on,
 // so the next ones move up as you clear them. The catalog's own entry wins when a show is in both.
-// Shows come and go slowly here: run it again every month or so.
 // library.json: one row a show: [app, title, score, genre, blurb, kids, seasons, poster, backdrop, first year]
 const fs = require('fs'), path = require('path');
 if ((process.env.HTTPS_PROXY || process.env.https_proxy) && !process.env.NODE_USE_ENV_PROXY) {
@@ -40,8 +40,16 @@ const blurbOf = o => {
   return first.length > 150 ? first.slice(0, 147).replace(/\s+\S*$/, '') + '…' : first;
 };
 (async () => {
+  if (process.argv.includes('--monthly')) {
+    let last = 0;
+    try { last = Date.parse(fs.readFileSync(file('library-date.txt'), 'utf8').trim()) || 0; } catch (e) {}
+    const age = Math.floor((Date.now() - last) / 864e5);
+    if (age < 28) { console.error(JSON.stringify({ library: 'up to date', daysOld: age })); return; }
+  }
+  const old = new Set(readJson(file('library.json'), []).map(r => r[0] + ':' + slug(r[1])));
   const taken = new Set(), rows = [], links = readJson(file('links.json'), {}), stats = {};
-  for (const [app, p] of PACKS) {
+  // Look the apps up side by side, then sort out shared shows in order.
+  const found = await Promise.all(PACKS.map(async ([app, p]) => {
     const good = []; let after = '', seen = 0;
     for (let n = 0; n < 40; n++) {
       const r = await page(p, after);
@@ -59,6 +67,9 @@ const blurbOf = o => {
       if (!r.pageInfo.hasNextPage || !r.edges.length) break;
       after = r.pageInfo.endCursor;
     }
+    return { app, good, seen };
+  }));
+  for (const { app, good, seen } of found) {
     // Best first, leaning toward widely rated and newer shows.
     const rank = x => x.score + Math.log10(x.votes) * 3 - Math.min(25, Math.max(0, new Date().getFullYear() - x.c.originalReleaseYear)) * 0.5;
     good.sort((a, b) => rank(b) - rank(a));
@@ -75,9 +86,12 @@ const blurbOf = o => {
     }
     stats[app] = { onApp: seen, good: good.length, kept };
   }
-  if (rows.length < 100) throw new Error('Only ' + rows.length + ' shows found; keeping the old library');
+  // A bad night at the source shouldn't empty the guide.
+  if (rows.length < Math.max(100, old.size * 0.7)) throw new Error('Only ' + rows.length + ' shows found (had ' + old.size + '); keeping the old library');
   fs.writeFileSync(file('library.json'), '[\n' + rows.map(r => JSON.stringify(r)).join(',\n') + '\n]\n');
   const sorted = Object.fromEntries(Object.keys(links).sort().map(k => [k, links[k]]));
   fs.writeFileSync(file('links.json'), JSON.stringify(sorted).replace(/\},"/g, '},\n"') + '\n');
-  console.error(JSON.stringify(stats));
+  fs.writeFileSync(file('library-date.txt'), new Date().toISOString().slice(0, 10) + '\n');
+  const now = new Set(rows.map(r => r[0] + ':' + slug(r[1])));
+  console.error(JSON.stringify({ library: 'updated', shows: rows.length, added: [...now].filter(x => !old.has(x)).length, gone: [...old].filter(x => !now.has(x)).length, apps: stats }));
 })().catch(e => { console.error(e.message); process.exit(1); });
